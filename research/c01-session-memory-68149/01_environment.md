@@ -40,6 +40,14 @@ The second sample is used for comparisons. Heap bytes are process wide live
 malloc blocks; physical footprint and its peak come from heap's task info.
 Darwin wait4 maximum RSS is a separate high water measure.
 
+The Python block in the issue was retrieved on 2026-12-15 and reviewed as
+data. Its SHA-256 (without the code fences or trailing newline) was
+`33ff0621e9387c10a9e31879f432ef267b93368cdf3c88b569a4f1a95b81c50f`.
+The harness recreates its fixture and command text. It replaces PATH lookup
+and the detached wrapper process with direct exec and explicit child cleanup.
+It also waits for a visible readiness marker rather than assuming a fixed
+startup time. No transcript command is passed to a shell.
+
 Stack logging is a separate intrusive run on an ad hoc signed copy of the
 release executable. The code is the same; the signature and SHA differ.
 The OS reported stack logging enabled for only part of the process lifetime.

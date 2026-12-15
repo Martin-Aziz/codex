@@ -15,6 +15,13 @@ lower bound on attributable live allocations, not a census.
 | `replay_backend_thread_turns` → `split_command_string` → shlex | 42 | 5,242,912 | Live split argument buffers; includes other calls |
 | Unresolved malloc stack | 40 | 3,602,080 | No reliable owner from available symbols |
 
+In the subsequent qualified profile, `live-stacks.txt.gz` and
+`peak-stacks.txt.gz` each show 40 calls and 5,242,880 bytes under
+`split_command_string`, 40 and 3,601,640 under `tool_call_labels`,
+and 40 and 3,601,480 under `content_clone`. The peak here is the
+malloc history high water mark, which differs from physical footprint.
+The profile is intrusive and uses the ad hoc signed executable.
+
 These are live stack groups from `malloc_history -allBySize`, not sums of
 every allocation ever made. The split stack has 42 calls and mixed sizes;
 do not equate its total to exactly 40 payloads. Allocator size classes in

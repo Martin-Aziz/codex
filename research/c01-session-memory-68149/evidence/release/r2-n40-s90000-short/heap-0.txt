@@ -1,0 +1,384 @@
+Process:         codex-aarch64-apple-darwin [9642]
+Path:            /private/tmp/*/codex-aarch64-apple-darwin
+Load Address:    0x102534000
+Identifier:      codex-aarch64-apple-darwin
+Version:         0
+Code Type:       ARM64
+Platform:        macOS
+Parent Process:  Python [7272]
+Target Type:     live task
+
+Date/Time:       2026-12-15 13:56:11.698 +0100
+Launch Time:     2026-12-15 13:56:09.125 +0100
+OS Version:      macOS 27.2.1 (26B131)
+Report Version:  7
+Analysis Tool:   /usr/bin/heap
+
+Physical footprint:         54.7M
+Physical footprint (peak):  59.7M
+Idle exit:                  untracked
+----
+
+Process 9642: 2 zones
+
+All zones: 34966 nodes malloced - Sizes: 4096KB[1] 432KB[1] 336KB[1] 240KB[3] 144KB[33] 128KB[41] 112KB[2] 96KB[102] 64KB[4] 48KB[20] 32KB[4] 28KB[8] 24KB[10] 20KB[13] 16KB[21] 14KB[3] 12KB[15] 10KB[9] 8KB[24] 7KB[11] 6KB[15] 5KB[632] 4KB[72] 3.5KB[23] 3KB[153] 2.5KB[46] 2KB[81] 1.75KB[40] 1.5KB[63] 1.25KB[104] 1KB[186] 896[79] 768[165] 640[170] 512[120] 448[84] 384[218] 320[912] 256[344] 224[150] 192[373] 160[921] 128[906] 112[469] 96[771] 80[1859] 64[2644] 48[3849] 32[8985] 16[10206] 
+
+Found:  276 ObjC classes  103 Swift classes  42 C++ classes  97 CFTypes
+Type names for non-objects could be derived from allocation backtraces if the process used MallocStackLogging
+
+-----------------------------------------------------------------------
+All zones: 34966 nodes (36539664 bytes)
+
+   COUNT      BYTES       AVG   CLASS_NAME                                        TYPE    BINARY
+   =====      =====       ===   ==========                                        ====    ======
+    9779     156464      16.0   non-object                                                
+    7945     254240      32.0   non-object                                                
+    3474     166752      48.0   non-object                                                
+    1948     124672      64.0   non-object                                                
+    1676     134080      80.0   non-object                                                
+     735      70560      96.0   non-object                                                
+     382      42784     112.0   non-object                                                
+     696      89088     128.0   non-object                                                
+     781     124960     160.0   non-object                                                
+     342      65664     192.0   non-object                                                
+     134      30016     224.0   non-object                                                
+     326      83456     256.0   non-object                                                
+     900     288000     320.0   non-object                                                
+     202      77568     384.0   non-object                                                
+      82      36736     448.0   non-object                                                
+     104      53248     512.0   non-object                                                
+     168     107520     640.0   non-object                                                
+     156     119808     768.0   non-object                                                
+      79      70784     896.0   non-object                                                
+     181     185344    1024.0   non-object                                                
+      99     126720    1280.0   non-object                                                
+      63      96768    1536.0   non-object                                                
+      39      69888    1792.0   non-object                                                
+      76     155648    2048.0   non-object                                                
+      46     117760    2560.0   non-object                                                
+     147     451584    3072.0   non-object                                                
+      23      82432    3584.0   non-object                                                
+      50     204800    4096.0   non-object                                                
+     630    3225600    5120.0   non-object                                                
+      15      92160    6144.0   non-object                                                
+      11      78848    7168.0   non-object                                                
+      24     196608    8192.0   non-object                                                
+       9      92160   10240.0   non-object                                                
+      15     184320   12288.0   non-object                                                
+       3      43008   14336.0   non-object                                                
+      21     344064   16384.0   non-object                                                
+      13     266240   20480.0   non-object                                                
+      10     245760   24576.0   non-object                                                
+       8     229376   28672.0   non-object                                                
+       3      98304   32768.0   non-object                                                
+      20     983040   49152.0   non-object                                                
+       4     262144   65536.0   non-object                                                
+     102   10027008   98304.0   non-object                                                
+       2     229376  114688.0   non-object                                                
+      41    5373952  131072.0   non-object                                                
+      33    4866048  147456.0   non-object                                                
+       3     737280  245760.0   non-object                                                
+       1     344064  344064.0   non-object                                                
+       1     442368  442368.0   non-object                                                
+       1    4194304  4194304.0   non-object                                                
+      41       1312      32.0   CFString                                          ObjC    CoreFoundation
+     139       6672      48.0   CFString                                          ObjC    CoreFoundation
+     185      11840      64.0   CFString                                          ObjC    CoreFoundation
+      20       1600      80.0   CFString                                          ObjC    CoreFoundation
+       7        672      96.0   CFString                                          ObjC    CoreFoundation
+       1        112     112.0   CFString                                          ObjC    CoreFoundation
+       2        256     128.0   CFString                                          ObjC    CoreFoundation
+     366      11712      32.0   Metaclass.data (metaclass_rw_v2_t)                C       libobjc.A.dylib
+     366       5856      16.0   Class.data (class_rw_v2_t)                        C       libobjc.A.dylib
+       6        288      48.0   xpc_dictionary_t (Storage)                        C       libxpc.dylib
+      25       1600      64.0   xpc_dictionary_t (Storage)                        C       libxpc.dylib
+      23       1840      80.0   xpc_dictionary_t (Storage)                        C       libxpc.dylib
+       5        480      96.0   xpc_dictionary_t (Storage)                        C       libxpc.dylib
+      53       5936     112.0   xpc_dictionary_t (Storage)                        C       libxpc.dylib
+     122      15616     128.0   xpc_dictionary_t (Storage)                        C       libxpc.dylib
+      82      13120     160.0   xpc_dictionary_t (Storage)                        C       libxpc.dylib
+      17       3264     192.0   xpc_dictionary_t (Storage)                        C       libxpc.dylib
+     128       4096      32.0   Class.methodCache._buckets (bucket_t)             C       libobjc.A.dylib
+      45       2880      64.0   Class.methodCache._buckets (bucket_t)             C       libobjc.A.dylib
+      39       4992     128.0   Class.methodCache._buckets (bucket_t)             C       libobjc.A.dylib
+      10       2560     256.0   Class.methodCache._buckets (bucket_t)             C       libobjc.A.dylib
+      13       6656     512.0   Class.methodCache._buckets (bucket_t)             C       libobjc.A.dylib
+       3       3072    1024.0   Class.methodCache._buckets (bucket_t)             C       libobjc.A.dylib
+     205      13120      64.0   pthread_mutex_t                                   C       libpthread.dylib
+     155       4960      32.0   NSDictionary                                      ObjC    CoreFoundation
+      96       3072      32.0   Security::TypedMetaAttribute<Security::StringValue>  C++     Security
+      71       4544      64.0   icu::UnicodeString                                C++     libicucore.A.dylib
+      64       5120      80.0   dispatch_semaphore_t                              ObjC    libdispatch.dylib
+      61       1952      32.0   Security::TypedMetaAttribute<Security::UInt32Value>  C++     Security
+      51       3264      64.0   NSDictionary                                      ObjC    CoreFoundation
+       1        128     128.0   NSDictionary                                      ObjC    CoreFoundation
+       1        384     384.0   NSDictionary                                      ObjC    CoreFoundation
+       1       2048    2048.0   NSDictionary                                      ObjC    CoreFoundation
+      51       2448      48.0   NSMutableArray                                    ObjC    CoreFoundation
+      47       3008      64.0   OS_os_log                                         ObjC    libsystem_trace.dylib
+      46       3680      80.0   Class.data.readonly (class_ro_t)                  C       libobjc.A.dylib
+      24        384      16.0   NSMutableArray (Storage)                          C       CoreFoundation
+       9        288      32.0   NSMutableArray (Storage)                          C       CoreFoundation
+       3        144      48.0   NSMutableArray (Storage)                          C       CoreFoundation
+       1         80      80.0   NSMutableArray (Storage)                          C       CoreFoundation
+       1         96      96.0   NSMutableArray (Storage)                          C       CoreFoundation
+       3        384     128.0   NSMutableArray (Storage)                          C       CoreFoundation
+       1        160     160.0   NSMutableArray (Storage)                          C       CoreFoundation
+       4       1536     384.0   NSMutableArray (Storage)                          C       CoreFoundation
+      24       1152      48.0   CFData                                            ObjC    CoreFoundation
+       5        400      80.0   CFData                                            ObjC    CoreFoundation
+       1         96      96.0   CFData                                            ObjC    CoreFoundation
+       5        560     112.0   CFData                                            ObjC    CoreFoundation
+       1        128     128.0   CFData                                            ObjC    CoreFoundation
+       1        160     160.0   CFData                                            ObjC    CoreFoundation
+       2        384     192.0   CFData                                            ObjC    CoreFoundation
+       2        768     384.0   CFData                                            ObjC    CoreFoundation
+       1        640     640.0   CFData                                            ObjC    CoreFoundation
+       1      32768   32768.0   CFData                                            ObjC    CoreFoundation
+      37       1184      32.0   NSMutableDictionary                               ObjC    CoreFoundation
+      13        624      48.0   NSMutableDictionary (Storage)                     C       CoreFoundation
+       6        672     112.0   NSMutableDictionary (Storage)                     C       CoreFoundation
+       2        768     384.0   NSMutableDictionary (Storage)                     C       CoreFoundation
+       6       4608     768.0   NSMutableDictionary (Storage)                     C       CoreFoundation
+       2       2560    1280.0   NSMutableDictionary (Storage)                     C       CoreFoundation
+       4       8192    2048.0   NSMutableDictionary (Storage)                     C       CoreFoundation
+      28       1344      48.0   Class.data.extended (class_rw_ext_t)              C       libobjc.A.dylib
+      23       1472      64.0   CFDictionary                                      ObjC    CoreFoundation
+      22      90112    4096.0   @autoreleasepool content                          C       libobjc.A.dylib
+      12        384      32.0   CFDictionary (Value Storage)                      C       CoreFoundation
+       2        128      64.0   CFDictionary (Value Storage)                      C       CoreFoundation
+       2        224     112.0   CFDictionary (Value Storage)                      C       CoreFoundation
+       1        192     192.0   CFDictionary (Value Storage)                      C       CoreFoundation
+       2        768     384.0   CFDictionary (Value Storage)                      C       CoreFoundation
+       1       1024    1024.0   CFDictionary (Value Storage)                      C       CoreFoundation
+       2       6144    3072.0   CFDictionary (Value Storage)                      C       CoreFoundation
+      12        384      32.0   NSArray                                           ObjC    CoreFoundation
+       5        240      48.0   NSArray                                           ObjC    CoreFoundation
+       3        192      64.0   NSArray                                           ObjC    CoreFoundation
+      10        320      32.0   CFDictionary (Key Storage)                        C       CoreFoundation
+       2        128      64.0   CFDictionary (Key Storage)                        C       CoreFoundation
+       2        224     112.0   CFDictionary (Key Storage)                        C       CoreFoundation
+       1        192     192.0   CFDictionary (Key Storage)                        C       CoreFoundation
+       2        768     384.0   CFDictionary (Key Storage)                        C       CoreFoundation
+       1       1024    1024.0   CFDictionary (Key Storage)                        C       CoreFoundation
+       1       3072    3072.0   CFDictionary (Key Storage)                        C       CoreFoundation
+      18        864      48.0   __NSMallocBlock__                                 ObjC    libsystem_blocks.dylib
+       1         64      64.0   __NSMallocBlock__                                 ObjC    libsystem_blocks.dylib
+      19        608      32.0   Security::TypedMetaAttribute<Security::BlobValue>  C++     Security
+      19        608      32.0   Security::TypedMetaAttribute<Security::MultiUInt32Value>  C++     Security
+       1         32      32.0   Class.data.methods (method_array_t)               C       libobjc.A.dylib
+       2        128      64.0   Class.data.methods (method_array_t)               C       libobjc.A.dylib
+       3        240      80.0   Class.data.methods (method_array_t)               C       libobjc.A.dylib
+       2        224     112.0   Class.data.methods (method_array_t)               C       libobjc.A.dylib
+       2        256     128.0   Class.data.methods (method_array_t)               C       libobjc.A.dylib
+       3        480     160.0   Class.data.methods (method_array_t)               C       libobjc.A.dylib
+       3        576     192.0   Class.data.methods (method_array_t)               C       libobjc.A.dylib
+       1        256     256.0   Class.data.methods (method_array_t)               C       libobjc.A.dylib
+       1        512     512.0   Class.data.methods (method_array_t)               C       libobjc.A.dylib
+      15        720      48.0   Swift._ContiguousArrayStorage<Swift.UInt8>        Swift   libswiftCore.dylib
+       1         64      64.0   Swift._ContiguousArrayStorage<Swift.UInt8>        Swift   libswiftCore.dylib
+       1         96      96.0   Swift._ContiguousArrayStorage<Swift.UInt8>        Swift   libswiftCore.dylib
+      16        768      48.0   Class (objc_class)                                C       libobjc.A.dylib
+      15       2400     160.0   CFPrefsPlistSource                                ObjC    CoreFoundation
+      13       1664     128.0   dispatch_queue_t (serial)                         ObjC    libdispatch.dylib
+      11       1408     128.0   dispatch_source_t                                 ObjC    libdispatch.dylib
+       5        240      48.0   CFArray                                           ObjC    CoreFoundation
+       4        256      64.0   CFArray                                           ObjC    CoreFoundation
+       1         96      96.0   CFArray                                           ObjC    CoreFoundation
+       1        448     448.0   CFArray                                           ObjC    CoreFoundation
+       3        144      48.0   Swift.StringStorage                               Swift   libswiftCore.dylib
+       2        128      64.0   Swift.StringStorage                               Swift   libswiftCore.dylib
+       1         80      80.0   Swift.StringStorage                               Swift   libswiftCore.dylib
+       2        192      96.0   Swift.StringStorage                               Swift   libswiftCore.dylib
+       1        112     112.0   Swift.StringStorage                               Swift   libswiftCore.dylib
+       1        128     128.0   Swift.StringStorage                               Swift   libswiftCore.dylib
+       9       1440     160.0   CFPrefsManagedSource                              ObjC    CoreFoundation
+       9        432      48.0   CFSet                                             ObjC    CoreFoundation
+       9        288      32.0   NSMethodSignature                                 ObjC    CoreFoundation
+       9        288      32.0   NSMethodSignature._frameDescriptor (struct NSMethodFrameDescriptor)  C       CoreFoundation
+       8       1280     160.0   CFPrefsSuiteSearchListSource                      ObjC    CoreFoundation
+       1         16      16.0   NSSet                                             ObjC    CoreFoundation
+       1         80      80.0   NSSet                                             ObjC    CoreFoundation
+       5        640     128.0   NSSet                                             ObjC    CoreFoundation
+       1        384     384.0   NSSet                                             ObjC    CoreFoundation
+       8        512      64.0   NSXPCInterface                                    ObjC    Foundation
+       7        224      32.0   CFSet (Value Storage)                             C       CoreFoundation
+       1        112     112.0   CFSet (Value Storage)                             C       CoreFoundation
+       8        128      16.0   NSMutableDictionary.cow (struct __cow_state_t)    C       CoreFoundation
+       5        320      64.0   NSURL                                             ObjC    CoreFoundation
+       2        192      96.0   NSURL                                             ObjC    CoreFoundation
+       7        224      32.0   NSNumber                                          ObjC    CoreFoundation
+       1         32      32.0   Class.data.methods.lists (method_list_t)          C       libobjc.A.dylib
+       1         64      64.0   Class.data.methods.lists (method_list_t)          C       libobjc.A.dylib
+       1        112     112.0   Class.data.methods.lists (method_list_t)          C       libobjc.A.dylib
+       1        224     224.0   Class.data.methods.lists (method_list_t)          C       libobjc.A.dylib
+       2       2560    1280.0   Class.data.methods.lists (method_list_t)          C       libobjc.A.dylib
+       6         96      16.0   Security::StaticPlugin                            C++     Security
+       5        800     160.0   dispatch_mach_t                                   ObjC    libdispatch.dylib
+       5        480      96.0   xpc_dictionary_t                                  ObjC    libxpc.dylib
+       4       1280     320.0   xpc_connection_t                                  ObjC    libxpc.dylib
+       4        640     160.0   CFPrefsSearchListSource                           ObjC    CoreFoundation
+       4        448     112.0   CGColorSpace                                      CFType  CoreGraphics
+       2        192      96.0   CGColor                                           CFType  CoreGraphics
+       2        224     112.0   CGColor                                           CFType  CoreGraphics
+       1         16      16.0   xpc_string_t (Storage)                            C       libxpc.dylib
+       1         32      32.0   xpc_string_t (Storage)                            C       libxpc.dylib
+       2        160      80.0   xpc_string_t (Storage)                            C       libxpc.dylib
+       4        192      48.0   _NSStateMarker                                    ObjC    AppKit
+       4        192      48.0   xpc_string_t                                      ObjC    libxpc.dylib
+       4        128      32.0   CFString (Storage)                                C       CoreFoundation
+       4        128      32.0   NSTaggedPointerStringCStringContainer             ObjC    CoreFoundation
+       4         64      16.0   NSArray                                           ObjC    CoreFoundation
+       2         64      32.0   CFDictionary (Weak Key Storage)                   C       CoreFoundation
+       1       3072    3072.0   CFDictionary (Weak Key Storage)                   C       CoreFoundation
+       1        256     256.0   NetworkAgent.NetworkAgentBackingClass.data._position (malloc)          Network
+       1        384     384.0   NetworkAgent.NetworkAgentBackingClass.data._position (malloc)          Network
+       1        448     448.0   NetworkAgent.NetworkAgentBackingClass.data._position (malloc)          Network
+       2        512     256.0   ColorSyncProfile                                  CFType  ColorSync
+       1        512     512.0   ColorSyncProfile                                  CFType  ColorSync
+       3        672     224.0   icu::OlsonTimeZone                                C++     libicucore.A.dylib
+       3        480     160.0   icu::SimpleTimeZone                               C++     libicucore.A.dylib
+       3        288      96.0   NetworkAgent.NetworkAgentBackingClass             Swift   Network
+       1         80      80.0   Swift._ContiguousArrayStorage<Swift.String>       Swift   libswiftCore.dylib
+       2        192      96.0   Swift._ContiguousArrayStorage<Swift.String>       Swift   libswiftCore.dylib
+       3        240      80.0   NSHashTable                                       ObjC    Foundation
+       3        240      80.0   _CharacterSet                                     Swift   Foundation
+       2         96      48.0   NSMethodSignature._typeString (char[])            C       CoreFoundation
+       1         64      64.0   NSMethodSignature._typeString (char[])            C       CoreFoundation
+       3         96      32.0   NSHashTable (Weak Object Storage)                 C       Foundation
+       2       6144    3072.0   CFRunLoop                                         CFType  CoreFoundation
+       2        640     320.0   NSCache._cache (struct cache_s)                   C       CoreFoundation
+       2        640     320.0   Security::CssmClient::ModuleImpl                  C++     Security
+       2        640     320.0   icu::GregorianCalendar                            C++     libicucore.A.dylib
+       2        512     256.0   Module                                            C++     Security
+       2        512     256.0   SCClientSession                                   C++     CarbonCore
+       2        448     224.0   CFBundle                                          CFType  CoreFoundation
+       2        448     224.0   CFRunLoopMode                                     CFType  CoreFoundation
+       2        448     224.0   NWConcrete_nw_protocol_definition                 ObjC    Network
+       2        448     224.0   dispatch_workloop_t                               ObjC    libdispatch.dylib
+       2        320     160.0   _CalendarGregorian                                Swift   Foundation
+       2        256     128.0   NSMachPort                                        ObjC    CoreFoundation
+       2        256     128.0   NSMapTable                                        ObjC    Foundation
+       2        256     128.0   OS_dispatch_queue_runloop                         ObjC    libdispatch.dylib
+       2        256     128.0   dispatch_queue_t (concurrent)                     ObjC    libdispatch.dylib
+       1         64      64.0   NSPathStore2                                      ObjC    Foundation
+       1        160     160.0   NSPathStore2                                      ObjC    Foundation
+       2        224     112.0   Security::MDSClient::Common                       C++     Security
+       1         64      64.0   Swift._ContiguousArrayStorage<Swift.Array<Swift.UInt8>>  Swift   libswiftCore.dylib
+       1        128     128.0   Swift._ContiguousArrayStorage<Swift.Array<Swift.UInt8>>  Swift   libswiftCore.dylib
+       2        160      80.0   CFPrefsSource                                     ObjC    CoreFoundation
+       2        160      80.0   NSBundle                                          ObjC    Foundation
+       1         64      64.0   xpc_pipe_t                                        ObjC    libxpc.dylib
+       1         96      96.0   xpc_pipe_t                                        ObjC    libxpc.dylib
+       2         96      48.0   CFError                                           ObjC    CoreFoundation
+       2         96      48.0   NSArray                                           ObjC    CoreFoundation
+       2         96      48.0   NSCache                                           ObjC    CoreFoundation
+       2         96      48.0   NSDictionary (Storage)                            C       CoreFoundation
+       2         96      48.0   NSError                                           ObjC    Foundation
+       2         96      48.0   _NSSwiftTimeZone                                  Swift   Foundation
+       2         96      48.0   _TimeZoneGMTICU                                   Swift   Foundation
+       2         96      48.0   __NWProtocolIdentifier                            Swift   Network
+       2         64      32.0   NSDictionary                                      ObjC    CoreFoundation
+       2         64      32.0   NSMapTable (Key Storage)                          C       Foundation
+       2         64      32.0   NSMapTable (Weak Value Storage)                   C       Foundation
+       2         64      32.0   __NSExactBlockVariable__                          ObjC    libsystem_blocks.dylib
+       2         64      32.0   icu::SharedCalendar                               C++     libicucore.A.dylib
+       2         32      16.0   NSDictionary.cow (struct __cow_state_t)           C       CoreFoundation
+       2         32      16.0   NSMutableArray.cow (struct __cow_state_t)         C       CoreFoundation
+       2         32      16.0   _NSSwiftImmortalCharacterSetBridge                Swift   Foundation
+       1       5120    5120.0   Swift._DictionaryStorage<Swift.String, Swift.String>  Swift   libswiftCore.dylib
+       1       5120    5120.0   icu::DateTimePatternGenerator                     C++     libicucore.A.dylib
+       1       1792    1792.0   Swift._DictionaryStorage<Swift.String, Swift.Int>  Swift   libswiftCore.dylib
+       1       1280    1280.0   Security::AppleDatabaseManager                    C++     Security
+       1        768     768.0   Security::AppleDatabase                           C++     Security
+       1        768     768.0   StandardAttachment<2u, cssm_spi_csp_funcs>        C++     Security
+       1        768     768.0   _LocaleICU                                        Swift   Foundation
+       1        640     640.0   Swift._ContiguousArrayStorage<Swift.Int64>        Swift   libswiftCore.dylib
+       1        512     512.0   CFDateIntervalFormatter                           CFType  CoreFoundation
+       1        384     384.0   Security::CssmClient::CssmImpl                    C++     Security
+       1        320     320.0   AppleCSPSession                                   C++     Security
+       1        320     320.0   Security::MDSClient::Directory                    C++     Security
+       1        224     224.0   CFAllocator                                       CFType  CoreFoundation
+       1        224     224.0   NWConcrete_nw_context.globals (struct nw_context_globals)  C       Network
+       1        224     224.0   Security::MDSSession                              C++     Security
+       1        224     224.0   Swift._DictionaryStorage<Network.SystemUUID, Swift.ContinuousClock.Instant>  Swift   libswiftCore.dylib
+       1        192     192.0   CFRunLoopSource                                   CFType  CoreFoundation
+       1        192     192.0   CFXNotificationRegistrar                          CFType  CoreFoundation
+       1        192     192.0   CssmManager                                       C++     Security
+       1        192     192.0   Interface.BackingClass                            Swift   Network
+       1        192     192.0   NetworkContext                                    Swift   Network
+       1        192     192.0   Swift._DictionaryStorage<Network.SystemUUID, Network.NetworkAgent>  Swift   libswiftCore.dylib
+       1        192     192.0   _NSThreadData                                     ObjC    Foundation
+       1        160     160.0   ICU.ResourceBundle.lockedBundle.value._rawLayout (malloc)          Foundation
+       1        160     160.0   NWConcrete_nw_context                             ObjC    Network
+       1        160     160.0   Swift._ContiguousArrayStorage<Swift.Optional<Foundation._CharacterSet>>  Swift   libswiftCore.dylib
+       1        160     160.0   Swift._DictionaryStorage<Swift.String, Foundation._TimeZoneProtocol & Swift.AnyObject>  Swift   libswiftCore.dylib
+       1        160     160.0   _NSSwiftProcessInfo                               Swift   Foundation
+       1        160     160.0   _TimeZoneSingleDSTRule                            Swift   Foundation
+       1        128     128.0   Swift._DictionaryStorage<Swift.Int, Foundation._TimeZoneProtocol & Swift.AnyObject>  Swift   libswiftCore.dylib
+       1        112     112.0   AppleCSPPlugin                                    C++     Security
+       1        112     112.0   LAClient                                          ObjC    LocalAuthentication
+       1        112     112.0   NSConcreteData (Bytes Storage)                    C       Foundation
+       1        112     112.0   Swift._DictionaryStorage<Swift.Int, Foundation._NSSwiftTimeZone>  Swift   libswiftCore.dylib
+       1        112     112.0   _CFXPreferences                                   ObjC    CoreFoundation
+       1         96      96.0   NSLock                                            ObjC    Foundation
+       1         96      96.0   NWConcrete_nw_protocol_definition.common_state (struct nw_protocol_definition_common_state)  C       Network
+       1         96      96.0   Swift._ContiguousArrayStorage<(rawOffset: Swift.Int, dstSavings: Swift.Int)>  Swift   libswiftCore.dylib
+       1         80      80.0   NSPointerArray                                    ObjC    Foundation
+       1         80      80.0   NWConcrete_nw_context.cache (struct nw_context_cache)  C       Network
+       1         80      80.0   _NSBPlistMappedData                               ObjC    Foundation
+       1         80      80.0   _ProcessInfo                                      Swift   Foundation
+       1         80      80.0   _TimeZoneICU                                      Swift   Foundation
+       1         80      80.0   _TimeZoneICUResource                              Swift   Foundation
+       1         64      64.0   CFBag                                             CFType  CoreFoundation
+       1         64      64.0   SCService                                         C++     CarbonCore
+       1         64      64.0   Security::AppleDbContext                          C++     Security
+       1         64      64.0   Swift.BridgingBufferStorage                       Swift   libswiftCore.dylib
+       1         64      64.0   _CFXPreferencesHandle                             ObjC    CoreFoundation
+       1         64      64.0   _NSMainThread                                     ObjC    Foundation
+       1         64      64.0   __NSBundleTables                                  ObjC    Foundation
+       1         64      64.0   icu::UnifiedCache                                 C++     libicucore.A.dylib
+       1         64      64.0   std::__shared_ptr_emplace<FrameworkConfiguration>  C++     CoreAnalytics
+       1         48      48.0   AppleX509CL                                       C++     Security
+       1         48      48.0   CFNotificationCenter                              CFType  CoreFoundation
+       1         48      48.0   CollectionsInternal._DequeBuffer<()>              Swift   CollectionsInternal
+       1         48      48.0   NSArray (Storage)                                 C       CoreFoundation
+       1         48      48.0   NSAutoreleasePool                                 ObjC    Foundation
+       1         48      48.0   NSUserDefaults                                    ObjC    CoreFoundation
+       1         48      48.0   NetworkAgentCache                                 Swift   Network
+       1         48      48.0   StandardAttachmentMaker<16u, cssm_spi_tp_funcs, &TPNameTable>  C++     Security
+       1         48      48.0   StandardAttachmentMaker<2u, cssm_spi_csp_funcs, &CSPNameTable>  C++     Security
+       1         48      48.0   StandardAttachmentMaker<32u, cssm_spi_ac_funcs, &ACNameTable>  C++     Security
+       1         48      48.0   StandardAttachmentMaker<4u, cssm_spi_dl_funcs, &DLNameTable>  C++     Security
+       1         48      48.0   StandardAttachmentMaker<8u, cssm_spi_cl_funcs, &CLNameTable>  C++     Security
+       1         48      48.0   icu::Locale                                       C++     libicucore.A.dylib
+       1         48      48.0   xpc_array_t                                       ObjC    libxpc.dylib
+       1         32      32.0   ICU.ResourceBundle                                Swift   Foundation
+       1         32      32.0   LACExternalizedContextProvider                    ObjC    LocalAuthenticationCore
+       1         32      32.0   NSConcreteData                                    ObjC    Foundation
+       1         32      32.0   NSFileManager                                     ObjC    Foundation
+       1         32      32.0   NSMutableSet                                      ObjC    CoreFoundation
+       1         32      32.0   NSMutableSet (Storage)                            C       CoreFoundation
+       1         32      32.0   NSPointerArray (Object Storage)                   C       Foundation
+       1         32      32.0   NSUUID                                            Swift   Foundation
+       1         32      32.0   NWConcrete_nw_context.identifier (char[])         C       Network
+       1         32      32.0   OS_nw_dictionary                                  ObjC    Network
+       1         32      32.0   Swift.SwiftDeferredNSArray                        Swift   libswiftCore.dylib
+       1         32      32.0   _NSSwiftCalendar                                  Swift   Foundation
+       1         32      32.0   _NSSwiftCharacterSet                              Swift   Foundation
+       1         32      32.0   _NSSwiftLocale                                    Swift   Foundation
+       1         32      32.0   __NWInterface                                     Swift   Network
+       1         32      32.0   icu::SharedObject                                 C++     libicucore.A.dylib
+       1         32      32.0   xpc_pointer_t                                     ObjC    libxpc.dylib
+       1         16      16.0   AscAlgFactory                                     C++     Security
+       1         16      16.0   CryptKitFactory                                   C++     Security
+       1         16      16.0   DH_Factory                                        C++     Security
+       1         16      16.0   DefaultAllocator                                  C++     Security
+       1         16      16.0   LACFlags                                          ObjC    LocalAuthenticationCore
+       1         16      16.0   MiscAlgFactory                                    C++     Security
+       1         16      16.0   NSArray.cow (struct __cow_state_t)                C       CoreFoundation
+       1         16      16.0   NSWorkspace                                       ObjC    AppKit
+       1         16      16.0   RSA_DSA_Factory                                   C++     Security
+       1         16      16.0   _NSFileManagerBridge                              Swift   Foundation
+       1         16      16.0   __NWInterface.lock (malloc)                               Network
+

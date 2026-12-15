@@ -1,0 +1,1077 @@
+Process:         codex-profile [16436]
+Path:            /private/tmp/*/codex-profile
+Load Address:    0x104720000
+Identifier:      codex-profile
+Version:         0
+Code Type:       ARM64
+Platform:        macOS
+Parent Process:  Python [16433]
+Target Type:     live task
+
+Date/Time:       2026-12-15 14:00:26.536 +0100
+Launch Time:     2026-12-15 14:00:20.240 +0100
+OS Version:      macOS 27.2.1 (26B131)
+Report Version:  7
+Analysis Tool:   /usr/bin/heap
+
+Physical footprint:         74.4M
+Physical footprint (peak):  77.4M
+Idle exit:                  untracked
+----
+
+Process 16436: 2 zones
+
+All zones: 34537 nodes malloced - Sizes: 4096KB[1] 432KB[1] 336KB[1] 240KB[3] 144KB[33] 128KB[41] 112KB[2] 96KB[182] 64KB[4] 48KB[20] 32KB[4] 28KB[8] 24KB[10] 20KB[13] 16KB[18] 14KB[3] 12KB[16] 10KB[9] 8KB[24] 7KB[11] 6KB[14] 5KB[721] 4KB[55] 3.5KB[22] 3KB[129] 2.5KB[46] 2KB[82] 1.75KB[37] 1.5KB[62] 1.25KB[95] 1KB[186] 896[76] 768[164] 640[161] 512[118] 448[84] 384[218] 320[910] 256[338] 224[135] 192[368] 160[918] 128[811] 112[466] 96[756] 80[1808] 64[2503] 48[3856] 32[8971] 16[10023] 
+
+Found:  276 ObjC classes  103 Swift classes  42 C++ classes  97 CFTypes
+Derived 405 type names for non-objects from allocation backtraces
+
+-----------------------------------------------------------------------
+All zones: 34537 nodes (44606032 bytes)
+
+   COUNT      BYTES       AVG   CLASS_NAME                                        TYPE    BINARY
+   =====      =====       ===   ==========                                        ====    ======
+    6798     108768      16.0   non-object from codex-profile                     C       codex-profile
+    6023     192736      32.0   non-object from codex-profile                     C       codex-profile
+    2557     122736      48.0   non-object from codex-profile                     C       codex-profile
+    1258      80512      64.0   non-object from codex-profile                     C       codex-profile
+    1398     111840      80.0   non-object from codex-profile                     C       codex-profile
+     648      62208      96.0   non-object from codex-profile                     C       codex-profile
+     290      32480     112.0   non-object from codex-profile                     C       codex-profile
+     406      51968     128.0   non-object from codex-profile                     C       codex-profile
+     314      50240     160.0   non-object from codex-profile                     C       codex-profile
+     152      29184     192.0   non-object from codex-profile                     C       codex-profile
+      99      22176     224.0   non-object from codex-profile                     C       codex-profile
+     268      68608     256.0   non-object from codex-profile                     C       codex-profile
+     863     276160     320.0   non-object from codex-profile                     C       codex-profile
+     130      49920     384.0   non-object from codex-profile                     C       codex-profile
+      65      29120     448.0   non-object from codex-profile                     C       codex-profile
+      89      45568     512.0   non-object from codex-profile                     C       codex-profile
+     143      91520     640.0   non-object from codex-profile                     C       codex-profile
+     142     109056     768.0   non-object from codex-profile                     C       codex-profile
+      71      63616     896.0   non-object from codex-profile                     C       codex-profile
+     174     178176    1024.0   non-object from codex-profile                     C       codex-profile
+      64      81920    1280.0   non-object from codex-profile                     C       codex-profile
+      46      70656    1536.0   non-object from codex-profile                     C       codex-profile
+      31      55552    1792.0   non-object from codex-profile                     C       codex-profile
+      71     145408    2048.0   non-object from codex-profile                     C       codex-profile
+      36      92160    2560.0   non-object from codex-profile                     C       codex-profile
+      40     122880    3072.0   non-object from codex-profile                     C       codex-profile
+      20      71680    3584.0   non-object from codex-profile                     C       codex-profile
+      38     155648    4096.0   non-object from codex-profile                     C       codex-profile
+     714    3655680    5120.0   non-object from codex-profile                     C       codex-profile
+      11      67584    6144.0   non-object from codex-profile                     C       codex-profile
+       9      64512    7168.0   non-object from codex-profile                     C       codex-profile
+      21     172032    8192.0   non-object from codex-profile                     C       codex-profile
+       7      71680   10240.0   non-object from codex-profile                     C       codex-profile
+      15     184320   12288.0   non-object from codex-profile                     C       codex-profile
+       2      28672   14336.0   non-object from codex-profile                     C       codex-profile
+      15     245760   16384.0   non-object from codex-profile                     C       codex-profile
+      11     225280   20480.0   non-object from codex-profile                     C       codex-profile
+       6     147456   24576.0   non-object from codex-profile                     C       codex-profile
+       8     229376   28672.0   non-object from codex-profile                     C       codex-profile
+       3      98304   32768.0   non-object from codex-profile                     C       codex-profile
+      18     884736   49152.0   non-object from codex-profile                     C       codex-profile
+       4     262144   65536.0   non-object from codex-profile                     C       codex-profile
+     141   13860864   98304.0   non-object from codex-profile                     C       codex-profile
+       1     114688  114688.0   non-object from codex-profile                     C       codex-profile
+      41    5373952  131072.0   non-object from codex-profile                     C       codex-profile
+      33    4866048  147456.0   non-object from codex-profile                     C       codex-profile
+       2     491520  245760.0   non-object from codex-profile                     C       codex-profile
+    1693      27088      16.0   non-object from libicucore.A.dylib                C       libicucore.A.dylib
+    1468      46976      32.0   non-object from libicucore.A.dylib                C       libicucore.A.dylib
+      38       1824      48.0   non-object from libicucore.A.dylib                C       libicucore.A.dylib
+       3        192      64.0   non-object from libicucore.A.dylib                C       libicucore.A.dylib
+      44       3520      80.0   non-object from libicucore.A.dylib                C       libicucore.A.dylib
+       4        384      96.0   non-object from libicucore.A.dylib                C       libicucore.A.dylib
+      23       2944     128.0   non-object from libicucore.A.dylib                C       libicucore.A.dylib
+     179      28640     160.0   non-object from libicucore.A.dylib                C       libicucore.A.dylib
+       1        512     512.0   non-object from libicucore.A.dylib                C       libicucore.A.dylib
+       1        896     896.0   non-object from libicucore.A.dylib                C       libicucore.A.dylib
+       1       2048    2048.0   non-object from libicucore.A.dylib                C       libicucore.A.dylib
+      40     122880    3072.0   non-object from libicucore.A.dylib                C       libicucore.A.dylib
+       2      12288    6144.0   non-object from libicucore.A.dylib                C       libicucore.A.dylib
+       2      32768   16384.0   non-object from libicucore.A.dylib                C       libicucore.A.dylib
+       2      49152   24576.0   non-object from libicucore.A.dylib                C       libicucore.A.dylib
+       1      98304   98304.0   non-object from libicucore.A.dylib                C       libicucore.A.dylib
+     507       8112      16.0   malloc in icu::copyInvariantChars(icu::UnicodeString const&, icu::FixedString&, UErrorCode&)  C++     libicucore.A.dylib
+       1         16      16.0   malloc in Security::MetaRecord::createAttribute(std::basic_string<char> const*, Security::CssmData const*, unsigned int, unsigned int)  C++     Security
+       1         32      32.0   malloc in Security::MetaRecord::createAttribute(std::basic_string<char> const*, Security::CssmData const*, unsigned int, unsigned int)  C++     Security
+     195       9360      48.0   malloc in Security::MetaRecord::createAttribute(std::basic_string<char> const*, Security::CssmData const*, unsigned int, unsigned int)  C++     Security
+     202      12928      64.0   malloc in Security::MetaRecord::createAttribute(std::basic_string<char> const*, Security::CssmData const*, unsigned int, unsigned int)  C++     Security
+      13       1664     128.0   malloc in Security::MetaRecord::createAttribute(std::basic_string<char> const*, Security::CssmData const*, unsigned int, unsigned int)  C++     Security
+     302      14496      48.0   malloc in _RINvMs6_NtCs8dcFMgvT7Af_9hashbrown3rawINtB6_8RawTablejE14reserve_rehashNCINvNtCs9tZD97WPXyy_8indexmap5inner8get_hashNtNtCs8Hh7wWMBHrQ_5alloc6string6StringNtNtCslIZCYm68U0X_10serde_json5value5ValueE0EB2w_  C       codex-profile
+      72       5760      80.0   malloc in _RINvMs6_NtCs8dcFMgvT7Af_9hashbrown3rawINtB6_8RawTablejE14reserve_rehashNCINvNtCs9tZD97WPXyy_8indexmap5inner8get_hashNtNtCs8Hh7wWMBHrQ_5alloc6string6StringNtNtCslIZCYm68U0X_10serde_json5value5ValueE0EB2w_  C       codex-profile
+      14       2240     160.0   malloc in _RINvMs6_NtCs8dcFMgvT7Af_9hashbrown3rawINtB6_8RawTablejE14reserve_rehashNCINvNtCs9tZD97WPXyy_8indexmap5inner8get_hashNtNtCs8Hh7wWMBHrQ_5alloc6string6StringNtNtCslIZCYm68U0X_10serde_json5value5ValueE0EB2w_  C       codex-profile
+       6       1920     320.0   malloc in _RINvMs6_NtCs8dcFMgvT7Af_9hashbrown3rawINtB6_8RawTablejE14reserve_rehashNCINvNtCs9tZD97WPXyy_8indexmap5inner8get_hashNtNtCs8Hh7wWMBHrQ_5alloc6string6StringNtNtCslIZCYm68U0X_10serde_json5value5ValueE0EB2w_  C       codex-profile
+       3       1920     640.0   malloc in _RINvMs6_NtCs8dcFMgvT7Af_9hashbrown3rawINtB6_8RawTablejE14reserve_rehashNCINvNtCs9tZD97WPXyy_8indexmap5inner8get_hashNtNtCs8Hh7wWMBHrQ_5alloc6string6StringNtNtCslIZCYm68U0X_10serde_json5value5ValueE0EB2w_  C       codex-profile
+      46       1472      32.0   CFString                                          ObjC    CoreFoundation
+     135       6480      48.0   CFString                                          ObjC    CoreFoundation
+     189      12096      64.0   CFString                                          ObjC    CoreFoundation
+      16       1280      80.0   CFString                                          ObjC    CoreFoundation
+       7        672      96.0   CFString                                          ObjC    CoreFoundation
+       1        112     112.0   CFString                                          ObjC    CoreFoundation
+       2        256     128.0   CFString                                          ObjC    CoreFoundation
+     366      11712      32.0   Metaclass.data (metaclass_rw_v2_t)                C       libobjc.A.dylib
+     366       5856      16.0   Class.data (class_rw_v2_t)                        C       libobjc.A.dylib
+       6        288      48.0   xpc_dictionary_t (Storage)                        C       libxpc.dylib
+      25       1600      64.0   xpc_dictionary_t (Storage)                        C       libxpc.dylib
+      23       1840      80.0   xpc_dictionary_t (Storage)                        C       libxpc.dylib
+       5        480      96.0   xpc_dictionary_t (Storage)                        C       libxpc.dylib
+      53       5936     112.0   xpc_dictionary_t (Storage)                        C       libxpc.dylib
+     122      15616     128.0   xpc_dictionary_t (Storage)                        C       libxpc.dylib
+      82      13120     160.0   xpc_dictionary_t (Storage)                        C       libxpc.dylib
+      17       3264     192.0   xpc_dictionary_t (Storage)                        C       libxpc.dylib
+      67       2144      32.0   malloc in _RNvMs9_NtCsfaVGUoTL0kC_11sqlx_sqlite10connectionNtB5_10Statements3get  C       codex-profile
+      10        480      48.0   malloc in _RNvMs9_NtCsfaVGUoTL0kC_11sqlx_sqlite10connectionNtB5_10Statements3get  C       codex-profile
+       7        448      64.0   malloc in _RNvMs9_NtCsfaVGUoTL0kC_11sqlx_sqlite10connectionNtB5_10Statements3get  C       codex-profile
+      15       1440      96.0   malloc in _RNvMs9_NtCsfaVGUoTL0kC_11sqlx_sqlite10connectionNtB5_10Statements3get  C       codex-profile
+       3        336     112.0   malloc in _RNvMs9_NtCsfaVGUoTL0kC_11sqlx_sqlite10connectionNtB5_10Statements3get  C       codex-profile
+       3        384     128.0   malloc in _RNvMs9_NtCsfaVGUoTL0kC_11sqlx_sqlite10connectionNtB5_10Statements3get  C       codex-profile
+      15       2400     160.0   malloc in _RNvMs9_NtCsfaVGUoTL0kC_11sqlx_sqlite10connectionNtB5_10Statements3get  C       codex-profile
+     161      30912     192.0   malloc in _RNvMs9_NtCsfaVGUoTL0kC_11sqlx_sqlite10connectionNtB5_10Statements3get  C       codex-profile
+       4        896     224.0   malloc in _RNvMs9_NtCsfaVGUoTL0kC_11sqlx_sqlite10connectionNtB5_10Statements3get  C       codex-profile
+       1        256     256.0   malloc in _RNvMs9_NtCsfaVGUoTL0kC_11sqlx_sqlite10connectionNtB5_10Statements3get  C       codex-profile
+       2        640     320.0   malloc in _RNvMs9_NtCsfaVGUoTL0kC_11sqlx_sqlite10connectionNtB5_10Statements3get  C       codex-profile
+       2        768     384.0   malloc in _RNvMs9_NtCsfaVGUoTL0kC_11sqlx_sqlite10connectionNtB5_10Statements3get  C       codex-profile
+       1        512     512.0   malloc in _RNvMs9_NtCsfaVGUoTL0kC_11sqlx_sqlite10connectionNtB5_10Statements3get  C       codex-profile
+       3       1920     640.0   malloc in _RNvMs9_NtCsfaVGUoTL0kC_11sqlx_sqlite10connectionNtB5_10Statements3get  C       codex-profile
+       1        896     896.0   malloc in _RNvMs9_NtCsfaVGUoTL0kC_11sqlx_sqlite10connectionNtB5_10Statements3get  C       codex-profile
+       4       6144    1536.0   malloc in _RNvMs9_NtCsfaVGUoTL0kC_11sqlx_sqlite10connectionNtB5_10Statements3get  C       codex-profile
+       3       5376    1792.0   malloc in _RNvMs9_NtCsfaVGUoTL0kC_11sqlx_sqlite10connectionNtB5_10Statements3get  C       codex-profile
+       2       4096    2048.0   malloc in _RNvMs9_NtCsfaVGUoTL0kC_11sqlx_sqlite10connectionNtB5_10Statements3get  C       codex-profile
+       1       2560    2560.0   malloc in _RNvMs9_NtCsfaVGUoTL0kC_11sqlx_sqlite10connectionNtB5_10Statements3get  C       codex-profile
+       1       3072    3072.0   malloc in _RNvMs9_NtCsfaVGUoTL0kC_11sqlx_sqlite10connectionNtB5_10Statements3get  C       codex-profile
+     127       2032      16.0   malloc in _RNvMs_NtNtNtCskNgcXO1ZZIP_14regex_automata3nfa8thompson7builderNtB4_7Builder5build  C       codex-profile
+      79       2528      32.0   malloc in _RNvMs_NtNtNtCskNgcXO1ZZIP_14regex_automata3nfa8thompson7builderNtB4_7Builder5build  C       codex-profile
+      36       1728      48.0   malloc in _RNvMs_NtNtNtCskNgcXO1ZZIP_14regex_automata3nfa8thompson7builderNtB4_7Builder5build  C       codex-profile
+       8        896     112.0   malloc in _RNvMs_NtNtNtCskNgcXO1ZZIP_14regex_automata3nfa8thompson7builderNtB4_7Builder5build  C       codex-profile
+       8       1280     160.0   malloc in _RNvMs_NtNtNtCskNgcXO1ZZIP_14regex_automata3nfa8thompson7builderNtB4_7Builder5build  C       codex-profile
+       8       3584     448.0   malloc in _RNvMs_NtNtNtCskNgcXO1ZZIP_14regex_automata3nfa8thompson7builderNtB4_7Builder5build  C       codex-profile
+     128       4096      32.0   malloc_with_options_outlined in cache_t::insert(objc_selector*, void (*)(), objc_object*)  C++     libobjc.A.dylib
+      65       4160      64.0   malloc_with_options_outlined in cache_t::insert(objc_selector*, void (*)(), objc_object*)  C++     libobjc.A.dylib
+      26       3328     128.0   malloc_with_options_outlined in cache_t::insert(objc_selector*, void (*)(), objc_object*)  C++     libobjc.A.dylib
+      16       4096     256.0   malloc_with_options_outlined in cache_t::insert(objc_selector*, void (*)(), objc_object*)  C++     libobjc.A.dylib
+       4       2048     512.0   malloc_with_options_outlined in cache_t::insert(objc_selector*, void (*)(), objc_object*)  C++     libobjc.A.dylib
+     131       4192      32.0   Class.methodCache._buckets (bucket_t)             C       libobjc.A.dylib
+      42       2688      64.0   Class.methodCache._buckets (bucket_t)             C       libobjc.A.dylib
+      39       4992     128.0   Class.methodCache._buckets (bucket_t)             C       libobjc.A.dylib
+      10       2560     256.0   Class.methodCache._buckets (bucket_t)             C       libobjc.A.dylib
+      13       6656     512.0   Class.methodCache._buckets (bucket_t)             C       libobjc.A.dylib
+       3       3072    1024.0   Class.methodCache._buckets (bucket_t)             C       libobjc.A.dylib
+     205      13120      64.0   pthread_mutex_t                                   C       libpthread.dylib
+     195      31200     160.0   malloc in _RINvMs6_NtCsdnfh2UXVlgZ_9hashbrown3rawINtB6_8RawTableTNtNtCs3bJEMBXHbwl_4core3any6TypeIdINtNtCs8Hh7wWMBHrQ_5alloc5boxed3BoxDNtBS_3AnyNtNtBU_6marker4SendNtB29_4SyncEL_EEE14reserve_rehashNCINvNtB8_3map11make_hasherBQ_B1o_INtNtBU_4hash18BuildHasherDefaultNtNtNtCs2DLZGfeyz02_18tracing_subscriber8registry10extensions8IdHasherEE0EB48_  C       codex-profile
+     155       4960      32.0   NSDictionary                                      ObjC    CoreFoundation
+      58       2784      48.0   calloc in parseFrameArgumentInfo                  C       CoreFoundation
+      26       1664      64.0   calloc in parseFrameArgumentInfo                  C       CoreFoundation
+      12        960      80.0   calloc in parseFrameArgumentInfo                  C       CoreFoundation
+       2        192      96.0   calloc in parseFrameArgumentInfo                  C       CoreFoundation
+       1        112     112.0   calloc in parseFrameArgumentInfo                  C       CoreFoundation
+      96       3072      32.0   Security::TypedMetaAttribute<Security::StringValue>  C++     Security
+      40       1920      48.0   malloc in Security::DbModifier::getDbVersion(bool)  C++     Security
+       1         64      64.0   malloc in Security::DbModifier::getDbVersion(bool)  C++     Security
+      18       1440      80.0   malloc in Security::DbModifier::getDbVersion(bool)  C++     Security
+      23       3680     160.0   malloc in Security::DbModifier::getDbVersion(bool)  C++     Security
+      71       4544      64.0   icu::UnicodeString                                C++     libicucore.A.dylib
+      56        896      16.0   malloc in _RNvNvNtCs8Hh7wWMBHrQ_5alloc3fmt6format12format_inner  C       codex-profile
+      14        672      48.0   malloc in _RNvNvNtCs8Hh7wWMBHrQ_5alloc3fmt6format12format_inner  C       codex-profile
+       1        128     128.0   malloc in _RNvNvNtCs8Hh7wWMBHrQ_5alloc3fmt6format12format_inner  C       codex-profile
+      44        704      16.0   malloc in _RNvMs1_NtCs3rYfUhSTIrP_9codex_mcp18tool_catalog_cacheNtB5_26McpToolCatalogCacheContext17publish_if_newest  C       codex-profile
+       8        256      32.0   malloc in _RNvMs1_NtCs3rYfUhSTIrP_9codex_mcp18tool_catalog_cacheNtB5_26McpToolCatalogCacheContext17publish_if_newest  C       codex-profile
+       1         64      64.0   malloc in _RNvMs1_NtCs3rYfUhSTIrP_9codex_mcp18tool_catalog_cacheNtB5_26McpToolCatalogCacheContext17publish_if_newest  C       codex-profile
+       2        192      96.0   malloc in _RNvMs1_NtCs3rYfUhSTIrP_9codex_mcp18tool_catalog_cacheNtB5_26McpToolCatalogCacheContext17publish_if_newest  C       codex-profile
+       3        384     128.0   malloc in _RNvMs1_NtCs3rYfUhSTIrP_9codex_mcp18tool_catalog_cacheNtB5_26McpToolCatalogCacheContext17publish_if_newest  C       codex-profile
+       2        320     160.0   malloc in _RNvMs1_NtCs3rYfUhSTIrP_9codex_mcp18tool_catalog_cacheNtB5_26McpToolCatalogCacheContext17publish_if_newest  C       codex-profile
+       2        384     192.0   malloc in _RNvMs1_NtCs3rYfUhSTIrP_9codex_mcp18tool_catalog_cacheNtB5_26McpToolCatalogCacheContext17publish_if_newest  C       codex-profile
+       1        320     320.0   malloc in _RNvMs1_NtCs3rYfUhSTIrP_9codex_mcp18tool_catalog_cacheNtB5_26McpToolCatalogCacheContext17publish_if_newest  C       codex-profile
+       1        384     384.0   malloc in _RNvMs1_NtCs3rYfUhSTIrP_9codex_mcp18tool_catalog_cacheNtB5_26McpToolCatalogCacheContext17publish_if_newest  C       codex-profile
+       1        768     768.0   malloc in _RNvMs1_NtCs3rYfUhSTIrP_9codex_mcp18tool_catalog_cacheNtB5_26McpToolCatalogCacheContext17publish_if_newest  C       codex-profile
+       1       7168    7168.0   malloc in _RNvMs1_NtCs3rYfUhSTIrP_9codex_mcp18tool_catalog_cacheNtB5_26McpToolCatalogCacheContext17publish_if_newest  C       codex-profile
+      61       1952      32.0   Security::TypedMetaAttribute<Security::UInt32Value>  C++     Security
+      60       3840      64.0   memalign in id2data(objc_object*, SyncKind, usage)  C       libobjc.A.dylib
+      51       3264      64.0   NSDictionary                                      ObjC    CoreFoundation
+       1        128     128.0   NSDictionary                                      ObjC    CoreFoundation
+       1        384     384.0   NSDictionary                                      ObjC    CoreFoundation
+       1       2048    2048.0   NSDictionary                                      ObjC    CoreFoundation
+      51       2448      48.0   NSMutableArray                                    ObjC    CoreFoundation
+      47       3008      64.0   OS_os_log                                         ObjC    libsystem_trace.dylib
+      28       1344      48.0   malloc in _RNvMNtNtCs4E4RYq8DLgj_5tokio7runtime7builderNtB2_7Builder5build  C       codex-profile
+       1         96      96.0   malloc in _RNvMNtNtCs4E4RYq8DLgj_5tokio7runtime7builderNtB2_7Builder5build  C       codex-profile
+       1        112     112.0   malloc in _RNvMNtNtCs4E4RYq8DLgj_5tokio7runtime7builderNtB2_7Builder5build  C       codex-profile
+      14       1792     128.0   malloc in _RNvMNtNtCs4E4RYq8DLgj_5tokio7runtime7builderNtB2_7Builder5build  C       codex-profile
+       1        224     224.0   malloc in _RNvMNtNtCs4E4RYq8DLgj_5tokio7runtime7builderNtB2_7Builder5build  C       codex-profile
+       1        640     640.0   malloc in _RNvMNtNtCs4E4RYq8DLgj_5tokio7runtime7builderNtB2_7Builder5build  C       codex-profile
+      46       3680      80.0   Class.data.readonly (class_ro_t)                  C       libobjc.A.dylib
+      24        384      16.0   NSMutableArray (Storage)                          C       CoreFoundation
+       9        288      32.0   NSMutableArray (Storage)                          C       CoreFoundation
+       3        144      48.0   NSMutableArray (Storage)                          C       CoreFoundation
+       1         80      80.0   NSMutableArray (Storage)                          C       CoreFoundation
+       1         96      96.0   NSMutableArray (Storage)                          C       CoreFoundation
+       3        384     128.0   NSMutableArray (Storage)                          C       CoreFoundation
+       1        160     160.0   NSMutableArray (Storage)                          C       CoreFoundation
+       4       1536     384.0   NSMutableArray (Storage)                          C       CoreFoundation
+      24       1152      48.0   CFData                                            ObjC    CoreFoundation
+       5        400      80.0   CFData                                            ObjC    CoreFoundation
+       1         96      96.0   CFData                                            ObjC    CoreFoundation
+       5        560     112.0   CFData                                            ObjC    CoreFoundation
+       1        128     128.0   CFData                                            ObjC    CoreFoundation
+       1        160     160.0   CFData                                            ObjC    CoreFoundation
+       2        384     192.0   CFData                                            ObjC    CoreFoundation
+       2        768     384.0   CFData                                            ObjC    CoreFoundation
+       1        640     640.0   CFData                                            ObjC    CoreFoundation
+       1      32768   32768.0   CFData                                            ObjC    CoreFoundation
+      42     129024    3072.0   malloc in dyld::ThreadLocalVariables::instantiateVariable(dyld::ThreadLocalVariables::Thunk const&)  C++     libdyld.dylib
+      42       5376     128.0   malloc in dyld::ThreadLocalVariables::addTermFunc(void (*)(void*), void*)  C++     libdyld.dylib
+      42       3360      80.0   dispatch_semaphore_t                              ObjC    libdispatch.dylib
+      41       2624      64.0   malloc in _RNvMs_NtNtCsdnanKjkF2cC_3std6thread6threadNtB4_6Thread3new  C       codex-profile
+      40    3932160   98304.0   malloc in _RNvNtNtNtCs4cBBxDAsvx2_5serde7private2de7content13content_clone  C       codex-profile
+       3        192      64.0   malloc in _RNvNtNtCs5EsvWa3HO1p_22codex_skills_extension6loader10host_merge31merge_host_skill_root_snapshots  C       codex-profile
+       8        768      96.0   malloc in _RNvNtNtCs5EsvWa3HO1p_22codex_skills_extension6loader10host_merge31merge_host_skill_root_snapshots  C       codex-profile
+      24       3072     128.0   malloc in _RNvNtNtCs5EsvWa3HO1p_22codex_skills_extension6loader10host_merge31merge_host_skill_root_snapshots  C       codex-profile
+       4        640     160.0   malloc in _RNvNtNtCs5EsvWa3HO1p_22codex_skills_extension6loader10host_merge31merge_host_skill_root_snapshots  C       codex-profile
+       1         32      32.0   non-object from libsystem_notify.dylib            C       libsystem_notify.dylib
+       1         48      48.0   non-object from libsystem_notify.dylib            C       libsystem_notify.dylib
+      15        960      64.0   non-object from libsystem_notify.dylib            C       libsystem_notify.dylib
+      22       2464     112.0   non-object from libsystem_notify.dylib            C       libsystem_notify.dylib
+      35        560      16.0   malloc in _RNvNtCs3rYfUhSTIrP_9codex_mcp11rmcp_client38regular_mcp_tool_info_from_listed_tool  C       codex-profile
+       4        128      32.0   malloc in _RNvNtCs3rYfUhSTIrP_9codex_mcp11rmcp_client38regular_mcp_tool_info_from_listed_tool  C       codex-profile
+      35       1680      48.0   malloc in _RNvMs2_NtCsfjPrzJ0qF1o_12string_cache11dynamic_setNtB5_3Set6insert  C       codex-profile
+       1        384     384.0   malloc in _RNvMs2_NtCsfjPrzJ0qF1o_12string_cache11dynamic_setNtB5_3Set6insert  C       codex-profile
+       1        448     448.0   malloc in _RNvMs2_NtCsfjPrzJ0qF1o_12string_cache11dynamic_setNtB5_3Set6insert  C       codex-profile
+       1      24576   24576.0   malloc in _RNvMs2_NtCsfjPrzJ0qF1o_12string_cache11dynamic_setNtB5_3Set6insert  C       codex-profile
+      37       1184      32.0   NSMutableDictionary                               ObjC    CoreFoundation
+       5        160      32.0   malloc in _RNvMs_NtCsioFYpyVTENG_16codex_app_server17message_processorNtB4_16MessageProcessor3new  C       codex-profile
+       5        240      48.0   malloc in _RNvMs_NtCsioFYpyVTENG_16codex_app_server17message_processorNtB4_16MessageProcessor3new  C       codex-profile
+       1         64      64.0   malloc in _RNvMs_NtCsioFYpyVTENG_16codex_app_server17message_processorNtB4_16MessageProcessor3new  C       codex-profile
+       6        480      80.0   malloc in _RNvMs_NtCsioFYpyVTENG_16codex_app_server17message_processorNtB4_16MessageProcessor3new  C       codex-profile
+       1         96      96.0   malloc in _RNvMs_NtCsioFYpyVTENG_16codex_app_server17message_processorNtB4_16MessageProcessor3new  C       codex-profile
+       7        784     112.0   malloc in _RNvMs_NtCsioFYpyVTENG_16codex_app_server17message_processorNtB4_16MessageProcessor3new  C       codex-profile
+       4        512     128.0   malloc in _RNvMs_NtCsioFYpyVTENG_16codex_app_server17message_processorNtB4_16MessageProcessor3new  C       codex-profile
+       1        160     160.0   malloc in _RNvMs_NtCsioFYpyVTENG_16codex_app_server17message_processorNtB4_16MessageProcessor3new  C       codex-profile
+       1        256     256.0   malloc in _RNvMs_NtCsioFYpyVTENG_16codex_app_server17message_processorNtB4_16MessageProcessor3new  C       codex-profile
+       3       1920     640.0   malloc in _RNvMs_NtCsioFYpyVTENG_16codex_app_server17message_processorNtB4_16MessageProcessor3new  C       codex-profile
+       1       1024    1024.0   malloc in _RNvMs_NtCsioFYpyVTENG_16codex_app_server17message_processorNtB4_16MessageProcessor3new  C       codex-profile
+      13        624      48.0   NSMutableDictionary (Storage)                     C       CoreFoundation
+       6        672     112.0   NSMutableDictionary (Storage)                     C       CoreFoundation
+       2        768     384.0   NSMutableDictionary (Storage)                     C       CoreFoundation
+       6       4608     768.0   NSMutableDictionary (Storage)                     C       CoreFoundation
+       2       2560    1280.0   NSMutableDictionary (Storage)                     C       CoreFoundation
+       4       8192    2048.0   NSMutableDictionary (Storage)                     C       CoreFoundation
+      33      12672     384.0   malloc in _RNvXNtNtCs4E4RYq8DLgj_5tokio6signal8registryNtB2_9EventInfoNtNtCs3bJEMBXHbwl_4core7default7Default7default  C       codex-profile
+      25       1200      48.0   malloc in _RINvMs6_NtCs8dcFMgvT7Af_9hashbrown3rawINtB6_8RawTablejE14reserve_rehashNCINvNtCs9tZD97WPXyy_8indexmap5inner8get_hashNtNtCs8Hh7wWMBHrQ_5alloc6string6StringNtNtCs28A3rxdoH4Q_4toml5value5ValueE0EB2w_  C       codex-profile
+       4        320      80.0   malloc in _RINvMs6_NtCs8dcFMgvT7Af_9hashbrown3rawINtB6_8RawTablejE14reserve_rehashNCINvNtCs9tZD97WPXyy_8indexmap5inner8get_hashNtNtCs8Hh7wWMBHrQ_5alloc6string6StringNtNtCs28A3rxdoH4Q_4toml5value5ValueE0EB2w_  C       codex-profile
+       4       1280     320.0   malloc in _RINvMs6_NtCs8dcFMgvT7Af_9hashbrown3rawINtB6_8RawTablejE14reserve_rehashNCINvNtCs9tZD97WPXyy_8indexmap5inner8get_hashNtNtCs8Hh7wWMBHrQ_5alloc6string6StringNtNtCs28A3rxdoH4Q_4toml5value5ValueE0EB2w_  C       codex-profile
+      28       1344      48.0   Class.data.extended (class_rw_ext_t)              C       libobjc.A.dylib
+      24        384      16.0   malloc in DefaultAllocator::malloc_typed_impl(unsigned long, unsigned long long)  C++     Security
+       2         64      32.0   malloc in DefaultAllocator::malloc_typed_impl(unsigned long, unsigned long long)  C++     Security
+       2         96      48.0   malloc in DefaultAllocator::malloc_typed_impl(unsigned long, unsigned long long)  C++     Security
+      25       1600      64.0   malloc in UDataMemory_createNewInstance           C       libicucore.A.dylib
+      23       1472      64.0   CFDictionary                                      ObjC    CoreFoundation
+      12        384      32.0   CFDictionary (Value Storage)                      C       CoreFoundation
+       2        128      64.0   CFDictionary (Value Storage)                      C       CoreFoundation
+       2        224     112.0   CFDictionary (Value Storage)                      C       CoreFoundation
+       1        192     192.0   CFDictionary (Value Storage)                      C       CoreFoundation
+       2        768     384.0   CFDictionary (Value Storage)                      C       CoreFoundation
+       1       1024    1024.0   CFDictionary (Value Storage)                      C       CoreFoundation
+       2       6144    3072.0   CFDictionary (Value Storage)                      C       CoreFoundation
+      14        224      16.0   malloc in _RNvNtCsdnanKjkF2cC_3std3env7vars_os    C       codex-profile
+       3         96      32.0   malloc in _RNvNtCsdnanKjkF2cC_3std3env7vars_os    C       codex-profile
+       5        400      80.0   malloc in _RNvNtCsdnanKjkF2cC_3std3env7vars_os    C       codex-profile
+       9        144      16.0   malloc in _RNvNtCsiCGbQLoOMi6_11codex_state6log_db14default_filter  C       codex-profile
+       9        288      32.0   malloc in _RNvNtCsiCGbQLoOMi6_11codex_state6log_db14default_filter  C       codex-profile
+       3        144      48.0   malloc in _RNvNtCsiCGbQLoOMi6_11codex_state6log_db14default_filter  C       codex-profile
+       1         16      16.0   non-object with no stack backtrace                C       <unknown>
+      10        320      32.0   non-object with no stack backtrace                C       <unknown>
+       2         96      48.0   non-object with no stack backtrace                C       <unknown>
+       3        192      64.0   non-object with no stack backtrace                C       <unknown>
+       1         80      80.0   non-object with no stack backtrace                C       <unknown>
+       1        640     640.0   non-object with no stack backtrace                C       <unknown>
+       1       1024    1024.0   non-object with no stack backtrace                C       <unknown>
+       1       1536    1536.0   non-object with no stack backtrace                C       <unknown>
+       1         48      48.0   calloc in _dispatch_unote_create                  C       libdispatch.dylib
+       5        320      64.0   calloc in _dispatch_unote_create                  C       libdispatch.dylib
+       7        560      80.0   calloc in _dispatch_unote_create                  C       libdispatch.dylib
+       2        224     112.0   calloc in _dispatch_unote_create                  C       libdispatch.dylib
+       5        640     128.0   calloc in _dispatch_unote_create                  C       libdispatch.dylib
+      12        384      32.0   NSArray                                           ObjC    CoreFoundation
+       5        240      48.0   NSArray                                           ObjC    CoreFoundation
+       3        192      64.0   NSArray                                           ObjC    CoreFoundation
+      13        208      16.0   malloc in _RNvMs_NtNtNtCsdnanKjkF2cC_3std3sys7process3envNtB4_10CommandEnv6remove  C       codex-profile
+       7        224      32.0   malloc in _RNvMs_NtNtNtCsdnanKjkF2cC_3std3sys7process3envNtB4_10CommandEnv6remove  C       codex-profile
+      10        320      32.0   CFDictionary (Key Storage)                        C       CoreFoundation
+       2        128      64.0   CFDictionary (Key Storage)                        C       CoreFoundation
+       2        224     112.0   CFDictionary (Key Storage)                        C       CoreFoundation
+       1        192     192.0   CFDictionary (Key Storage)                        C       CoreFoundation
+       2        768     384.0   CFDictionary (Key Storage)                        C       CoreFoundation
+       1       1024    1024.0   CFDictionary (Key Storage)                        C       CoreFoundation
+       1       3072    3072.0   CFDictionary (Key Storage)                        C       CoreFoundation
+      18        864      48.0   __NSMallocBlock__                                 ObjC    libsystem_blocks.dylib
+       1         64      64.0   __NSMallocBlock__                                 ObjC    libsystem_blocks.dylib
+      19        912      48.0   malloc in _RNvXs_NtNtCskRXDRYxqhaT_17opentelemetry_sdk7metrics5meterNtB4_8SdkMeterNtNtCsidGcsMPCYBV_13opentelemetry7metrics18InstrumentProvider11u64_counter  C       codex-profile
+      19        608      32.0   Security::TypedMetaAttribute<Security::BlobValue>  C++     Security
+      19        608      32.0   Security::TypedMetaAttribute<Security::MultiUInt32Value>  C++     Security
+       1         32      32.0   Class.data.methods (method_array_t)               C       libobjc.A.dylib
+       2        128      64.0   Class.data.methods (method_array_t)               C       libobjc.A.dylib
+       3        240      80.0   Class.data.methods (method_array_t)               C       libobjc.A.dylib
+       2        224     112.0   Class.data.methods (method_array_t)               C       libobjc.A.dylib
+       2        256     128.0   Class.data.methods (method_array_t)               C       libobjc.A.dylib
+       3        480     160.0   Class.data.methods (method_array_t)               C       libobjc.A.dylib
+       3        576     192.0   Class.data.methods (method_array_t)               C       libobjc.A.dylib
+       1        256     256.0   Class.data.methods (method_array_t)               C       libobjc.A.dylib
+       1        512     512.0   Class.data.methods (method_array_t)               C       libobjc.A.dylib
+      14        224      16.0   malloc in std::vector<Security::MetaAttribute const*>::__emplace_back_slow_path<Security::MetaAttribute const*>(Security::MetaAttribute const*&&)  C++     Security
+       2         64      32.0   malloc in std::vector<Security::MetaAttribute const*>::__emplace_back_slow_path<Security::MetaAttribute const*>(Security::MetaAttribute const*&&)  C++     Security
+       2        128      64.0   malloc in std::vector<Security::MetaAttribute const*>::__emplace_back_slow_path<Security::MetaAttribute const*>(Security::MetaAttribute const*&&)  C++     Security
+      13       4160     320.0   malloc in _RNvMs2_NtCs5h8zR7m1LQK_12codex_config5stateNtB5_16ConfigLayerStack3new  C       codex-profile
+       3       4608    1536.0   malloc in _RNvMs2_NtCs5h8zR7m1LQK_12codex_config5stateNtB5_16ConfigLayerStack3new  C       codex-profile
+      16        768      48.0   Class (objc_class)                                C       libobjc.A.dylib
+      16        256      16.0   malloc in _RNvXsH_NtCs5h8zR7m1LQK_12codex_config19config_requirementsNtB5_18ConfigRequirementsINtNtCs3bJEMBXHbwl_4core7convert7TryFromNtB5_29ConfigRequirementsWithSourcesE8try_from  C       codex-profile
+      14       3584     256.0   memalign in _RNvMNtNtCs4E4RYq8DLgj_5tokio7runtime7builderNtB2_7Builder5build  C       codex-profile
+       1       1792    1792.0   memalign in _RNvMNtNtCs4E4RYq8DLgj_5tokio7runtime7builderNtB2_7Builder5build  C       codex-profile
+      15       2400     160.0   CFPrefsPlistSource                                ObjC    CoreFoundation
+      14       5376     384.0   malloc in _RINvNtNtCsdnanKjkF2cC_3std3sys9backtrace28___rust_begin_short_backtraceNCNCNvMs_NtNtCsfaVGUoTL0kC_11sqlx_sqlite10connection6workerNtB1g_16ConnectionWorker9establish00uEB1k_  C       codex-profile
+       7        560      80.0   malloc in _RNvMs0_NtCstdtO7ZzkFg_17codex_http_client23route_aware_client_poolNtB5_20RouteAwareClientPool12with_builder  C       codex-profile
+       7        672      96.0   malloc in _RNvMs0_NtCstdtO7ZzkFg_17codex_http_client23route_aware_client_poolNtB5_20RouteAwareClientPool12with_builder  C       codex-profile
+       7        112      16.0   calloc in _fetchInitializingClassList(bool)       C       libobjc.A.dylib
+       7        224      32.0   calloc in _fetchInitializingClassList(bool)       C       libobjc.A.dylib
+      10        160      16.0   malloc in _RNvMs2_Cs8d5XGa2gEJ8_25codex_model_provider_infoNtB5_17ModelProviderInfo22create_openai_provider  C       codex-profile
+       4        128      32.0   malloc in _RNvMs2_Cs8d5XGa2gEJ8_25codex_model_provider_infoNtB5_17ModelProviderInfo22create_openai_provider  C       codex-profile
+      13       1664     128.0   dispatch_queue_t (serial)                         ObjC    libdispatch.dylib
+       2         32      16.0   malloc in _RNvMs5_CsdGk4WYjNmge_18codex_file_watcherNtB5_21FileWatcherSubscriber14register_paths  C       codex-profile
+       2         64      32.0   malloc in _RNvMs5_CsdGk4WYjNmge_18codex_file_watcherNtB5_21FileWatcherSubscriber14register_paths  C       codex-profile
+       2        160      80.0   malloc in _RNvMs5_CsdGk4WYjNmge_18codex_file_watcherNtB5_21FileWatcherSubscriber14register_paths  C       codex-profile
+       6        576      96.0   malloc in _RNvMs5_CsdGk4WYjNmge_18codex_file_watcherNtB5_21FileWatcherSubscriber14register_paths  C       codex-profile
+       1        192     192.0   malloc in _RNvMs5_CsdGk4WYjNmge_18codex_file_watcherNtB5_21FileWatcherSubscriber14register_paths  C       codex-profile
+      13        832      64.0   calloc in _dispatch_source_set_handler            C       libdispatch.dylib
+      13        624      48.0   malloc in _RNvXs_NtNtCskRXDRYxqhaT_17opentelemetry_sdk7metrics5meterNtB4_8SdkMeterNtNtCsidGcsMPCYBV_13opentelemetry7metrics18InstrumentProvider13f64_histogram  C       codex-profile
+      12      15360    1280.0   calloc in __CFTSDGetTable                         C       CoreFoundation
+       4         64      16.0   malloc in _RNvMsj_NtNtCskNgcXO1ZZIP_14regex_automata4meta5regexNtB5_7Builder5build  C       codex-profile
+       4        192      48.0   malloc in _RNvMsj_NtNtCskNgcXO1ZZIP_14regex_automata4meta5regexNtB5_7Builder5build  C       codex-profile
+       4       6144    1536.0   malloc in _RNvMsj_NtNtCskNgcXO1ZZIP_14regex_automata4meta5regexNtB5_7Builder5build  C       codex-profile
+       4         64      16.0   malloc in _RNvNtCs5h8zR7m1LQK_12codex_config23model_provider_defaults22apply_default_gcp_auth  C       codex-profile
+       4        128      32.0   malloc in _RNvNtCs5h8zR7m1LQK_12codex_config23model_provider_defaults22apply_default_gcp_auth  C       codex-profile
+       4        320      80.0   malloc in _RNvNtCs5h8zR7m1LQK_12codex_config23model_provider_defaults22apply_default_gcp_auth  C       codex-profile
+      12        192      16.0   malloc in _RNvMNtNtCsjIXqfcz7nOe_9codex_tui10chatwidget13service_tiersNtB4_10ChatWidget26sync_service_tier_commands  C       codex-profile
+       7        112      16.0   _realloc in _RNvMs_NtNtCskNgcXO1ZZIP_14regex_automata3dfa5denseNtB4_7Builder14build_from_nfa  C       codex-profile
+       2       4096    2048.0   _realloc in _RNvMs_NtNtCskNgcXO1ZZIP_14regex_automata3dfa5denseNtB4_7Builder14build_from_nfa  C       codex-profile
+       1       4096    4096.0   _realloc in _RNvMs_NtNtCskNgcXO1ZZIP_14regex_automata3dfa5denseNtB4_7Builder14build_from_nfa  C       codex-profile
+       1       8192    8192.0   _realloc in _RNvMs_NtNtCskNgcXO1ZZIP_14regex_automata3dfa5denseNtB4_7Builder14build_from_nfa  C       codex-profile
+      11       1408     128.0   dispatch_source_t                                 ObjC    libdispatch.dylib
+       5        240      48.0   CFArray                                           ObjC    CoreFoundation
+       4        256      64.0   CFArray                                           ObjC    CoreFoundation
+       1         96      96.0   CFArray                                           ObjC    CoreFoundation
+       1        448     448.0   CFArray                                           ObjC    CoreFoundation
+      11        528      48.0   malloc in -[NSXPCInterface _locked_methodInfoForSelector:createIfNecessary:]  C       Foundation
+       6         96      16.0   malloc in _RNvXs_NvMs_NtNtCs8Hh7wWMBHrQ_5alloc3ffi5c_strNtB9_7CString3newRShNtB4_11SpecNewImpl13spec_new_impl  C       codex-profile
+       1         32      32.0   malloc in _RNvXs_NvMs_NtNtCs8Hh7wWMBHrQ_5alloc3ffi5c_strNtB9_7CString3newRShNtB4_11SpecNewImpl13spec_new_impl  C       codex-profile
+       2         96      48.0   malloc in _RNvXs_NvMs_NtNtCs8Hh7wWMBHrQ_5alloc3ffi5c_strNtB9_7CString3newRShNtB4_11SpecNewImpl13spec_new_impl  C       codex-profile
+       1         80      80.0   malloc in _RNvXs_NvMs_NtNtCs8Hh7wWMBHrQ_5alloc3ffi5c_strNtB9_7CString3newRShNtB4_11SpecNewImpl13spec_new_impl  C       codex-profile
+       1        112     112.0   malloc in _RNvXs_NvMs_NtNtCs8Hh7wWMBHrQ_5alloc3ffi5c_strNtB9_7CString3newRShNtB4_11SpecNewImpl13spec_new_impl  C       codex-profile
+       6         96      16.0   malloc in _addToStatCache                         C       Foundation
+       1         32      32.0   malloc in _addToStatCache                         C       Foundation
+       1         48      48.0   malloc in _addToStatCache                         C       Foundation
+       3        240      80.0   malloc in _addToStatCache                         C       Foundation
+       1         16      16.0   malloc in _RNvMs5_NtCsj8ymgCZLTY2_10codex_core14thread_managerNtB5_13ThreadManager3new  C       codex-profile
+       1         32      32.0   malloc in _RNvMs5_NtCsj8ymgCZLTY2_10codex_core14thread_managerNtB5_13ThreadManager3new  C       codex-profile
+       3        240      80.0   malloc in _RNvMs5_NtCsj8ymgCZLTY2_10codex_core14thread_managerNtB5_13ThreadManager3new  C       codex-profile
+       1        112     112.0   malloc in _RNvMs5_NtCsj8ymgCZLTY2_10codex_core14thread_managerNtB5_13ThreadManager3new  C       codex-profile
+       1        160     160.0   malloc in _RNvMs5_NtCsj8ymgCZLTY2_10codex_core14thread_managerNtB5_13ThreadManager3new  C       codex-profile
+       1        320     320.0   malloc in _RNvMs5_NtCsj8ymgCZLTY2_10codex_core14thread_managerNtB5_13ThreadManager3new  C       codex-profile
+       1       1536    1536.0   malloc in _RNvMs5_NtCsj8ymgCZLTY2_10codex_core14thread_managerNtB5_13ThreadManager3new  C       codex-profile
+       1       1792    1792.0   malloc in _RNvMs5_NtCsj8ymgCZLTY2_10codex_core14thread_managerNtB5_13ThreadManager3new  C       codex-profile
+       3        144      48.0   Swift.StringStorage                               Swift   libswiftCore.dylib
+       2        128      64.0   Swift.StringStorage                               Swift   libswiftCore.dylib
+       3        240      80.0   Swift.StringStorage                               Swift   libswiftCore.dylib
+       1        112     112.0   Swift.StringStorage                               Swift   libswiftCore.dylib
+       1        128     128.0   Swift.StringStorage                               Swift   libswiftCore.dylib
+       6         96      16.0   malloc in _RNvMs2_Cs8d5XGa2gEJ8_25codex_model_provider_infoNtB5_17ModelProviderInfo30create_amazon_bedrock_provider  C       codex-profile
+       4        128      32.0   malloc in _RNvMs2_Cs8d5XGa2gEJ8_25codex_model_provider_infoNtB5_17ModelProviderInfo30create_amazon_bedrock_provider  C       codex-profile
+       8        128      16.0   malloc in _RNvNtCs3rYfUhSTIrP_9codex_mcp3mcp28codex_apps_mcp_server_config  C       codex-profile
+       2         64      32.0   malloc in _RNvNtCs3rYfUhSTIrP_9codex_mcp3mcp28codex_apps_mcp_server_config  C       codex-profile
+       9      36864    4096.0   @autoreleasepool content                          C       libobjc.A.dylib
+       9       1440     160.0   CFPrefsManagedSource                              ObjC    CoreFoundation
+       6        384      64.0   malloc in _RNvMs1_NtCsiCGbQLoOMi6_11codex_state6sqliteNtB5_12SqliteConfig37from_sqlite_home_with_nfs_enforcement  C       codex-profile
+       3        336     112.0   malloc in _RNvMs1_NtCsiCGbQLoOMi6_11codex_state6sqliteNtB5_12SqliteConfig37from_sqlite_home_with_nfs_enforcement  C       codex-profile
+       9        432      48.0   CFSet                                             ObjC    CoreFoundation
+       9        288      32.0   NSMethodSignature                                 ObjC    CoreFoundation
+       9        288      32.0   NSMethodSignature._frameDescriptor (struct NSMethodFrameDescriptor)  C       CoreFoundation
+       7        112      16.0   malloc in _RNvXs4_NtCs8Hh7wWMBHrQ_5alloc6stringNtB5_6StringNtNtCs3bJEMBXHbwl_4core5clone5Clone5clone  C       codex-profile
+       2         96      48.0   malloc in _RNvXs4_NtCs8Hh7wWMBHrQ_5alloc6stringNtB5_6StringNtNtCs3bJEMBXHbwl_4core5clone5Clone5clone  C       codex-profile
+       9        144      16.0   malloc in uprv_strdup                             C       libicucore.A.dylib
+       5       3840     768.0   _realloc in _RNvMs_NtNtNtCskNgcXO1ZZIP_14regex_automata3nfa8thompson7builderNtB4_7Builder5build  C       codex-profile
+       1       1536    1536.0   _realloc in _RNvMs_NtNtNtCskNgcXO1ZZIP_14regex_automata3nfa8thompson7builderNtB4_7Builder5build  C       codex-profile
+       1       6144    6144.0   _realloc in _RNvMs_NtNtNtCskNgcXO1ZZIP_14regex_automata3nfa8thompson7builderNtB4_7Builder5build  C       codex-profile
+       1      24576   24576.0   _realloc in _RNvMs_NtNtNtCskNgcXO1ZZIP_14regex_automata3nfa8thompson7builderNtB4_7Builder5build  C       codex-profile
+       8       1280     160.0   CFPrefsSuiteSearchListSource                      ObjC    CoreFoundation
+       4         64      16.0   malloc in _RNvMs2_NtNtCsifRDHNHlvrZ_7reqwest10async_impl6clientNtB5_13ClientBuilder5build  C       codex-profile
+       2         96      48.0   malloc in _RNvMs2_NtNtCsifRDHNHlvrZ_7reqwest10async_impl6clientNtB5_13ClientBuilder5build  C       codex-profile
+       1        192     192.0   malloc in _RNvMs2_NtNtCsifRDHNHlvrZ_7reqwest10async_impl6clientNtB5_13ClientBuilder5build  C       codex-profile
+       1        896     896.0   malloc in _RNvMs2_NtNtCsifRDHNHlvrZ_7reqwest10async_impl6clientNtB5_13ClientBuilder5build  C       codex-profile
+       1         16      16.0   NSSet                                             ObjC    CoreFoundation
+       1         80      80.0   NSSet                                             ObjC    CoreFoundation
+       5        640     128.0   NSSet                                             ObjC    CoreFoundation
+       1        384     384.0   NSSet                                             ObjC    CoreFoundation
+       4        320      80.0   malloc in _RNvMs4_NtNtCskNgcXO1ZZIP_14regex_automata4meta5regexNtB5_9RegexInfo3new  C       codex-profile
+       4        768     192.0   malloc in _RNvMs4_NtNtCskNgcXO1ZZIP_14regex_automata4meta5regexNtB5_9RegexInfo3new  C       codex-profile
+       8       1024     128.0   memalign in _RNvMs0_NtNtCseWchJ49BKx8_8arc_swap4debt4listNtB5_4Node3get  C       codex-profile
+       1         16      16.0   malloc in swift::ConcurrentReadableHashMap<swift::HashMapElementWrapper<swift::GenericCacheEntry>, swift::Mutex>::getOrInsertExternallyLocked<swift::MetadataCacheKey, std::pair<swift::GenericCacheEntry*, bool> swift::StableAddressConcurrentReadableHashMap<swift::GenericCacheEntry, swift::TaggedMetadataAllocator<(unsigned short)14>, swift::Mutex>::getOrInsert<swift::MetadataCacheKey, swift::MetadataWaitQueue::Worker&, swift::MetadataRequest&, swift::TargetTypeContextDescriptor<swift::InProcess> const*&, void const* const*&>(swift::MetadataCacheKey, swift::MetadataWaitQueue::Worker&, swift::MetadataRequest&, swift::TargetTypeContextDescriptor<swift::InProcess> const*&, void const* const*&)::'lambda'(swift::HashMapElementWrapper<swift::GenericCacheEntry>*, bool)>(swift::MetadataCacheKey, std::pair<swift::GenericCacheEntry*, bool> swift::StableAddressConcurrentReadableHashMap<swift::GenericCacheEntry, swift::TaggedMetadataAllocator<(unsigned short)14>, swift::Mutex>::getOrInsert<swift::MetadataCacheKey, swift::MetadataWaitQueue::Worker&, swift::MetadataRequest&, swift::TargetTypeContextDescriptor<swift::InProcess> const*&, void const* const*&>(swift::MetadataCacheKey, swift::MetadataWaitQueue::Worker&, swift::MetadataRequest&, swift::TargetTypeContextDescriptor<swift::InProcess> const*&, void const* const*&)::'lambda'(swift::HashMapElementWrapper<swift::GenericCacheEntry>*, bool) const&)  C++     libswiftCore.dylib
+       2         64      32.0   malloc in swift::ConcurrentReadableHashMap<swift::HashMapElementWrapper<swift::GenericCacheEntry>, swift::Mutex>::getOrInsertExternallyLocked<swift::MetadataCacheKey, std::pair<swift::GenericCacheEntry*, bool> swift::StableAddressConcurrentReadableHashMap<swift::GenericCacheEntry, swift::TaggedMetadataAllocator<(unsigned short)14>, swift::Mutex>::getOrInsert<swift::MetadataCacheKey, swift::MetadataWaitQueue::Worker&, swift::MetadataRequest&, swift::TargetTypeContextDescriptor<swift::InProcess> const*&, void const* const*&>(swift::MetadataCacheKey, swift::MetadataWaitQueue::Worker&, swift::MetadataRequest&, swift::TargetTypeContextDescriptor<swift::InProcess> const*&, void const* const*&)::'lambda'(swift::HashMapElementWrapper<swift::GenericCacheEntry>*, bool)>(swift::MetadataCacheKey, std::pair<swift::GenericCacheEntry*, bool> swift::StableAddressConcurrentReadableHashMap<swift::GenericCacheEntry, swift::TaggedMetadataAllocator<(unsigned short)14>, swift::Mutex>::getOrInsert<swift::MetadataCacheKey, swift::MetadataWaitQueue::Worker&, swift::MetadataRequest&, swift::TargetTypeContextDescriptor<swift::InProcess> const*&, void const* const*&>(swift::MetadataCacheKey, swift::MetadataWaitQueue::Worker&, swift::MetadataRequest&, swift::TargetTypeContextDescriptor<swift::InProcess> const*&, void const* const*&)::'lambda'(swift::HashMapElementWrapper<swift::GenericCacheEntry>*, bool) const&)  C++     libswiftCore.dylib
+       2         96      48.0   malloc in swift::ConcurrentReadableHashMap<swift::HashMapElementWrapper<swift::GenericCacheEntry>, swift::Mutex>::getOrInsertExternallyLocked<swift::MetadataCacheKey, std::pair<swift::GenericCacheEntry*, bool> swift::StableAddressConcurrentReadableHashMap<swift::GenericCacheEntry, swift::TaggedMetadataAllocator<(unsigned short)14>, swift::Mutex>::getOrInsert<swift::MetadataCacheKey, swift::MetadataWaitQueue::Worker&, swift::MetadataRequest&, swift::TargetTypeContextDescriptor<swift::InProcess> const*&, void const* const*&>(swift::MetadataCacheKey, swift::MetadataWaitQueue::Worker&, swift::MetadataRequest&, swift::TargetTypeContextDescriptor<swift::InProcess> const*&, void const* const*&)::'lambda'(swift::HashMapElementWrapper<swift::GenericCacheEntry>*, bool)>(swift::MetadataCacheKey, std::pair<swift::GenericCacheEntry*, bool> swift::StableAddressConcurrentReadableHashMap<swift::GenericCacheEntry, swift::TaggedMetadataAllocator<(unsigned short)14>, swift::Mutex>::getOrInsert<swift::MetadataCacheKey, swift::MetadataWaitQueue::Worker&, swift::MetadataRequest&, swift::TargetTypeContextDescriptor<swift::InProcess> const*&, void const* const*&>(swift::MetadataCacheKey, swift::MetadataWaitQueue::Worker&, swift::MetadataRequest&, swift::TargetTypeContextDescriptor<swift::InProcess> const*&, void const* const*&)::'lambda'(swift::HashMapElementWrapper<swift::GenericCacheEntry>*, bool) const&)  C++     libswiftCore.dylib
+       1        160     160.0   malloc in swift::ConcurrentReadableHashMap<swift::HashMapElementWrapper<swift::GenericCacheEntry>, swift::Mutex>::getOrInsertExternallyLocked<swift::MetadataCacheKey, std::pair<swift::GenericCacheEntry*, bool> swift::StableAddressConcurrentReadableHashMap<swift::GenericCacheEntry, swift::TaggedMetadataAllocator<(unsigned short)14>, swift::Mutex>::getOrInsert<swift::MetadataCacheKey, swift::MetadataWaitQueue::Worker&, swift::MetadataRequest&, swift::TargetTypeContextDescriptor<swift::InProcess> const*&, void const* const*&>(swift::MetadataCacheKey, swift::MetadataWaitQueue::Worker&, swift::MetadataRequest&, swift::TargetTypeContextDescriptor<swift::InProcess> const*&, void const* const*&)::'lambda'(swift::HashMapElementWrapper<swift::GenericCacheEntry>*, bool)>(swift::MetadataCacheKey, std::pair<swift::GenericCacheEntry*, bool> swift::StableAddressConcurrentReadableHashMap<swift::GenericCacheEntry, swift::TaggedMetadataAllocator<(unsigned short)14>, swift::Mutex>::getOrInsert<swift::MetadataCacheKey, swift::MetadataWaitQueue::Worker&, swift::MetadataRequest&, swift::TargetTypeContextDescriptor<swift::InProcess> const*&, void const* const*&>(swift::MetadataCacheKey, swift::MetadataWaitQueue::Worker&, swift::MetadataRequest&, swift::TargetTypeContextDescriptor<swift::InProcess> const*&, void const* const*&)::'lambda'(swift::HashMapElementWrapper<swift::GenericCacheEntry>*, bool) const&)  C++     libswiftCore.dylib
+       1        256     256.0   malloc in swift::ConcurrentReadableHashMap<swift::HashMapElementWrapper<swift::GenericCacheEntry>, swift::Mutex>::getOrInsertExternallyLocked<swift::MetadataCacheKey, std::pair<swift::GenericCacheEntry*, bool> swift::StableAddressConcurrentReadableHashMap<swift::GenericCacheEntry, swift::TaggedMetadataAllocator<(unsigned short)14>, swift::Mutex>::getOrInsert<swift::MetadataCacheKey, swift::MetadataWaitQueue::Worker&, swift::MetadataRequest&, swift::TargetTypeContextDescriptor<swift::InProcess> const*&, void const* const*&>(swift::MetadataCacheKey, swift::MetadataWaitQueue::Worker&, swift::MetadataRequest&, swift::TargetTypeContextDescriptor<swift::InProcess> const*&, void const* const*&)::'lambda'(swift::HashMapElementWrapper<swift::GenericCacheEntry>*, bool)>(swift::MetadataCacheKey, std::pair<swift::GenericCacheEntry*, bool> swift::StableAddressConcurrentReadableHashMap<swift::GenericCacheEntry, swift::TaggedMetadataAllocator<(unsigned short)14>, swift::Mutex>::getOrInsert<swift::MetadataCacheKey, swift::MetadataWaitQueue::Worker&, swift::MetadataRequest&, swift::TargetTypeContextDescriptor<swift::InProcess> const*&, void const* const*&>(swift::MetadataCacheKey, swift::MetadataWaitQueue::Worker&, swift::MetadataRequest&, swift::TargetTypeContextDescriptor<swift::InProcess> const*&, void const* const*&)::'lambda'(swift::HashMapElementWrapper<swift::GenericCacheEntry>*, bool) const&)  C++     libswiftCore.dylib
+       1        320     320.0   malloc in swift::ConcurrentReadableHashMap<swift::HashMapElementWrapper<swift::GenericCacheEntry>, swift::Mutex>::getOrInsertExternallyLocked<swift::MetadataCacheKey, std::pair<swift::GenericCacheEntry*, bool> swift::StableAddressConcurrentReadableHashMap<swift::GenericCacheEntry, swift::TaggedMetadataAllocator<(unsigned short)14>, swift::Mutex>::getOrInsert<swift::MetadataCacheKey, swift::MetadataWaitQueue::Worker&, swift::MetadataRequest&, swift::TargetTypeContextDescriptor<swift::InProcess> const*&, void const* const*&>(swift::MetadataCacheKey, swift::MetadataWaitQueue::Worker&, swift::MetadataRequest&, swift::TargetTypeContextDescriptor<swift::InProcess> const*&, void const* const*&)::'lambda'(swift::HashMapElementWrapper<swift::GenericCacheEntry>*, bool)>(swift::MetadataCacheKey, std::pair<swift::GenericCacheEntry*, bool> swift::StableAddressConcurrentReadableHashMap<swift::GenericCacheEntry, swift::TaggedMetadataAllocator<(unsigned short)14>, swift::Mutex>::getOrInsert<swift::MetadataCacheKey, swift::MetadataWaitQueue::Worker&, swift::MetadataRequest&, swift::TargetTypeContextDescriptor<swift::InProcess> const*&, void const* const*&>(swift::MetadataCacheKey, swift::MetadataWaitQueue::Worker&, swift::MetadataRequest&, swift::TargetTypeContextDescriptor<swift::InProcess> const*&, void const* const*&)::'lambda'(swift::HashMapElementWrapper<swift::GenericCacheEntry>*, bool) const&)  C++     libswiftCore.dylib
+       4         64      16.0   malloc in _RNvNtCsjIXqfcz7nOe_9codex_tui18app_server_session27model_preset_from_api_model  C       codex-profile
+       4        768     192.0   malloc in _RNvNtCsjIXqfcz7nOe_9codex_tui18app_server_session27model_preset_from_api_model  C       codex-profile
+       1         32      32.0   malloc in _RNvMs1_NtCsaXOGEN1Q3VY_18codex_thread_store5localNtB5_16LocalThreadStore3new  C       codex-profile
+       2         96      48.0   malloc in _RNvMs1_NtCsaXOGEN1Q3VY_18codex_thread_store5localNtB5_16LocalThreadStore3new  C       codex-profile
+       1         64      64.0   malloc in _RNvMs1_NtCsaXOGEN1Q3VY_18codex_thread_store5localNtB5_16LocalThreadStore3new  C       codex-profile
+       1         80      80.0   malloc in _RNvMs1_NtCsaXOGEN1Q3VY_18codex_thread_store5localNtB5_16LocalThreadStore3new  C       codex-profile
+       3        336     112.0   malloc in _RNvMs1_NtCsaXOGEN1Q3VY_18codex_thread_store5localNtB5_16LocalThreadStore3new  C       codex-profile
+       5        320      64.0   malloc in CSSM_ModuleLoad                         C       Security
+       3        240      80.0   malloc in CSSM_ModuleLoad                         C       Security
+       8        512      64.0   NSXPCInterface                                    ObjC    Foundation
+       2         64      32.0   malloc in _RNvMs_NtCsjIXqfcz7nOe_9codex_tui16app_event_senderNtB4_14AppEventSender3new  C       codex-profile
+       2         96      48.0   malloc in _RNvMs_NtCsjIXqfcz7nOe_9codex_tui16app_event_senderNtB4_14AppEventSender3new  C       codex-profile
+       2        128      64.0   malloc in _RNvMs_NtCsjIXqfcz7nOe_9codex_tui16app_event_senderNtB4_14AppEventSender3new  C       codex-profile
+       2        160      80.0   malloc in _RNvMs_NtCsjIXqfcz7nOe_9codex_tui16app_event_senderNtB4_14AppEventSender3new  C       codex-profile
+       7        336      48.0   malloc in objc_initializeClassPair_internal(objc_class*, char const*, objc_class*, objc_class*)  C       libobjc.A.dylib
+       1         64      64.0   malloc in objc_initializeClassPair_internal(objc_class*, char const*, objc_class*, objc_class*)  C       libobjc.A.dylib
+       7        224      32.0   CFSet (Value Storage)                             C       CoreFoundation
+       1        112     112.0   CFSet (Value Storage)                             C       CoreFoundation
+       4         64      16.0   malloc in _RNvMs_NtNtNtCsdnanKjkF2cC_3std3sys7process3envNtB4_10CommandEnv3set  C       codex-profile
+       2         64      32.0   malloc in _RNvMs_NtNtNtCsdnanKjkF2cC_3std3sys7process3envNtB4_10CommandEnv3set  C       codex-profile
+       1         48      48.0   malloc in _RNvMs_NtNtNtCsdnanKjkF2cC_3std3sys7process3envNtB4_10CommandEnv3set  C       codex-profile
+       1        160     160.0   malloc in _RNvMs_NtNtNtCsdnanKjkF2cC_3std3sys7process3envNtB4_10CommandEnv3set  C       codex-profile
+       4         64      16.0   malloc in _RNvCs8d5XGa2gEJ8_25codex_model_provider_info33create_oss_provider_with_base_url  C       codex-profile
+       4        128      32.0   malloc in _RNvCs8d5XGa2gEJ8_25codex_model_provider_info33create_oss_provider_with_base_url  C       codex-profile
+       7        112      16.0   malloc in swift::_getWitnessTable(swift::TargetProtocolConformanceDescriptor<swift::InProcess> const*, swift::TargetMetadata<swift::InProcess> const*, void const* const*)  C++     libswiftCore.dylib
+       1         64      64.0   malloc in swift::_getWitnessTable(swift::TargetProtocolConformanceDescriptor<swift::InProcess> const*, swift::TargetMetadata<swift::InProcess> const*, void const* const*)  C++     libswiftCore.dylib
+       8        128      16.0   NSMutableDictionary.cow (struct __cow_state_t)    C       CoreFoundation
+       8        128      16.0   malloc in _RNvMs_NtCsfaVGUoTL0kC_11sqlx_sqlite7optionsNtB4_20SqliteConnectOptions3new  C       codex-profile
+       7      17920    2560.0   calloc in weak_resize(weak_table_t*, unsigned long)  C       libobjc.A.dylib
+       1         16      16.0   malloc in _RNvMNtCs3NnTXbzFnxV_17codex_exec_server11environmentNtB2_18EnvironmentManager13from_snapshot  C       codex-profile
+       1         32      32.0   malloc in _RNvMNtCs3NnTXbzFnxV_17codex_exec_server11environmentNtB2_18EnvironmentManager13from_snapshot  C       codex-profile
+       1         48      48.0   malloc in _RNvMNtCs3NnTXbzFnxV_17codex_exec_server11environmentNtB2_18EnvironmentManager13from_snapshot  C       codex-profile
+       1        160     160.0   malloc in _RNvMNtCs3NnTXbzFnxV_17codex_exec_server11environmentNtB2_18EnvironmentManager13from_snapshot  C       codex-profile
+       1        192     192.0   malloc in _RNvMNtCs3NnTXbzFnxV_17codex_exec_server11environmentNtB2_18EnvironmentManager13from_snapshot  C       codex-profile
+       1        512     512.0   malloc in _RNvMNtCs3NnTXbzFnxV_17codex_exec_server11environmentNtB2_18EnvironmentManager13from_snapshot  C       codex-profile
+       1       1024    1024.0   malloc in _RNvMNtCs3NnTXbzFnxV_17codex_exec_server11environmentNtB2_18EnvironmentManager13from_snapshot  C       codex-profile
+       7        896     128.0   malloc in _RNvMs4_NtNtCsbLlLl2fSBbs_10tokio_util4sync18cancellation_tokenNtB5_17CancellationToken11child_token  C       codex-profile
+       7        560      80.0   malloc in _fetchInitializingClassList(bool)       C       libobjc.A.dylib
+       5        320      64.0   NSURL                                             ObjC    CoreFoundation
+       2        192      96.0   NSURL                                             ObjC    CoreFoundation
+       7        448      64.0   malloc in objc_object::sidetable_retain(bool)     C++     libobjc.A.dylib
+       7        224      32.0   NSNumber                                          ObjC    CoreFoundation
+       7        112      16.0   malloc in swift_getSingletonMetadata              C       libswiftCore.dylib
+       6       7680    1280.0   malloc in _RINvMs6_NtCsdnfh2UXVlgZ_9hashbrown3rawINtB6_8RawTableTNtNtCsjkYrj1rarfZ_4axum7routing7RouteIdINtBS_8EndpointuEEE14reserve_rehashNCINvNtB8_3map11make_hasherBQ_B1t_NtNtNtCsdnanKjkF2cC_3std4hash6random11RandomStateE0EBU_  C       codex-profile
+       1         32      32.0   Class.data.methods.lists (method_list_t)          C       libobjc.A.dylib
+       1         64      64.0   Class.data.methods.lists (method_list_t)          C       libobjc.A.dylib
+       1        112     112.0   Class.data.methods.lists (method_list_t)          C       libobjc.A.dylib
+       1        224     224.0   Class.data.methods.lists (method_list_t)          C       libobjc.A.dylib
+       2       2560    1280.0   Class.data.methods.lists (method_list_t)          C       libobjc.A.dylib
+       6       1344     224.0   malloc in _RINvMs6_NtCsdnfh2UXVlgZ_9hashbrown3rawINtB6_8RawTableTNtNtCs8Hh7wWMBHrQ_5alloc6string6StringNtCs7EAPmv1QzOY_27codex_utils_redacted_string14RedactedStringEE14reserve_rehashNCINvNtB8_3map11make_hasherBQ_B1s_NtNtNtCsdnanKjkF2cC_3std4hash6random11RandomStateE0ECs8d5XGa2gEJ8_25codex_model_provider_info  C       codex-profile
+       1         16      16.0   malloc in _RNvMs2_NtCs3rYfUhSTIrP_9codex_mcp7runtimeNtB5_10McpRuntime5empty  C       codex-profile
+       1         32      32.0   malloc in _RNvMs2_NtCs3rYfUhSTIrP_9codex_mcp7runtimeNtB5_10McpRuntime5empty  C       codex-profile
+       1         48      48.0   malloc in _RNvMs2_NtCs3rYfUhSTIrP_9codex_mcp7runtimeNtB5_10McpRuntime5empty  C       codex-profile
+       1         96      96.0   malloc in _RNvMs2_NtCs3rYfUhSTIrP_9codex_mcp7runtimeNtB5_10McpRuntime5empty  C       codex-profile
+       1        384     384.0   malloc in _RNvMs2_NtCs3rYfUhSTIrP_9codex_mcp7runtimeNtB5_10McpRuntime5empty  C       codex-profile
+       1        640     640.0   malloc in _RNvMs2_NtCs3rYfUhSTIrP_9codex_mcp7runtimeNtB5_10McpRuntime5empty  C       codex-profile
+       2         96      48.0   malloc in _RNvMsa_CsdGk4WYjNmge_18codex_file_watcherNtB5_11FileWatcher3new  C       codex-profile
+       2        320     160.0   malloc in _RNvMsa_CsdGk4WYjNmge_18codex_file_watcherNtB5_11FileWatcher3new  C       codex-profile
+       2        448     224.0   malloc in _RNvMsa_CsdGk4WYjNmge_18codex_file_watcherNtB5_11FileWatcher3new  C       codex-profile
+       1         16      16.0   malloc in _FSEventStreamCreate                    C       FSEvents
+       1         32      32.0   malloc in _FSEventStreamCreate                    C       FSEvents
+       1         48      48.0   malloc in _FSEventStreamCreate                    C       FSEvents
+       1         96      96.0   malloc in _FSEventStreamCreate                    C       FSEvents
+       1        112     112.0   malloc in _FSEventStreamCreate                    C       FSEvents
+       1        512     512.0   malloc in _FSEventStreamCreate                    C       FSEvents
+       3         48      16.0   malloc in _RNvMsC_NtCs7XXJ8QW0voJ_10regex_lite6stringNtB5_12RegexBuilder5build  C       codex-profile
+       1         48      48.0   malloc in _RNvMsC_NtCs7XXJ8QW0voJ_10regex_lite6stringNtB5_12RegexBuilder5build  C       codex-profile
+       2        384     192.0   malloc in _RNvMsC_NtCs7XXJ8QW0voJ_10regex_lite6stringNtB5_12RegexBuilder5build  C       codex-profile
+       2         96      48.0   malloc in _RNvMNtCsioFYpyVTENG_16codex_app_server14config_managerNtB2_13ConfigManager3new  C       codex-profile
+       3        192      64.0   malloc in _RNvMNtCsioFYpyVTENG_16codex_app_server14config_managerNtB2_13ConfigManager3new  C       codex-profile
+       1        112     112.0   malloc in _RNvMNtCsioFYpyVTENG_16codex_app_server14config_managerNtB2_13ConfigManager3new  C       codex-profile
+       6        384      64.0   malloc in std::map<std::basic_string<char>, Security::Plugin*>::operator[](std::basic_string<char>&&)  C++     Security
+       2         64      32.0   malloc in _RNvMs_NtCsjIXqfcz7nOe_9codex_tui16app_event_senderNtB4_14AppEventSender9new_scope  C       codex-profile
+       2         96      48.0   malloc in _RNvMs_NtCsjIXqfcz7nOe_9codex_tui16app_event_senderNtB4_14AppEventSender9new_scope  C       codex-profile
+       2        128      64.0   malloc in _RNvMs_NtCsjIXqfcz7nOe_9codex_tui16app_event_senderNtB4_14AppEventSender9new_scope  C       codex-profile
+       6         96      16.0   Security::StaticPlugin                            C++     Security
+       6         96      16.0   malloc in _RNvMNtNtCs2cYVPZOTdsA_10codex_otel6events17session_telemetryNtB2_16SessionTelemetry3new  C       codex-profile
+       1        768     768.0   calloc in _RegisterFilePropertyProvider           C       CoreServicesInternal
+       1       5120    5120.0   calloc in _RegisterFilePropertyProvider           C       CoreServicesInternal
+       2      20480   10240.0   calloc in _RegisterFilePropertyProvider           C       CoreServicesInternal
+       1      12288   12288.0   calloc in _RegisterFilePropertyProvider           C       CoreServicesInternal
+       5       1920     384.0   calloc in nw_hash_table_create_internal(unsigned int, unsigned int, void const* (*)(void const*, unsigned int*), unsigned int (*)(void const*, unsigned int), bool (*)(void const*, void const*, unsigned int), void (*)(void*), void* (*)(void*))  C       Network
+       5       1280     256.0   memalign in _RNvMNtNtNtCs4E4RYq8DLgj_5tokio7runtime2io16registration_setNtB2_15RegistrationSet8allocate  C       codex-profile
+       5       1120     224.0   malloc in _RINvMs6_NtCsdnfh2UXVlgZ_9hashbrown3rawINtB6_8RawTableTNtNtCs8Hh7wWMBHrQ_5alloc6string6StringBQ_EE14reserve_rehashNCINvNtB8_3map11make_hasherBQ_BQ_NtNtNtCsdnanKjkF2cC_3std4hash6random11RandomStateE0ECs8kb8Rg6on2Y_18security_framework  C       codex-profile
+       5        800     160.0   dispatch_mach_t                                   ObjC    libdispatch.dylib
+       3         96      32.0   malloc in _RNvNtCs2wGIp5T3S9G_18codex_cloud_config13bundle_loader28chatgpt_config_bundle_loader  C       codex-profile
+       1         96      96.0   malloc in _RNvNtCs2wGIp5T3S9G_18codex_cloud_config13bundle_loader28chatgpt_config_bundle_loader  C       codex-profile
+       1        320     320.0   malloc in _RNvNtCs2wGIp5T3S9G_18codex_cloud_config13bundle_loader28chatgpt_config_bundle_loader  C       codex-profile
+       5        480      96.0   xpc_dictionary_t                                  ObjC    libxpc.dylib
+       3         48      16.0   malloc in _RNvMs_NtCsj8ymgCZLTY2_10codex_core23thread_startup_metadataNtB4_21ThreadStartupMetadata27to_session_configured_event  C       codex-profile
+       1         80      80.0   malloc in _RNvMs_NtCsj8ymgCZLTY2_10codex_core23thread_startup_metadataNtB4_21ThreadStartupMetadata27to_session_configured_event  C       codex-profile
+       1        192     192.0   malloc in _RNvMs_NtCsj8ymgCZLTY2_10codex_core23thread_startup_metadataNtB4_21ThreadStartupMetadata27to_session_configured_event  C       codex-profile
+       3        144      48.0   Swift._ContiguousArrayStorage<Swift.UInt8>        Swift   libswiftCore.dylib
+       1         64      64.0   Swift._ContiguousArrayStorage<Swift.UInt8>        Swift   libswiftCore.dylib
+       1         96      96.0   Swift._ContiguousArrayStorage<Swift.UInt8>        Swift   libswiftCore.dylib
+       3         48      16.0   malloc in _RNvXs1_NtNtNtCs5vqSXR1LUkM_4rmcp9transport22streamable_http_server5towerNtB5_26StreamableHttpServerConfigNtNtCs3bJEMBXHbwl_4core7default7Default7default  C       codex-profile
+       1         80      80.0   malloc in _RNvXs1_NtNtNtCs5vqSXR1LUkM_4rmcp9transport22streamable_http_server5towerNtB5_26StreamableHttpServerConfigNtNtCs3bJEMBXHbwl_4core7default7Default7default  C       codex-profile
+       1        128     128.0   malloc in _RNvXs1_NtNtNtCs5vqSXR1LUkM_4rmcp9transport22streamable_http_server5towerNtB5_26StreamableHttpServerConfigNtNtCs3bJEMBXHbwl_4core7default7Default7default  C       codex-profile
+       5        240      48.0   malloc in _RNvMNtNtNtCsdnanKjkF2cC_3std4sync4mpmc7contextNtB2_7Context3new  C       codex-profile
+       5        240      48.0   malloc in std::map<char const*, unsigned int>::insert[abi:nqe220106](std::pair<char const* const, unsigned int>&&)  C++     Security
+       5        240      48.0   malloc in std::map<unsigned int, AttachmentMaker*>::operator[](unsigned int&&)  C++     Security
+       3         48      16.0   malloc in _RNvMs1_NtCshwNYAbRo5hV_7matchit6escapeNtB5_12UnescapedRef8to_owned  C       codex-profile
+       1         32      32.0   malloc in _RNvMs1_NtCshwNYAbRo5hV_7matchit6escapeNtB5_12UnescapedRef8to_owned  C       codex-profile
+       1         48      48.0   malloc in _RNvMs1_NtCshwNYAbRo5hV_7matchit6escapeNtB5_12UnescapedRef8to_owned  C       codex-profile
+       4         64      16.0   malloc in _RNvMs2_NtCs3rYfUhSTIrP_9codex_mcp6serverNtB5_17McpServerMetadata3new  C       codex-profile
+       1         32      32.0   malloc in _RNvMs2_NtCs3rYfUhSTIrP_9codex_mcp6serverNtB5_17McpServerMetadata3new  C       codex-profile
+       1         64      64.0   malloc in _RNvMs3_NtCsl7zVqyq7kSG_12aho_corasick3dfaNtB5_7Builder24build_from_noncontiguous  C       codex-profile
+       1        192     192.0   malloc in _RNvMs3_NtCsl7zVqyq7kSG_12aho_corasick3dfaNtB5_7Builder24build_from_noncontiguous  C       codex-profile
+       1       2560    2560.0   malloc in _RNvMs3_NtCsl7zVqyq7kSG_12aho_corasick3dfaNtB5_7Builder24build_from_noncontiguous  C       codex-profile
+       1      20480   20480.0   malloc in _RNvMs3_NtCsl7zVqyq7kSG_12aho_corasick3dfaNtB5_7Builder24build_from_noncontiguous  C       codex-profile
+       4      16384    4096.0   malloc in _RNvNtNtCskNgcXO1ZZIP_14regex_automata4meta8strategy3new  C       codex-profile
+       1         16      16.0   calloc in icu::DateTimePatternGenerator::DateTimePatternGenerator(UErrorCode&)  C++     libicucore.A.dylib
+       1        160     160.0   calloc in icu::DateTimePatternGenerator::DateTimePatternGenerator(UErrorCode&)  C++     libicucore.A.dylib
+       1        448     448.0   calloc in icu::DateTimePatternGenerator::DateTimePatternGenerator(UErrorCode&)  C++     libicucore.A.dylib
+       1       3584    3584.0   calloc in icu::DateTimePatternGenerator::DateTimePatternGenerator(UErrorCode&)  C++     libicucore.A.dylib
+       2        320     160.0   malloc in _RNvMNtNtCskNgcXO1ZZIP_14regex_automata4util9prefilterNtB2_9Prefilter11from_choice  C       codex-profile
+       2       1280     640.0   malloc in _RNvMNtNtCskNgcXO1ZZIP_14regex_automata4util9prefilterNtB2_9Prefilter11from_choice  C       codex-profile
+       4       1280     320.0   xpc_connection_t                                  ObjC    libxpc.dylib
+       2        224     112.0   malloc in _RNvXs3_NtCstdtO7ZzkFg_17codex_http_client14network_policyNtB5_23NetworkPolicyControllerNtNtCs3bJEMBXHbwl_4core7default7Default7default  C       codex-profile
+       2        768     384.0   malloc in _RNvXs3_NtCstdtO7ZzkFg_17codex_http_client14network_policyNtB5_23NetworkPolicyControllerNtNtCs3bJEMBXHbwl_4core7default7Default7default  C       codex-profile
+       2         32      16.0   malloc in _RNvMNtCs1ewbR585172_11codex_hooks8registryNtB2_5Hooks3new  C       codex-profile
+       1         48      48.0   malloc in _RNvMNtCs1ewbR585172_11codex_hooks8registryNtB2_5Hooks3new  C       codex-profile
+       1        640     640.0   malloc in _RNvMNtCs1ewbR585172_11codex_hooks8registryNtB2_5Hooks3new  C       codex-profile
+       4        640     160.0   CFPrefsSearchListSource                           ObjC    CoreFoundation
+       2        256     128.0   calloc in color_space_state_create_icc_with_profile  C       CoreGraphics
+       2        320     160.0   calloc in color_space_state_create_icc_with_profile  C       CoreGraphics
+       4        448     112.0   CGColorSpace                                      CFType  CoreGraphics
+       4        448     112.0   calloc in si_destination_lookup                   C       libsystem_info.dylib
+       4        448     112.0   malloc in _RINvMs6_NtCsdnfh2UXVlgZ_9hashbrown3rawINtB6_8RawTableTNtNtNtNtCskNgcXO1ZZIP_14regex_automata4util11determinize5state5StateNtNtBW_10primitives7StateIDEE14reserve_rehashNCINvNtB8_3map11make_hasherBQ_B1W_NtNtNtCsdnanKjkF2cC_3std4hash6random11RandomStateE0EBY_  C       codex-profile
+       1         64      64.0   malloc in _RNvMs1_NtNtCsl7zVqyq7kSG_12aho_corasick6packed3apiNtB5_7Builder5build  C       codex-profile
+       2        192      96.0   malloc in _RNvMs1_NtNtCsl7zVqyq7kSG_12aho_corasick6packed3apiNtB5_7Builder5build  C       codex-profile
+       1        192     192.0   malloc in _RNvMs1_NtNtCsl7zVqyq7kSG_12aho_corasick6packed3apiNtB5_7Builder5build  C       codex-profile
+       2        192      96.0   CGColor                                           CFType  CoreGraphics
+       2        224     112.0   CGColor                                           CFType  CoreGraphics
+       1         48      48.0   malloc in _RNvMNtNtCsivu6PoTyrd7_5hyper4body8incomingNtB2_8Incoming11new_channel  C       codex-profile
+       1         64      64.0   malloc in _RNvMNtNtCsivu6PoTyrd7_5hyper4body8incomingNtB2_8Incoming11new_channel  C       codex-profile
+       1         96      96.0   malloc in _RNvMNtNtCsivu6PoTyrd7_5hyper4body8incomingNtB2_8Incoming11new_channel  C       codex-profile
+       1        192     192.0   malloc in _RNvMNtNtCsivu6PoTyrd7_5hyper4body8incomingNtB2_8Incoming11new_channel  C       codex-profile
+       4        320      80.0   calloc in _RNvMs_NtNtCskNgcXO1ZZIP_14regex_automata3dfa5denseNtB4_7Builder14build_from_nfa  C       codex-profile
+       1         32      32.0   malloc in _RNvMNtCsioFYpyVTENG_16codex_app_server17message_processorNtB2_22ConnectionSessionState9with_auth  C       codex-profile
+       1         64      64.0   malloc in _RNvMNtCsioFYpyVTENG_16codex_app_server17message_processorNtB2_22ConnectionSessionState9with_auth  C       codex-profile
+       1         96      96.0   malloc in _RNvMNtCsioFYpyVTENG_16codex_app_server17message_processorNtB2_22ConnectionSessionState9with_auth  C       codex-profile
+       1        128     128.0   malloc in _RNvMNtCsioFYpyVTENG_16codex_app_server17message_processorNtB2_22ConnectionSessionState9with_auth  C       codex-profile
+       1         32      32.0   malloc in _RNvNtCs5EsvWa3HO1p_22codex_skills_extension12host_service27config_skill_root_cache_key  C       codex-profile
+       3        288      96.0   malloc in _RNvNtCs5EsvWa3HO1p_22codex_skills_extension12host_service27config_skill_root_cache_key  C       codex-profile
+       4        320      80.0   malloc in std::basic_string<char>::__init_copy_ctor_external(char const*, unsigned long)  C++     Security
+       1         16      16.0   xpc_string_t (Storage)                            C       libxpc.dylib
+       1         32      32.0   xpc_string_t (Storage)                            C       libxpc.dylib
+       2        160      80.0   xpc_string_t (Storage)                            C       libxpc.dylib
+       4        192      48.0   _NSStateMarker                                    ObjC    AppKit
+       2         64      32.0   calloc in swift::ConcurrentReadableHashMap<swift::HashMapElementWrapper<swift::GenericCacheEntry>, swift::Mutex>::resize(swift::ConcurrentReadableHashMap<swift::HashMapElementWrapper<swift::GenericCacheEntry>, swift::Mutex>::IndexStorage, unsigned char, swift::HashMapElementWrapper<swift::GenericCacheEntry>*)  C++     libswiftCore.dylib
+       2        128      64.0   calloc in swift::ConcurrentReadableHashMap<swift::HashMapElementWrapper<swift::GenericCacheEntry>, swift::Mutex>::resize(swift::ConcurrentReadableHashMap<swift::HashMapElementWrapper<swift::GenericCacheEntry>, swift::Mutex>::IndexStorage, unsigned char, swift::HashMapElementWrapper<swift::GenericCacheEntry>*)  C++     libswiftCore.dylib
+       3         96      32.0   malloc in Security::MappingHandle<long>::MappingHandle()  C++     Security
+       1         96      96.0   malloc in Security::MappingHandle<long>::MappingHandle()  C++     Security
+       4        192      48.0   malloc in _RNvMs_NtCs7QIZuAn9oMY_5bytes9bytes_mutNtB4_8BytesMut8split_to  C       codex-profile
+       4        192      48.0   xpc_string_t                                      ObjC    libxpc.dylib
+       4        128      32.0   CFString (Storage)                                C       CoreFoundation
+       4        128      32.0   NSTaggedPointerStringCStringContainer             ObjC    CoreFoundation
+       4        128      32.0   malloc in _RNvCs8d5XGa2gEJ8_25codex_model_provider_info24built_in_model_providers  C       codex-profile
+       3         48      16.0   malloc in _RNvNtNtCsioFYpyVTENG_16codex_app_server18request_processors14thread_summary36thread_settings_from_config_snapshot  C       codex-profile
+       1         80      80.0   malloc in _RNvNtNtCsioFYpyVTENG_16codex_app_server18request_processors14thread_summary36thread_settings_from_config_snapshot  C       codex-profile
+       4         64      16.0   NSArray                                           ObjC    CoreFoundation
+       4         64      16.0   malloc in _RNvNtCsdeN761YQia_20codex_models_manager10model_info20model_info_from_slug  C       codex-profile
+       1         48      48.0   malloc in _RINvCsjIXqfcz7nOe_9codex_tui10box_futureNCNvMNtNtB2_3app7startupNtBJ_3App3run0NCNCINvB2_15run_ratatui_appNCNCNvNtB2_21startup_orchestration14run_main_inner0si_0E0sf_0EB2_  C       codex-profile
+       1         80      80.0   malloc in _RINvCsjIXqfcz7nOe_9codex_tui10box_futureNCNvMNtNtB2_3app7startupNtBJ_3App3run0NCNCINvB2_15run_ratatui_appNCNCNvNtB2_21startup_orchestration14run_main_inner0si_0E0sf_0EB2_  C       codex-profile
+       1     344064  344064.0   malloc in _RINvCsjIXqfcz7nOe_9codex_tui10box_futureNCNvMNtNtB2_3app7startupNtBJ_3App3run0NCNCINvB2_15run_ratatui_appNCNCNvNtB2_21startup_orchestration14run_main_inner0si_0E0sf_0EB2_  C       codex-profile
+       1         16      16.0   malloc in _RNvMs2_NtCsdeN761YQia_20codex_models_manager7managerNtB5_19OpenAiModelsManager13with_settings  C       codex-profile
+       1        384     384.0   malloc in _RNvMs2_NtCsdeN761YQia_20codex_models_manager7managerNtB5_19OpenAiModelsManager13with_settings  C       codex-profile
+       1      49152   49152.0   malloc in _RNvMs2_NtCsdeN761YQia_20codex_models_manager7managerNtB5_19OpenAiModelsManager13with_settings  C       codex-profile
+       2         32      16.0   malloc in _RNvMNtCsjIXqfcz7nOe_9codex_tui13model_catalogNtB2_12ModelCatalog3new  C       codex-profile
+       1       7168    7168.0   malloc in _RNvMNtCsjIXqfcz7nOe_9codex_tui13model_catalogNtB2_12ModelCatalog3new  C       codex-profile
+       2       2560    1280.0   malloc in _RNvXNtNtCsllYjUlrwo1v_9crossterm5event4readNtB2_19InternalEventReaderNtNtCs3bJEMBXHbwl_4core7default7Default7default  C       codex-profile
+       1       1536    1536.0   malloc in _RNvXNtNtCsllYjUlrwo1v_9crossterm5event4readNtB2_19InternalEventReaderNtNtCs3bJEMBXHbwl_4core7default7Default7default  C       codex-profile
+       2         64      32.0   CFDictionary (Weak Key Storage)                   C       CoreFoundation
+       1       3072    3072.0   CFDictionary (Weak Key Storage)                   C       CoreFoundation
+       3       1344     448.0   malloc in _RNvXs2_NtCs5h8zR7m1LQK_12codex_config19cloud_config_bundleNtB5_23CloudConfigBundlePolicyNtNtCs3bJEMBXHbwl_4core7default7Default7default  C       codex-profile
+       1        256     256.0   NetworkAgent.NetworkAgentBackingClass.data._position (malloc)          Network
+       1        384     384.0   NetworkAgent.NetworkAgentBackingClass.data._position (malloc)          Network
+       1        448     448.0   NetworkAgent.NetworkAgentBackingClass.data._position (malloc)          Network
+       2        512     256.0   ColorSyncProfile                                  CFType  ColorSync
+       1        512     512.0   ColorSyncProfile                                  CFType  ColorSync
+       1         48      48.0   malloc in _RNvMNtNtCsiCGbQLoOMi6_11codex_state7runtime11reclamationNtB2_23SqliteReclamationWorker5spawn  C       codex-profile
+       2        768     384.0   malloc in _RNvMNtNtCsiCGbQLoOMi6_11codex_state7runtime11reclamationNtB2_23SqliteReclamationWorker5spawn  C       codex-profile
+       1         48      48.0   malloc in _RNvXNtCsioFYpyVTENG_16codex_app_server14turn_admissionNtB2_13TurnAdmissionNtNtCs3bJEMBXHbwl_4core7default7Default7default  C       codex-profile
+       2        768     384.0   malloc in _RNvXNtCsioFYpyVTENG_16codex_app_server14turn_admissionNtB2_13TurnAdmissionNtNtCs3bJEMBXHbwl_4core7default7Default7default  C       codex-profile
+       3        768     256.0   calloc in os_set_32_ptr_init                      C       libsystem_collections.dylib
+       3        672     224.0   icu::OlsonTimeZone                                C++     libicucore.A.dylib
+       3        480     160.0   icu::SimpleTimeZone                               C++     libicucore.A.dylib
+       2         64      32.0   malloc in _RNvMs8_NtNtCsj8ymgCZLTY2_10codex_core5tools19executed_tool_callsNtB5_17ExecutedToolCalls3new  C       codex-profile
+       1        384     384.0   malloc in _RNvMs8_NtNtCsj8ymgCZLTY2_10codex_core5tools19executed_tool_callsNtB5_17ExecutedToolCalls3new  C       codex-profile
+       3        336     112.0   calloc in _CFBundleGetResolvedStringTableCache    C       CoreFoundation
+       3        336     112.0   malloc in _RNvNtNtCs4E4RYq8DLgj_5tokio4time8interval8interval  C       codex-profile
+       1         96      96.0   malloc in _RNvXNtCs3rYfUhSTIrP_9codex_mcp18tool_catalog_cacheNtB2_19McpToolCatalogCacheNtNtCs3bJEMBXHbwl_4core7default7Default7default  C       codex-profile
+       2        224     112.0   malloc in _RNvXNtCs3rYfUhSTIrP_9codex_mcp18tool_catalog_cacheNtB2_19McpToolCatalogCacheNtNtCs3bJEMBXHbwl_4core7default7Default7default  C       codex-profile
+       1         80      80.0   malloc in _RNvMNtNtCsj8ymgCZLTY2_10codex_core5tools9code_modeNtB2_15CodeModeService3new  C       codex-profile
+       1         96      96.0   malloc in _RNvMNtNtCsj8ymgCZLTY2_10codex_core5tools9code_modeNtB2_15CodeModeService3new  C       codex-profile
+       1        128     128.0   malloc in _RNvMNtNtCsj8ymgCZLTY2_10codex_core5tools9code_modeNtB2_15CodeModeService3new  C       codex-profile
+       3        288      96.0   NetworkAgent.NetworkAgentBackingClass             Swift   Network
+       1         80      80.0   Swift._ContiguousArrayStorage<Swift.String>       Swift   libswiftCore.dylib
+       2        192      96.0   Swift._ContiguousArrayStorage<Swift.String>       Swift   libswiftCore.dylib
+       3        240      80.0   NSHashTable                                       ObjC    Foundation
+       3        240      80.0   _CharacterSet                                     Swift   Foundation
+       3        240      80.0   malloc in _RNvMCscF48Nh1igYY_25codex_utils_absolute_pathNtB2_15AbsolutePathBuf11to_path_buf  C       codex-profile
+       3        240      80.0   malloc in _RNvMs_NtCs5h8zR7m1LQK_12codex_config6loaderNtB4_19ProjectTrustContext14saved_decision  C       codex-profile
+       2        128      64.0   malloc in _RNvMs_NtCsj8ymgCZLTY2_10codex_core3mcpNtB4_10McpManager19new_with_extensions  C       codex-profile
+       1         80      80.0   malloc in _RNvMs_NtCsj8ymgCZLTY2_10codex_core3mcpNtB4_10McpManager19new_with_extensions  C       codex-profile
+       3        192      64.0   calloc in _dispatch_apply_with_attr_f             C       libdispatch.dylib
+       1         32      32.0   malloc in _RNvMs_NtCs6S0d4t4vHMz_15codex_analytics6clientNtB4_20AnalyticsEventsQueue3new  C       codex-profile
+       2        160      80.0   malloc in _RNvMs_NtCs6S0d4t4vHMz_15codex_analytics6clientNtB4_20AnalyticsEventsQueue3new  C       codex-profile
+       2         64      32.0   malloc in _RNvMs1_NtCs3rYfUhSTIrP_9codex_mcp11rmcp_clientNtB5_18AsyncManagedClient3new  C       codex-profile
+       1        112     112.0   malloc in _RNvMs1_NtCs3rYfUhSTIrP_9codex_mcp11rmcp_clientNtB5_18AsyncManagedClient3new  C       codex-profile
+       1         32      32.0   malloc in _RNvMs9_NtCsj8ymgCZLTY2_10codex_core6configNtB5_6Config25workspace_routing_context  C       codex-profile
+       1         64      64.0   malloc in _RNvMs9_NtCsj8ymgCZLTY2_10codex_core6configNtB5_6Config25workspace_routing_context  C       codex-profile
+       1         80      80.0   malloc in _RNvMs9_NtCsj8ymgCZLTY2_10codex_core6configNtB5_6Config25workspace_routing_context  C       codex-profile
+       2         96      48.0   NSMethodSignature._typeString (char[])            C       CoreFoundation
+       1         64      64.0   NSMethodSignature._typeString (char[])            C       CoreFoundation
+       2         96      48.0   malloc in typeStringRetain                        C       CoreFoundation
+       1         64      64.0   malloc in typeStringRetain                        C       CoreFoundation
+       2         64      32.0   malloc in _RNvMNtNtCsj8ymgCZLTY2_10codex_core6config12auth_keyringNtB4_6Config11auth_config  C       codex-profile
+       1         80      80.0   malloc in _RNvMNtNtCsj8ymgCZLTY2_10codex_core6config12auth_keyringNtB4_6Config11auth_config  C       codex-profile
+       3        144      48.0   malloc in _RNvMs5_NtCstdtO7ZzkFg_17codex_http_client14network_policyNtB5_13NetworkPolicy21restrict_to_endpoints  C       codex-profile
+       3        144      48.0   malloc in _RNvNtNtCs8QN6cXPhZIp_11codex_login4auth14agent_identity31agent_identity_authapi_base_url  C       codex-profile
+       3        144      48.0   malloc in _RNvXs0_NtCsiCGbQLoOMi6_11codex_state6log_dbNtB5_10LogDbLayerNtNtCs3bJEMBXHbwl_4core5clone5Clone5clone  C       codex-profile
+       1         32      32.0   malloc in _RNvMs1_NtCsiCGbQLoOMi6_11codex_state6log_dbNtB5_10LogDbLayer17start_with_config  C       codex-profile
+       2         96      48.0   malloc in _RNvMs1_NtCsiCGbQLoOMi6_11codex_state6log_dbNtB5_10LogDbLayer17start_with_config  C       codex-profile
+       2         32      16.0   malloc in _RNvMNtCsj8ymgCZLTY2_10codex_core5shellNtB2_5Shell16derive_exec_args  C       codex-profile
+       1         80      80.0   malloc in _RNvMNtCsj8ymgCZLTY2_10codex_core5shellNtB2_5Shell16derive_exec_args  C       codex-profile
+       3         96      32.0   NSHashTable (Weak Object Storage)                 C       Foundation
+       1         16      16.0   malloc in _RNvMs_NtCs3GKhvrNuNV5_17codex_rmcp_client26elicitation_client_serviceNtB4_24ElicitationClientService3new  C       codex-profile
+       2         64      32.0   malloc in _RNvMs_NtCs3GKhvrNuNV5_17codex_rmcp_client26elicitation_client_serviceNtB4_24ElicitationClientService3new  C       codex-profile
+       2         32      16.0   malloc in CSSM_ModuleAttach                       C       Security
+       1         32      32.0   malloc in CSSM_ModuleAttach                       C       Security
+       3         48      16.0   malloc in _RNvMs6_NtNtCskNgcXO1ZZIP_14regex_automata4util8capturesNtB5_14GroupInfoInner15add_first_group  C       codex-profile
+       3         48      16.0   malloc in _RNvMs_NtNtCskNgcXO1ZZIP_14regex_automata3dfa5denseNtB4_7Builder14build_from_nfa  C       codex-profile
+       3         48      16.0   malloc in _RNvNtCs3rYfUhSTIrP_9codex_mcp11rmcp_client29mcp_initialize_request_params  C       codex-profile
+       1        112     112.0   malloc in _RNvMs1_CscIa8UKZ4G35_14codex_feedbackNtB5_13CodexFeedback3new  C       codex-profile
+       1    4194304  4194304.0   malloc in _RNvMs1_CscIa8UKZ4G35_14codex_feedbackNtB5_13CodexFeedback3new  C       codex-profile
+       1       8192    8192.0   malloc in _RINvMs6_NtCsdnfh2UXVlgZ_9hashbrown3rawINtB6_8RawTableTNtNtCs8Hh7wWMBHrQ_5alloc6string6StringNtCs8d5XGa2gEJ8_25codex_model_provider_info17ModelProviderInfoEE14reserve_rehashNCINvNtB8_3map11make_hasherBQ_B1s_NtNtNtCsdnanKjkF2cC_3std4hash6random11RandomStateE0EB1u_  C       codex-profile
+       1      16384   16384.0   malloc in _RINvMs6_NtCsdnfh2UXVlgZ_9hashbrown3rawINtB6_8RawTableTNtNtCs8Hh7wWMBHrQ_5alloc6string6StringNtCs8d5XGa2gEJ8_25codex_model_provider_info17ModelProviderInfoEE14reserve_rehashNCINvNtB8_3map11make_hasherBQ_B1s_NtNtNtCsdnanKjkF2cC_3std4hash6random11RandomStateE0EB1u_  C       codex-profile
+       1        448     448.0   malloc in _RINvMs6_NtCsdnfh2UXVlgZ_9hashbrown3rawINtB6_8RawTableTNtNtCs8Hh7wWMBHrQ_5alloc6string6StringNtNtCslIZCYm68U0X_10serde_json5value5ValueEE14reserve_rehashNCINvNtB8_3map11make_hasherBQ_B1s_NtNtNtCsdnanKjkF2cC_3std4hash6random11RandomStateE0ECs9ebFFy2W4bG_11sentry_core  C       codex-profile
+       1      14336   14336.0   malloc in _RINvMs6_NtCsdnfh2UXVlgZ_9hashbrown3rawINtB6_8RawTableTNtNtCs8Hh7wWMBHrQ_5alloc6string6StringNtNtCslIZCYm68U0X_10serde_json5value5ValueEE14reserve_rehashNCINvNtB8_3map11make_hasherBQ_B1s_NtNtNtCsdnanKjkF2cC_3std4hash6random11RandomStateE0ECs9ebFFy2W4bG_11sentry_core  C       codex-profile
+       2       6144    3072.0   CFRunLoop                                         CFType  CoreFoundation
+       1        256     256.0   malloc in _RNvXs0_NtNtNtNtCsllYjUlrwo1v_9crossterm5event6source4unix3mioNtB5_6ParserNtNtCs3bJEMBXHbwl_4core7default7Default7default  C       codex-profile
+       1       5120    5120.0   malloc in _RNvXs0_NtNtNtNtCsllYjUlrwo1v_9crossterm5event6source4unix3mioNtB5_6ParserNtNtCs3bJEMBXHbwl_4core7default7Default7default  C       codex-profile
+       1         80      80.0   malloc in _RNvMNtNtCsj8ymgCZLTY2_10codex_core7session11mcp_runtimeNtNtB4_7session7Session23build_mcp_runtime_input  C       codex-profile
+       1       5120    5120.0   malloc in _RNvMNtNtCsj8ymgCZLTY2_10codex_core7session11mcp_runtimeNtNtB4_7session7Session23build_mcp_runtime_input  C       codex-profile
+       1         16      16.0   calloc in nw::object::class_def::register_method_def(nw::object::class_def::method_def const&, void (nw::object::*)())  C++     Network
+       1       4096    4096.0   calloc in nw::object::class_def::register_method_def(nw::object::class_def::method_def const&, void (nw::object::*)())  C++     Network
+       1         16      16.0   calloc in nw::object::class_def::setup(std::deque<void (nw::object::*)(), nw::c_allocator<void (nw::object::*)()>>&)  C++     Network
+       1       4096    4096.0   calloc in nw::object::class_def::setup(std::deque<void (nw::object::*)(), nw::c_allocator<void (nw::object::*)()>>&)  C++     Network
+       2       2560    1280.0   malloc in _RNvMs4_NtCs3rYfUhSTIrP_9codex_mcp7catalogNtB5_17McpCatalogBuilder8register  C       codex-profile
+       1        448     448.0   malloc in _RNvXs1_NtCs1z0GiimjtRS_20codex_model_provider8providerNtB5_23ConfiguredModelProviderNtB5_13ModelProvider28models_manager_with_settings  C       codex-profile
+       1       1024    1024.0   malloc in _RNvXs1_NtCs1z0GiimjtRS_20codex_model_provider8providerNtB5_23ConfiguredModelProviderNtB5_13ModelProvider28models_manager_with_settings  C       codex-profile
+       1         32      32.0   malloc in _RNvMs2_NtCsj8ymgCZLTY2_10codex_core6clientNtB5_11ModelClient3new  C       codex-profile
+       1       1024    1024.0   malloc in _RNvMs2_NtCsj8ymgCZLTY2_10codex_core6clientNtB5_11ModelClient3new  C       codex-profile
+       2        768     384.0   _realloc in DefaultAllocator::realloc_typed_impl(void*, unsigned long, unsigned long long)  C++     Security
+       2        640     320.0   NSCache._cache (struct cache_s)                   C       CoreFoundation
+       2        640     320.0   Security::CssmClient::ModuleImpl                  C++     Security
+       2        640     320.0   icu::GregorianCalendar                            C++     libicucore.A.dylib
+       2        512     256.0   Module                                            C++     Security
+       2        512     256.0   SCClientSession                                   C++     CarbonCore
+       2        512     256.0   calloc in os_set_64_ptr_init                      C       libsystem_collections.dylib
+       2        512     256.0   calloc in os_set_str_ptr_init                     C       libsystem_collections.dylib
+       1        224     224.0   malloc in _RNvMs2_NtCs4SFNOXU3mJn_10color_eyre6configNtB5_11HookBuilder7install  C       codex-profile
+       1        256     256.0   malloc in _RNvMs2_NtCs4SFNOXU3mJn_10color_eyre6configNtB5_11HookBuilder7install  C       codex-profile
+       2        448     224.0   CFBundle                                          CFType  CoreFoundation
+       2        448     224.0   CFRunLoopMode                                     CFType  CoreFoundation
+       2        448     224.0   NWConcrete_nw_protocol_definition                 ObjC    Network
+       2        448     224.0   dispatch_workloop_t                               ObjC    libdispatch.dylib
+       1         64      64.0   malloc in _RNvMs8_NtCscRmFunlVzpN_18codex_core_plugins7managerNtB5_14PluginsManager16new_with_options  C       codex-profile
+       1        384     384.0   malloc in _RNvMs8_NtCscRmFunlVzpN_18codex_core_plugins7managerNtB5_14PluginsManager16new_with_options  C       codex-profile
+       1         32      32.0   malloc in _RNvMs1_NtCs3GKhvrNuNV5_17codex_rmcp_client11rmcp_clientNtB5_21ElicitationPauseState3new  C       codex-profile
+       1        384     384.0   malloc in _RNvMs1_NtCs3GKhvrNuNV5_17codex_rmcp_client11rmcp_clientNtB5_21ElicitationPauseState3new  C       codex-profile
+       1         16      16.0   malloc in _RNvMNtCstdtO7ZzkFg_17codex_http_client8responseNtB2_12HttpResponse12bytes_stream  C       codex-profile
+       1        320     320.0   malloc in _RNvMNtCstdtO7ZzkFg_17codex_http_client8responseNtB2_12HttpResponse12bytes_stream  C       codex-profile
+       2        320     160.0   _CalendarGregorian                                Swift   Foundation
+       2        320     160.0   calloc in _entry_table_resize                     C       libcache.dylib
+       2        320     160.0   calloc in _value_entry_table_resize               C       libcache.dylib
+       1        112     112.0   malloc in _RNvMs2_NtCsjIXqfcz7nOe_9codex_tui3tuiNtB5_3Tui12input_stream  C       codex-profile
+       1        160     160.0   malloc in _RNvMs2_NtCsjIXqfcz7nOe_9codex_tui3tuiNtB5_3Tui12input_stream  C       codex-profile
+       1         48      48.0   malloc in _RNvMs3_NtNtCsj8ymgCZLTY2_10codex_core15context_manager7historyNtB5_14ContextManager17replace_annotated  C       codex-profile
+       1        224     224.0   malloc in _RNvMs3_NtNtCsj8ymgCZLTY2_10codex_core15context_manager7historyNtB5_14ContextManager17replace_annotated  C       codex-profile
+       1         80      80.0   malloc in _RNvXs2_NtNtCskRXDRYxqhaT_17opentelemetry_sdk7metrics14meter_providerNtB5_16SdkMeterProviderNtNtNtCsidGcsMPCYBV_13opentelemetry7metrics5meter13MeterProvider16meter_with_scope  C       codex-profile
+       1        192     192.0   malloc in _RNvXs2_NtNtCskRXDRYxqhaT_17opentelemetry_sdk7metrics14meter_providerNtB5_16SdkMeterProviderNtNtNtCsidGcsMPCYBV_13opentelemetry7metrics5meter13MeterProvider16meter_with_scope  C       codex-profile
+       2        256     128.0   NSMachPort                                        ObjC    CoreFoundation
+       2        256     128.0   NSMapTable                                        ObjC    Foundation
+       2        256     128.0   OS_dispatch_queue_runloop                         ObjC    libdispatch.dylib
+       2        256     128.0   calloc in _dispatch_source_timer_create           C       libdispatch.dylib
+       2        256     128.0   dispatch_queue_t (concurrent)                     ObjC    libdispatch.dylib
+       2        256     128.0   malloc in Security::CssmClient::AttachmentImpl::AttachmentImpl(Security::Guid const&, unsigned int)  C++     Security
+       2        256     128.0   malloc in _RNvMNtCsioFYpyVTENG_16codex_app_server14config_managerNtB2_13ConfigManager14revoke_mcp_ema  C       codex-profile
+       1         48      48.0   malloc in _RNvMs2_NtCs4SFNOXU3mJn_10color_eyre6configNtB5_11HookBuilder14try_into_hooks  C       codex-profile
+       1        192     192.0   malloc in _RNvMs2_NtCs4SFNOXU3mJn_10color_eyre6configNtB5_11HookBuilder14try_into_hooks  C       codex-profile
+       1         64      64.0   NSPathStore2                                      ObjC    Foundation
+       1        160     160.0   NSPathStore2                                      ObjC    Foundation
+       2        224     112.0   Security::MDSClient::Common                       C++     Security
+       2        224     112.0   malloc in _RINvMs6_NtCsdnfh2UXVlgZ_9hashbrown3rawINtB6_8RawTableTINtNtCs8Hh7wWMBHrQ_5alloc4sync3ArceENtNtCsjkYrj1rarfZ_4axum7routing7RouteIdEE14reserve_rehashNCINvNtB8_3map11make_hasherBQ_B1q_NtNtNtCsdnanKjkF2cC_3std4hash6random11RandomStateE0ECsdyNiBFzfxzn_5tonic  C       codex-profile
+       2        224     112.0   malloc in _RINvMs6_NtCsdnfh2UXVlgZ_9hashbrown3rawINtB6_8RawTableTNtNtCsjkYrj1rarfZ_4axum7routing7RouteIdINtNtCs8Hh7wWMBHrQ_5alloc4sync3ArceEEE14reserve_rehashNCINvNtB8_3map11make_hasherBQ_B1t_NtNtNtCsdnanKjkF2cC_3std4hash6random11RandomStateE0ECsdyNiBFzfxzn_5tonic  C       codex-profile
+       2        192      96.0   calloc in _dispatch_unote_register_muxed          C       libdispatch.dylib
+       2        192      96.0   malloc in _RNvMNtCsjIXqfcz7nOe_9codex_tui14local_settingsNtB2_13LocalSettings14from_bootstrap  C       codex-profile
+       1         64      64.0   malloc in _RNvMs_NtNtCsj8ymgCZLTY2_10codex_core5state7sessionNtB4_12SessionState32new_with_auto_compact_window_ids  C       codex-profile
+       1        128     128.0   malloc in _RNvMs_NtNtCsj8ymgCZLTY2_10codex_core5state7sessionNtB4_12SessionState32new_with_auto_compact_window_ids  C       codex-profile
+       2        192      96.0   malloc in __CGTypeRegisterInternal                C       CoreGraphics
+       2        192      96.0   malloc in std::basic_string<char>::__assign_external(char const*, unsigned long)  C++     Security
+       2        160      80.0   CFPrefsSource                                     ObjC    CoreFoundation
+       2        160      80.0   NSBundle                                          ObjC    Foundation
+       2        160      80.0   malloc in _RNvMNtNtCsj8ymgCZLTY2_10codex_core7session12turn_contextNtB2_15TurnEnvironment15sandbox_context  C       codex-profile
+       2        160      80.0   malloc in _RNvMs_NtCsgWkiZzS6AUq_21codex_queue_extension7serviceNtB4_17QueuedItemService3new  C       codex-profile
+       1         64      64.0   xpc_pipe_t                                        ObjC    libxpc.dylib
+       1         96      96.0   xpc_pipe_t                                        ObjC    libxpc.dylib
+       1         48      48.0   malloc in _RNvMs3_NtNtCskRXDRYxqhaT_17opentelemetry_sdk7metrics14meter_providerNtB5_20MeterProviderBuilder5build  C       codex-profile
+       1         96      96.0   malloc in _RNvMs3_NtNtCskRXDRYxqhaT_17opentelemetry_sdk7metrics14meter_providerNtB5_20MeterProviderBuilder5build  C       codex-profile
+       1         32      32.0   malloc in _RNvXNtCsioFYpyVTENG_16codex_app_server12command_execNtB2_18CommandExecManagerNtNtCs3bJEMBXHbwl_4core7default7Default7default  C       codex-profile
+       1        112     112.0   malloc in _RNvXNtCsioFYpyVTENG_16codex_app_server12command_execNtB2_18CommandExecManagerNtNtCs3bJEMBXHbwl_4core7default7Default7default  C       codex-profile
+       1         64      64.0   malloc in _RNvXNtNtCs1ewbR585172_11codex_hooks6engine14command_runnerNtB2_23CommandHookRuntimeStateNtNtCs3bJEMBXHbwl_4core7default7Default7default  C       codex-profile
+       1         80      80.0   malloc in _RNvXNtNtCs1ewbR585172_11codex_hooks6engine14command_runnerNtB2_23CommandHookRuntimeStateNtNtCs3bJEMBXHbwl_4core7default7Default7default  C       codex-profile
+       1         48      48.0   malloc in __setenv_locked                         C       libsystem_c.dylib
+       1         96      96.0   malloc in __setenv_locked                         C       libsystem_c.dylib
+       2        128      64.0   malloc in _RNvMNtNtCsioFYpyVTENG_16codex_app_server10in_process9bootstrapNtB2_21EmbeddedNetworkPolicy19bind_bootstrap_auth  C       codex-profile
+       1         48      48.0   malloc in _RNvMs8_NtCscRmFunlVzpN_18codex_core_plugins7managerNtB5_14PluginsManager40maybe_start_curated_repo_sync_for_config  C       codex-profile
+       1         80      80.0   malloc in _RNvMs8_NtCscRmFunlVzpN_18codex_core_plugins7managerNtB5_14PluginsManager40maybe_start_curated_repo_sync_for_config  C       codex-profile
+       2        128      64.0   malloc in _RNvXs_NtNtCsj8ymgCZLTY2_10codex_core7session16retained_contextNtB4_20CodeModeMessageTasksNtNtCs3bJEMBXHbwl_4core7default7Default7default  C       codex-profile
+       1         32      32.0   malloc in _RNvMs_NtCs3GKhvrNuNV5_17codex_rmcp_client19http_client_adapterNtB4_27StreamableHttpClientAdapter3new  C       codex-profile
+       1         80      80.0   malloc in _RNvMs_NtCs3GKhvrNuNV5_17codex_rmcp_client19http_client_adapterNtB4_27StreamableHttpClientAdapter3new  C       codex-profile
+       2         96      48.0   CFError                                           ObjC    CoreFoundation
+       2         96      48.0   NSArray                                           ObjC    CoreFoundation
+       2         96      48.0   NSCache                                           ObjC    CoreFoundation
+       2         96      48.0   NSDictionary (Storage)                            C       CoreFoundation
+       2         96      48.0   NSError                                           ObjC    Foundation
+       2         96      48.0   _NSSwiftTimeZone                                  Swift   Foundation
+       2         96      48.0   _TimeZoneGMTICU                                   Swift   Foundation
+       2         96      48.0   __NWProtocolIdentifier                            Swift   Network
+       2         96      48.0   malloc in _CFArrayReplaceValues                   C       CoreFoundation
+       1         32      32.0   malloc in _RNvMs1_NtCsdeN761YQia_20codex_models_manager7managerNtB5_20ModelCatalogSettings4disk  C       codex-profile
+       1         64      64.0   malloc in _RNvMs1_NtCsdeN761YQia_20codex_models_manager7managerNtB5_20ModelCatalogSettings4disk  C       codex-profile
+       2         96      48.0   malloc in _RNvMs2_NtCs6S0d4t4vHMz_15codex_analytics7reducerNtB5_16AnalyticsReducer23emit_thread_initialized  C       codex-profile
+       1         32      32.0   calloc in si_module_config_modules_for_category   C       libsystem_info.dylib
+       1         48      48.0   calloc in si_module_config_modules_for_category   C       libsystem_info.dylib
+       1         32      32.0   malloc in Security::CssmPlugin::moduleAttach(long, Security::Guid const&, Security::Guid const&, Security::Guid const&, Security::Guid const&, cssm_version const&, unsigned int, unsigned int, unsigned int, unsigned int, cssm_upcalls const&, cssm_module_funcs*&)  C++     Security
+       1         48      48.0   malloc in Security::CssmPlugin::moduleAttach(long, Security::Guid const&, Security::Guid const&, Security::Guid const&, Security::Guid const&, cssm_version const&, unsigned int, unsigned int, unsigned int, unsigned int, cssm_upcalls const&, cssm_module_funcs*&)  C++     Security
+       1         32      32.0   malloc in _RNvCs9C1dX2mkEsH_17codex_guardian_v27install  C       codex-profile
+       1         48      48.0   malloc in _RNvCs9C1dX2mkEsH_17codex_guardian_v27install  C       codex-profile
+       1         16      16.0   malloc in _RNvMNtCsioFYpyVTENG_16codex_app_server17user_verificationNtB2_7Service3new  C       codex-profile
+       1         64      64.0   malloc in _RNvMNtCsioFYpyVTENG_16codex_app_server17user_verificationNtB2_7Service3new  C       codex-profile
+       1         16      16.0   malloc in _owned_ptr_alloc                        C       libsystem_c.dylib
+       1         64      64.0   malloc in _owned_ptr_alloc                        C       libsystem_c.dylib
+       2         64      32.0   NSDictionary                                      ObjC    CoreFoundation
+       2         64      32.0   NSMapTable (Key Storage)                          C       Foundation
+       2         64      32.0   NSMapTable (Weak Value Storage)                   C       Foundation
+       2         64      32.0   __NSExactBlockVariable__                          ObjC    libsystem_blocks.dylib
+       2         64      32.0   calloc in icu::Locale::Heap::operator=(icu::Locale::Heap const&)  C++     libicucore.A.dylib
+       2         64      32.0   icu::SharedCalendar                               C++     libicucore.A.dylib
+       1         16      16.0   malloc in _CFXNotificationRegistrarAddName        C       CoreFoundation
+       1         48      48.0   malloc in _CFXNotificationRegistrarAddName        C       CoreFoundation
+       2         64      32.0   malloc in _RNvMs3_NtNtCskNgcXO1ZZIP_14regex_automata6hybrid3dfaNtB5_4Lazy17cache_start_group  C       codex-profile
+       2         64      32.0   malloc in _RNvXs4_NtNtNtNtCs2XkuWWRLjrR_10hyper_util6client6legacy7connect4httpNtNtNtNtCs4E4RYq8DLgj_5tokio3net3tcp6stream9TcpStreamNtB7_10Connection9connected  C       codex-profile
+       2         64      32.0   malloc in __SCGetThreadSpecificData               C       SystemConfiguration
+       1         16      16.0   malloc in color_space_state_create_icc_with_profile  C       CoreGraphics
+       1         48      48.0   malloc in color_space_state_create_icc_with_profile  C       CoreGraphics
+       1         16      16.0   calloc in LI_get_thread_info                      C       libsystem_info.dylib
+       1         32      32.0   calloc in LI_get_thread_info                      C       libsystem_info.dylib
+       1         16      16.0   calloc in __CFBasicHashRehash                     C       CoreFoundation
+       1         32      32.0   calloc in __CFBasicHashRehash                     C       CoreFoundation
+       2         32      16.0   NSDictionary.cow (struct __cow_state_t)           C       CoreFoundation
+       2         32      16.0   NSMutableArray.cow (struct __cow_state_t)         C       CoreFoundation
+       2         32      16.0   _NSSwiftImmortalCharacterSetBridge                Swift   Foundation
+       2         32      16.0   malloc in LI_get_thread_info                      C       libsystem_info.dylib
+       2         32      16.0   malloc in _RNvCs2yuTA6vKV1I_18codex_utils_string25sanitize_metric_tag_value  C       codex-profile
+       2         32      16.0   malloc in _RNvMs3_NtCs8Hh7wWMBHrQ_5alloc3stre12to_lowercase  C       codex-profile
+       2         32      16.0   malloc in _RNvNtCs5h8zR7m1LQK_12codex_config20project_root_markers32project_root_markers_from_config  C       codex-profile
+       2         32      16.0   malloc in _RNvNtCs5h8zR7m1LQK_12codex_config9overrides25build_cli_overrides_layer  C       codex-profile
+       2         32      16.0   malloc in _RNvXs6_NtCs5h8zR7m1LQK_12codex_config5typesNtB5_14MemoriesConfigINtNtCs3bJEMBXHbwl_4core7convert4FromNtB5_12MemoriesTomlE4from  C       codex-profile
+       2         32      16.0   malloc in cache_create                            C       libcache.dylib
+       2         32      16.0   malloc in look_up_class                           C       libobjc.A.dylib
+       1     442368  442368.0   malloc in _RINvCsjIXqfcz7nOe_9codex_tui10box_futureNCNvNtB2_21startup_orchestration14run_main_inner0NCNCNCNvB2_8run_main000EB2_  C       codex-profile
+       1     245760  245760.0   malloc in _RINvCsjIXqfcz7nOe_9codex_tui10box_futureNCINvB2_15run_ratatui_appNCNCNvNtB2_21startup_orchestration14run_main_inner0si_0E0NCB13_sv_0EB2_  C       codex-profile
+       1     114688  114688.0   malloc in _RNvMs0_NtNtCsjIXqfcz7nOe_9codex_tui3app12thread_viewsNtB5_11ThreadViews3new  C       codex-profile
+       1      49152   49152.0   malloc in Security::AtomicBufferedFile::read(long long, long long, long long&)  C++     Security
+       1      20480   20480.0   calloc in tzsetwall_basic                         C       libsystem_c.dylib
+       1       8192    8192.0   malloc in _RNvMs_NtCs7QIZuAn9oMY_5bytes9bytes_mutNtB4_8BytesMut13reserve_inner  C       codex-profile
+       1       5120    5120.0   Swift._DictionaryStorage<Swift.String, Swift.String>  Swift   libswiftCore.dylib
+       1       5120    5120.0   calloc in __si_module_cache_byname_block_invoke   C       libsystem_info.dylib
+       1       5120    5120.0   icu::DateTimePatternGenerator                     C++     libicucore.A.dylib
+       1       5120    5120.0   malloc in std::vector<LaunchServices::URLPropertyProvider::FileProperty>::__emplace_back_slow_path<LaunchServices::URLPropertyProvider::FileProperty>(LaunchServices::URLPropertyProvider::FileProperty&&)  C++     LaunchServices
+       1       4096    4096.0   malloc in _RNvMNtCs1z0GiimjtRS_20codex_model_provider17workspace_routingNtB2_23WorkspaceRoutingContext12with_session  C       codex-profile
+       1       3584    3584.0   malloc in _RNvMs0_NtNtCsjIXqfcz7nOe_9codex_tui3app13thread_eventsNtB5_18ThreadEventChannel3new  C       codex-profile
+       1       2560    2560.0   malloc in swift::addImageProtocolsBlockCallbackUnsafe(void const*, void const*, unsigned long)  C++     libswiftCore.dylib
+       1       2048    2048.0   _realloc in cache_t::collect_free(bucket_t*, unsigned int)  C++     libobjc.A.dylib
+       1       1792    1792.0   Swift._DictionaryStorage<Swift.String, Swift.Int>  Swift   libswiftCore.dylib
+       1       1536    1536.0   malloc in Security::ModuleNexus<Security::KeychainCore::SecCFTypes>::make()  C++     Security
+       1       1280    1280.0   Security::AppleDatabaseManager                    C++     Security
+       1       1280    1280.0   malloc in _RINvMs6_NtCsdnfh2UXVlgZ_9hashbrown3rawINtB6_8RawTableTNtNtCs8Hh7wWMBHrQ_5alloc6string6StringNtNtCs6S0d4t4vHMz_15codex_analytics7reducer20ThreadAnalyticsStateEE14reserve_rehashNCINvNtB8_3map11make_hasherBQ_B1s_NtNtNtCsdnanKjkF2cC_3std4hash6random11RandomStateE0EB1w_  C       codex-profile
+       1       1280    1280.0   malloc in _RINvMs6_NtCsdnfh2UXVlgZ_9hashbrown3rawINtB6_8RawTableTjINtNtNtCsdnanKjkF2cC_3std6thread11join_handle10JoinHandleuEEE14reserve_rehashNCINvNtB8_3map11make_hasherjBR_NtNtNtBY_4hash6random11RandomStateE0ECs4E4RYq8DLgj_5tokio  C       codex-profile
+       1       1280    1280.0   malloc in _RNvMs0_NtNtCsj8ymgCZLTY2_10codex_core7session3mcpNtNtB7_7session7Session19mcp_runtime_context  C       codex-profile
+       1       1280    1280.0   malloc in _RNvMs5_NtCsj8ymgCZLTY2_10codex_core21environment_selectionNtB5_18ThreadEnvironments19activate_configured  C       codex-profile
+       1       1024    1024.0   malloc in _RNvMs3_NtCs3rYfUhSTIrP_9codex_mcp7runtimeNtB5_17McpRuntimeContext3new  C       codex-profile
+       1       1024    1024.0   malloc in addRemappedClass(objc_class*, objc_class*)  C       libobjc.A.dylib
+       1        896     896.0   malloc in _RNvNtCs3GKhvrNuNV5_17codex_rmcp_client19http_client_adapter20sse_stream_from_body  C       codex-profile
+       1        896     896.0   malloc in __CGColorSpaceCreateWithName_block_invoke  C       CoreGraphics
+       1        768     768.0   Security::AppleDatabase                           C++     Security
+       1        768     768.0   StandardAttachment<2u, cssm_spi_csp_funcs>        C++     Security
+       1        768     768.0   _LocaleICU                                        Swift   Foundation
+       1        768     768.0   malloc in _RINvMs6_NtCsdnfh2UXVlgZ_9hashbrown3rawINtB6_8RawTableTyNtNtCs6S0d4t4vHMz_15codex_analytics7reducer15ConnectionStateEE14reserve_rehashNCINvNtB8_3map11make_hasheryBR_NtNtNtCsdnanKjkF2cC_3std4hash6random11RandomStateE0EBV_  C       codex-profile
+       1        768     768.0   malloc in _RNvMs2_NtNtNtNtCs5vqSXR1LUkM_4rmcp9transport22streamable_http_server7session5localNtB5_8CachedTx3new  C       codex-profile
+       1        768     768.0   malloc in std::vector<LaunchServices::PrefsCapabilityInfo>::__init_with_size[abi:nqn220106]<LaunchServices::PrefsCapabilityInfo const*, LaunchServices::PrefsCapabilityInfo const*>(LaunchServices::PrefsCapabilityInfo const*, LaunchServices::PrefsCapabilityInfo const*, unsigned long)  C++     LaunchServices
+       1        768     768.0   memalign in _RNvMNtCs1ewbR585172_11codex_hooks8registryNtB2_5Hooks3new  C       codex-profile
+       1        768     768.0   memalign in _RNvMNtNtCsj8ymgCZLTY2_10codex_core5tools9code_modeNtB2_15CodeModeService3new  C       codex-profile
+       1        768     768.0   memalign in _RNvMs5_NtCsj8ymgCZLTY2_10codex_core21environment_selectionNtB5_18ThreadEnvironments19activate_configured  C       codex-profile
+       1        640     640.0   Swift._ContiguousArrayStorage<Swift.Int64>        Swift   libswiftCore.dylib
+       1        640     640.0   malloc in _RNvMs_NtCsj8ymgCZLTY2_10codex_core14shell_snapshotNtB4_13ShellSnapshot3new  C       codex-profile
+       1        512     512.0   CFDateIntervalFormatter                           CFType  CoreFoundation
+       1        512     512.0   calloc in os_map_64_init                          C       libsystem_collections.dylib
+       1        512     512.0   malloc in _RINvMs6_NtCsdnfh2UXVlgZ_9hashbrown3rawINtB6_8RawTableTNtCsdGk4WYjNmge_18codex_file_watcher18SubscriberWatchKeyNtBS_20SubscriberWatchStateEE14reserve_rehashNCINvNtB8_3map11make_hasherBQ_B1K_NtNtNtCsdnanKjkF2cC_3std4hash6random11RandomStateE0EBS_  C       codex-profile
+       1        512     512.0   malloc in _RNvMs1_NtNtCsjIXqfcz7nOe_9codex_tui3app15agents_overviewNtB7_3App36apply_agents_overview_thread_refresh  C       codex-profile
+       1        512     512.0   malloc in _RNvMs_NtCstdtO7ZzkFg_17codex_http_client14client_builderNtB4_17HttpClientBuilder14build_with_tls  C       codex-profile
+       1        512     512.0   malloc in _RNvXse_NtNtCsifRDHNHlvrZ_7reqwest10async_impl6clientNtB5_14PendingRequestNtNtNtCs3bJEMBXHbwl_4core6future6future6Future4poll  C       codex-profile
+       1        448     448.0   calloc in __si_module_static_search_block_invoke  C       libsystem_info.dylib
+       1        448     448.0   malloc in __ColorSyncProfileCreateWithName_block_invoke  C       ColorSync
+       1        384     384.0   Security::CssmClient::CssmImpl                    C++     Security
+       1        384     384.0   malloc in _RNvMs0_NtCsioFYpyVTENG_16codex_app_server12thread_stateNtB5_11ThreadEntry3new  C       codex-profile
+       1        384     384.0   malloc in _RNvMs2_NtCsioFYpyVTENG_16codex_app_server13thread_statusNtB5_16ThreadWatchState9subscribe  C       codex-profile
+       1        384     384.0   malloc in _RNvMs2_NtNtCsj8ymgCZLTY2_10codex_core7session11input_queueNtB5_10InputQueue15with_controller  C       codex-profile
+       1        320     320.0   AppleCSPSession                                   C++     Security
+       1        320     320.0   Security::MDSClient::Directory                    C++     Security
+       1        320     320.0   calloc in _asl_msg_make_page                      C       libsystem_asl.dylib
+       1        320     320.0   malloc in _RINvMs6_NtCs8dcFMgvT7Af_9hashbrown3rawINtB6_8RawTablejE14reserve_rehashNCINvNtCs9tZD97WPXyy_8indexmap5inner8get_hashINtNtCs8Hh7wWMBHrQ_5alloc6borrow3CoweEINtNtCs3bJEMBXHbwl_4core6option6OptionB1Q_EE0ECsfaVGUoTL0kC_11sqlx_sqlite  C       codex-profile
+       1        320     320.0   malloc in _RINvMs6_NtCsdnfh2UXVlgZ_9hashbrown3rawINtB6_8RawTableTNtNtNtCsbrakZLkqUn_4http6header4name10HeaderNameNtNtBU_5value11HeaderValueEE14reserve_rehashNCINvNtB8_3map11make_hasherBQ_B1C_NtNtNtCsdnanKjkF2cC_3std4hash6random11RandomStateE0ECsdtr0q6RS6R3_18opentelemetry_otlp  C       codex-profile
+       1        320     320.0   malloc in _RINvMs6_NtCsdnfh2UXVlgZ_9hashbrown3rawINtB6_8RawTableTyNtCsdGk4WYjNmge_18codex_file_watcher15SubscriberStateEE14reserve_rehashNCINvNtB8_3map11make_hasheryBR_NtNtNtCsdnanKjkF2cC_3std4hash6random11RandomStateE0EBT_  C       codex-profile
+       1        320     320.0   malloc in allocBuckets(unsigned int)              C       libobjc.A.dylib
+       1        256     256.0   malloc in _RNvMNtCsj8ymgCZLTY2_10codex_core20thread_store_builderNtB2_18ThreadStoreBuilder5build  C       codex-profile
+       1        256     256.0   malloc in _RNvMs0_NtCsBkqyypYBfh_20codex_goal_extension7runtimeNtB5_17GoalRuntimeHandle3new  C       codex-profile
+       1        256     256.0   malloc in _RNvMs8_NtCscRmFunlVzpN_18codex_core_plugins7managerNtB5_14PluginsManager31cache_loaded_plugins_if_current  C       codex-profile
+       1        256     256.0   malloc in _RNvMs_NtNtCsjIXqfcz7nOe_9codex_tui10chatwidget15status_surfacesNtB6_10ChatWidget23refresh_status_surfaces  C       codex-profile
+       1        256     256.0   malloc in __CFBasicHashGetPtrIndex_block_invoke   C       CoreFoundation
+       1        224     224.0   CFAllocator                                       CFType  CoreFoundation
+       1        224     224.0   NWConcrete_nw_context.globals (struct nw_context_globals)  C       Network
+       1        224     224.0   Security::MDSSession                              C++     Security
+       1        224     224.0   Swift._DictionaryStorage<Network.SystemUUID, Swift.ContinuousClock.Instant>  Swift   libswiftCore.dylib
+       1        192     192.0   CFRunLoopSource                                   CFType  CoreFoundation
+       1        192     192.0   CFXNotificationRegistrar                          CFType  CoreFoundation
+       1        192     192.0   CssmManager                                       C++     Security
+       1        192     192.0   Interface.BackingClass                            Swift   Network
+       1        192     192.0   NetworkContext                                    Swift   Network
+       1        192     192.0   Swift._DictionaryStorage<Network.SystemUUID, Network.NetworkAgent>  Swift   libswiftCore.dylib
+       1        192     192.0   _NSThreadData                                     ObjC    Foundation
+       1        192     192.0   malloc in LI_ils_create                           C       libsystem_info.dylib
+       1        192     192.0   malloc in _RINvMs6_NtCsdnfh2UXVlgZ_9hashbrown3rawINtB6_8RawTableTNtNtCsdnanKjkF2cC_3std4path7PathBufNtCsdGk4WYjNmge_18codex_file_watcher15PathWatchCountsEE14reserve_rehashNCINvNtB8_3map11make_hasherBQ_B1p_NtNtNtBU_4hash6random11RandomStateE0EB1r_  C       codex-profile
+       1        192     192.0   malloc in swift::ConcurrentReadableHashMap<(anonymous namespace)::ConformanceCacheEntry, swift::LazyMutex>::resize(swift::ConcurrentReadableHashMap<(anonymous namespace)::ConformanceCacheEntry, swift::LazyMutex>::ElementStorage*, unsigned long)  C++     libswiftCore.dylib
+       1        160     160.0   ICU.ResourceBundle.lockedBundle.value._rawLayout (malloc)          Foundation
+       1        160     160.0   NWConcrete_nw_context                             ObjC    Network
+       1        160     160.0   Swift._ContiguousArrayStorage<Swift.Optional<Foundation._CharacterSet>>  Swift   libswiftCore.dylib
+       1        160     160.0   Swift._DictionaryStorage<Swift.String, Foundation._TimeZoneProtocol & Swift.AnyObject>  Swift   libswiftCore.dylib
+       1        160     160.0   _NSSwiftProcessInfo                               Swift   Foundation
+       1        160     160.0   _TimeZoneSingleDSTRule                            Swift   Foundation
+       1        160     160.0   calloc in invocation function for block in nw_path_get_globals(NSObject<OS_nw_context>*)  C       Network
+       1        160     160.0   malloc in ConnectToServer                         C       libsystem_dnssd.dylib
+       1        160     160.0   malloc in Security::ModuleNexus<Security::CssmClient::CssmImpl::StandardCssm>::make()  C++     Security
+       1        160     160.0   malloc in _RINvMs6_NtCsdnfh2UXVlgZ_9hashbrown3rawINtB6_8RawTableTNtNtCs8Hh7wWMBHrQ_5alloc6string6StringINtNtBU_4sync4WeakNtNtCsBkqyypYBfh_20codex_goal_extension7runtime17GoalRuntimeHandleEEE14reserve_rehashNCINvNtB8_3map11make_hasherBQ_B1s_NtNtNtCsdnanKjkF2cC_3std4hash6random11RandomStateE0EB1O_  C       codex-profile
+       1        160     160.0   malloc in _RINvMs6_NtCsdnfh2UXVlgZ_9hashbrown3rawINtB6_8RawTableTNtNtCsdnanKjkF2cC_3std4path7PathBufNtNtCskGnt838jQD0_6notify6config13RecursiveModeEE14reserve_rehashNCINvNtB8_3map11make_hasherBQ_B1p_NtNtNtBU_4hash6random11RandomStateE0ECsdGk4WYjNmge_18codex_file_watcher  C       codex-profile
+       1        160     160.0   malloc in _RINvMs6_NtCsdnfh2UXVlgZ_9hashbrown3rawINtB6_8RawTableTNtNtCsdnanKjkF2cC_3std4path7PathBufbEE14reserve_rehashNCINvNtB8_3map11make_hasherBQ_bNtNtNtBU_4hash6random11RandomStateE0ECskGnt838jQD0_6notify  C       codex-profile
+       1        160     160.0   malloc in _RNvNtNtCsjIXqfcz7nOe_9codex_tui18app_server_session7history15recovery_cursor  C       codex-profile
+       1        128     128.0   Swift._DictionaryStorage<Swift.Int, Foundation._TimeZoneProtocol & Swift.AnyObject>  Swift   libswiftCore.dylib
+       1        128     128.0   calloc in color_space_state_create_device_gray    C       CoreGraphics
+       1        128     128.0   calloc in color_space_state_create_device_rgb     C       CoreGraphics
+       1        128     128.0   calloc in nw_protocol_register_extended           C       Network
+       1        128     128.0   malloc in _RNvMNtCse4ke3q8jbJz_10codex_home12instructionsNtB2_33CodexHomeUserInstructionsProvider3new  C       codex-profile
+       1        128     128.0   malloc in _RNvMs2_NtCs3rYfUhSTIrP_9codex_mcp11elicitationNtB5_25ElicitationRequestManager11make_sender  C       codex-profile
+       1        128     128.0   malloc in _RNvMs4_NtNtCsbLlLl2fSBbs_10tokio_util4sync18cancellation_tokenNtB5_17CancellationToken3new  C       codex-profile
+       1        128     128.0   malloc in _RNvMs_NtCscRmFunlVzpN_18codex_core_plugins5storeNtB4_11PluginStore7try_new  C       codex-profile
+       1        128     128.0   malloc in _RNvMs_NtNtCsj8ymgCZLTY2_10codex_core5state7sessionNtB4_12SessionState25replace_annotated_history  C       codex-profile
+       1        128     128.0   malloc in _RNvMsa_CsdGk4WYjNmge_18codex_file_watcherNtB5_11FileWatcher14add_subscriber  C       codex-profile
+       1        128     128.0   malloc in mach_msg_overwrite                      C       libsystem_kernel.dylib
+       1        128     128.0   malloc in std::basic_string<char>::append(char const*, unsigned long)  C++     libc++.1.dylib
+       1        112     112.0   AppleCSPPlugin                                    C++     Security
+       1        112     112.0   LAClient                                          ObjC    LocalAuthentication
+       1        112     112.0   NSConcreteData (Bytes Storage)                    C       Foundation
+       1        112     112.0   Swift._DictionaryStorage<Swift.Int, Foundation._NSSwiftTimeZone>  Swift   libswiftCore.dylib
+       1        112     112.0   _CFXPreferences                                   ObjC    CoreFoundation
+       1        112     112.0   calloc in asl_client_open                         C       libsystem_asl.dylib
+       1        112     112.0   malloc in Security::DatabaseManager::get(Security::DbName const&)  C++     Security
+       1        112     112.0   malloc in Security::ModuleNexus<Security::CssmPlugin::SessionMap>::make()  C++     Security
+       1        112     112.0   malloc in Security::ModuleNexus<Security::MappingHandle<long>::State>::make()  C++     Security
+       1        112     112.0   malloc in _RNvMs_NtCsj8ymgCZLTY2_10codex_core14code_mode_hostNtB4_39ProcessOwnedGrpcCodeModeSessionProvider17with_host_program  C       codex-profile
+       1        112     112.0   malloc in _RNvNtNtCs4E4RYq8DLgj_5tokio4time8interval11interval_at  C       codex-profile
+       1        112     112.0   malloc in _RNvXs5_NtNtCs2XkuWWRLjrR_10hyper_util2rt5tokioNtB5_10TokioTimerNtNtNtCsivu6PoTyrd7_5hyper2rt5timer5Timer11sleep_until  C       codex-profile
+       1        112     112.0   malloc in _RNvXs_NtNtCslIZCYm68U0X_10serde_json5value3serNtB4_10SerializerNtNtCs1wrfyQmd8Se_10serde_core3ser10Serializer13serialize_map  C       codex-profile
+       1        112     112.0   malloc in cacheCanonicalSpecializedMetadata(swift::TargetTypeContextDescriptor<swift::InProcess> const*, long*)::$_0::__invoke(void*)  C++     libswiftCore.dylib
+       1         96      96.0   NSLock                                            ObjC    Foundation
+       1         96      96.0   NWConcrete_nw_protocol_definition.common_state (struct nw_protocol_definition_common_state)  C       Network
+       1         96      96.0   Swift._ContiguousArrayStorage<(rawOffset: Swift.Int, dstSavings: Swift.Int)>  Swift   libswiftCore.dylib
+       1         96      96.0   calloc in icu::DateTimePatternGenerator::initHashtable(UErrorCode&)  C++     libicucore.A.dylib
+       1         96      96.0   malloc in Security::ModuleNexus<Security::SecurityServer::ClientSession::Global>::make()  C++     Security
+       1         96      96.0   malloc in _RNvMNtNtCsiCGbQLoOMi6_11codex_state7runtime12queued_itemsNtB2_16SqliteQueueStore3new  C       codex-profile
+       1         96      96.0   malloc in _RNvMNtNtCskiY0vTdUV1P_3mio5event6eventsNtB2_6Events13with_capacity  C       codex-profile
+       1         96      96.0   malloc in _RNvNtCs4PtwqfTWZ8H_13codex_rollout8recorder27rollout_directories_to_sync  C       codex-profile
+       1         80      80.0   NSPointerArray                                    ObjC    Foundation
+       1         80      80.0   NWConcrete_nw_context.cache (struct nw_context_cache)  C       Network
+       1         80      80.0   _NSBPlistMappedData                               ObjC    Foundation
+       1         80      80.0   _ProcessInfo                                      Swift   Foundation
+       1         80      80.0   _TimeZoneICU                                      Swift   Foundation
+       1         80      80.0   _TimeZoneICUResource                              Swift   Foundation
+       1         80      80.0   calloc in __si_module_static_file_block_invoke    C       libsystem_info.dylib
+       1         80      80.0   calloc in fetch_cache(bool)                       C       libobjc.A.dylib
+       1         80      80.0   malloc in Security::ModuleNexus<CSPAttacher>::make()  C++     Security
+       1         80      80.0   malloc in _RNvMNtCsjIXqfcz7nOe_9codex_tui11file_searchNtB2_17FileSearchManager3new  C       codex-profile
+       1         80      80.0   malloc in _RNvMNtCsjIXqfcz7nOe_9codex_tui14local_settingsNtB2_13LocalSettings11from_layers  C       codex-profile
+       1         80      80.0   malloc in _RNvMNtNtCsjIXqfcz7nOe_9codex_tui3app17backend_selectionNtB4_3App30remember_attached_host_project  C       codex-profile
+       1         80      80.0   malloc in _RNvMs_NtNtCsioFYpyVTENG_16codex_app_server18request_processors16thread_processorNtB4_22ThreadRequestProcessor21listener_task_context  C       codex-profile
+       1         80      80.0   malloc in _RNvNtCscRmFunlVzpN_18codex_core_plugins15skill_snapshots26new_plugin_skill_snapshots  C       codex-profile
+       1         80      80.0   malloc in _RNvNtCsjIXqfcz7nOe_9codex_tui18app_server_session22thread_cwd_from_config  C       codex-profile
+       1         80      80.0   malloc in _RNvNtNtCsjIXqfcz7nOe_9codex_tui6render9highlight18set_theme_override  C       codex-profile
+       1         80      80.0   malloc in tls_cache_create                        C       libcoretls.dylib
+       1         64      64.0   CFBag                                             CFType  CoreFoundation
+       1         64      64.0   SCService                                         C++     CarbonCore
+       1         64      64.0   Security::AppleDbContext                          C++     Security
+       1         64      64.0   Swift.BridgingBufferStorage                       Swift   libswiftCore.dylib
+       1         64      64.0   Swift._ContiguousArrayStorage<Swift.Array<Swift.UInt8>>  Swift   libswiftCore.dylib
+       1         64      64.0   _CFXPreferencesHandle                             ObjC    CoreFoundation
+       1         64      64.0   _NSMainThread                                     ObjC    Foundation
+       1         64      64.0   __NSBundleTables                                  ObjC    Foundation
+       1         64      64.0   calloc in grow_refs_and_insert(weak_entry_t*, objc_object**)  C       libobjc.A.dylib
+       1         64      64.0   calloc in nw_queue_context_create_source          C       Network
+       1         64      64.0   calloc in os_state_add_handler                    C       libsystem_trace.dylib
+       1         64      64.0   icu::UnifiedCache                                 C++     libicucore.A.dylib
+       1         64      64.0   malloc in _CFXNotificationRegistrarAddObserver    C       CoreFoundation
+       1         64      64.0   malloc in _RNvMNtCsioFYpyVTENG_16codex_app_server17log_write_warningNtB2_23LogWriteWarningReporter3new  C       codex-profile
+       1         64      64.0   malloc in _RNvMNtCsjIXqfcz7nOe_9codex_tui13model_catalogNtB2_12ModelCatalog11for_backend  C       codex-profile
+       1         64      64.0   malloc in _RNvMNtNtCsj8ymgCZLTY2_10codex_core7session11mcp_refreshNtB2_10McpRefresh3new  C       codex-profile
+       1         64      64.0   malloc in _RNvMs0_NtCs5EsvWa3HO1p_22codex_skills_extension12host_serviceNtB5_17HostSkillsService28new_with_restriction_product  C       codex-profile
+       1         64      64.0   malloc in _RNvMs0_NtCsj8ymgCZLTY2_10codex_core12codex_threadNtB5_11CodexThread3new  C       codex-profile
+       1         64      64.0   malloc in _RNvMs1_NtCsaXOGEN1Q3VY_18codex_thread_store5localNtB5_16LocalThreadStore19acquire_writer_lock  C       codex-profile
+       1         64      64.0   malloc in _RNvMs1_NtCsj8ymgCZLTY2_10codex_core12unified_execNtB5_25UnifiedExecProcessManager3new  C       codex-profile
+       1         64      64.0   malloc in _RNvMs_NtCsgWkiZzS6AUq_21codex_queue_extension7serviceNtB4_17QueuedItemService13dispatch_lock  C       codex-profile
+       1         64      64.0   malloc in _RNvMs_NtNtCsbLlLl2fSBbs_10tokio_util4task12task_trackerNtB4_11TaskTracker3new  C       codex-profile
+       1         64      64.0   malloc in _RNvNtCsbuoViT106jf_19codex_mcp_extension18plugin_contributor24install_plugin_providers  C       codex-profile
+       1         64      64.0   malloc in _RNvNtNtNtCs5vqSXR1LUkM_4rmcp9transport6common16server_side_http10session_id  C       codex-profile
+       1         64      64.0   malloc in _RNvXNtNtNtCsj8ymgCZLTY2_10codex_core5agent7control7runtimeNtB2_22AgentTreeShutdownStateNtNtCs3bJEMBXHbwl_4core7default7Default7default  C       codex-profile
+       1         64      64.0   malloc in _RNvXsa_NtNtCs5vqSXR1LUkM_4rmcp9transport22streamable_http_clientNtB5_35StreamableHttpClientTransportConfigNtNtCs3bJEMBXHbwl_4core7default7Default7default  C       codex-profile
+       1         64      64.0   malloc in std::basic_string<char>::basic_string(std::basic_string<char> const&, unsigned long, unsigned long const&)  C++     libc++.1.dylib
+       1         64      64.0   std::__shared_ptr_emplace<FrameworkConfiguration>  C++     CoreAnalytics
+       1         48      48.0   AppleX509CL                                       C++     Security
+       1         48      48.0   CFNotificationCenter                              CFType  CoreFoundation
+       1         48      48.0   CollectionsInternal._DequeBuffer<()>              Swift   CollectionsInternal
+       1         48      48.0   NSArray (Storage)                                 C       CoreFoundation
+       1         48      48.0   NSAutoreleasePool                                 ObjC    Foundation
+       1         48      48.0   NSUserDefaults                                    ObjC    CoreFoundation
+       1         48      48.0   NetworkAgentCache                                 Swift   Network
+       1         48      48.0   StandardAttachmentMaker<16u, cssm_spi_tp_funcs, &TPNameTable>  C++     Security
+       1         48      48.0   StandardAttachmentMaker<2u, cssm_spi_csp_funcs, &CSPNameTable>  C++     Security
+       1         48      48.0   StandardAttachmentMaker<32u, cssm_spi_ac_funcs, &ACNameTable>  C++     Security
+       1         48      48.0   StandardAttachmentMaker<4u, cssm_spi_dl_funcs, &DLNameTable>  C++     Security
+       1         48      48.0   StandardAttachmentMaker<8u, cssm_spi_cl_funcs, &CLNameTable>  C++     Security
+       1         48      48.0   calloc in _CFBundleGetStringTableCache            C       CoreFoundation
+       1         48      48.0   icu::Locale                                       C++     libicucore.A.dylib
+       1         48      48.0   malloc in Security::DatabaseSession::insertDbContext(Security::DbContext&)  C++     Security
+       1         48      48.0   malloc in _CFProcessPath                          C       CoreFoundation
+       1         48      48.0   malloc in _RNvMNtCs5h8zR7m1LQK_12codex_config20mcp_ema_cancellationNtB2_18McpEmaCancellation7pending  C       codex-profile
+       1         48      48.0   malloc in _RNvMNtCsioFYpyVTENG_16codex_app_server14config_managerNtB2_13ConfigManager22apply_process_settings  C       codex-profile
+       1         48      48.0   malloc in _RNvMs2_NtCsioFYpyVTENG_16codex_app_server13thread_statusNtB5_16ThreadWatchState13upsert_thread  C       codex-profile
+       1         48      48.0   malloc in _RNvMs3_NtNtCsj8ymgCZLTY2_10codex_core15context_manager7historyNtB5_14ContextManager3new  C       codex-profile
+       1         48      48.0   malloc in _RNvMs_NtNtCsjIXqfcz7nOe_9codex_tui3app13thread_eventsNtB4_16ThreadEventStore9set_turns  C       codex-profile
+       1         48      48.0   malloc in _RNvMs_NtNtNtNtCsdnanKjkF2cC_3std3sys7process4unix6commonNtB4_7Command3new  C       codex-profile
+       1         48      48.0   malloc in _RNvNtCs3GKhvrNuNV5_17codex_rmcp_client5utils21build_default_headers  C       codex-profile
+       1         48      48.0   malloc in _RNvNtCsdnanKjkF2cC_3std3env11current_exe  C       codex-profile
+       1         48      48.0   malloc in _RNvNtCsgMZeFS4rtPW_16codex_utils_path15system_commands17system_executable  C       codex-profile
+       1         48      48.0   malloc in _RNvXs_NtNtCskRXDRYxqhaT_17opentelemetry_sdk7metrics5meterNtB4_8SdkMeterNtNtCsidGcsMPCYBV_13opentelemetry7metrics18InstrumentProvider22u64_observable_counter  C       codex-profile
+       1         48      48.0   malloc in std::set<Security::DbContext*>::insert[abi:nqe220106](Security::DbContext*&&)  C++     Security
+       1         48      48.0   malloc in swift::LockingConcurrentMap<(anonymous namespace)::TupleCacheEntry, (anonymous namespace)::TupleCacheStorage>::getOrInsert<(anonymous namespace)::TupleCacheEntry::Key, swift::MetadataRequest&, swift::TargetValueWitnessTable<swift::InProcess> const*&>((anonymous namespace)::TupleCacheEntry::Key, swift::MetadataRequest&, swift::TargetValueWitnessTable<swift::InProcess> const*&)  C++     libswiftCore.dylib
+       1         48      48.0   xpc_array_t                                       ObjC    libxpc.dylib
+       1         32      32.0   ICU.ResourceBundle                                Swift   Foundation
+       1         32      32.0   LACExternalizedContextProvider                    ObjC    LocalAuthenticationCore
+       1         32      32.0   NSConcreteData                                    ObjC    Foundation
+       1         32      32.0   NSFileManager                                     ObjC    Foundation
+       1         32      32.0   NSMutableSet                                      ObjC    CoreFoundation
+       1         32      32.0   NSMutableSet (Storage)                            C       CoreFoundation
+       1         32      32.0   NSPointerArray (Object Storage)                   C       Foundation
+       1         32      32.0   NSUUID                                            Swift   Foundation
+       1         32      32.0   NWConcrete_nw_context.identifier (char[])         C       Network
+       1         32      32.0   OS_nw_dictionary                                  ObjC    Network
+       1         32      32.0   Swift.SwiftDeferredNSArray                        Swift   libswiftCore.dylib
+       1         32      32.0   _NSSwiftCalendar                                  Swift   Foundation
+       1         32      32.0   _NSSwiftCharacterSet                              Swift   Foundation
+       1         32      32.0   _NSSwiftLocale                                    Swift   Foundation
+       1         32      32.0   __NWInterface                                     Swift   Network
+       1         32      32.0   icu::SharedObject                                 C++     libicucore.A.dylib
+       1         32      32.0   malloc in Security::ModuleNexus<MutexAttributes>::make()  C++     Security
+       1         32      32.0   malloc in _RNvMNtNtCs4E4RYq8DLgj_5tokio2fs4fileNtB2_4File8from_std  C       codex-profile
+       1         32      32.0   malloc in _RNvMs5_NtCstdtO7ZzkFg_17codex_http_client14network_policyNtB5_13NetworkPolicy7acquire  C       codex-profile
+       1         32      32.0   malloc in _RNvNtCs9C1dX2mkEsH_17codex_guardian_v213sync_reviewer7install  C       codex-profile
+       1         32      32.0   malloc in _RNvNtCsBqMh6cZleo_24codex_memories_extension9extension7install  C       codex-profile
+       1         32      32.0   malloc in _RNvNtCsciTtE8vog0H_29codex_history_notes_extension9extension7install  C       codex-profile
+       1         32      32.0   malloc in _RNvNtCsdnYrmVL9UaN_26codex_web_search_extension9extension7install  C       codex-profile
+       1         32      32.0   malloc in _RNvNtNtCsj8ymgCZLTY2_10codex_core6config12auth_keyring21bootstrap_auth_config  C       codex-profile
+       1         32      32.0   malloc in _RNvXs7_NtNtCsj8ymgCZLTY2_10codex_core5tools16network_approvalNtB5_22NetworkApprovalServiceNtNtCs3bJEMBXHbwl_4core7default7Default7default  C       codex-profile
+       1         32      32.0   malloc in __GetFakelinkDataVolumeMountPoint_block_invoke  C       CarbonCore
+       1         32      32.0   malloc in __si_module_static_darwin_directory_block_invoke  C       libsystem_info.dylib
+       1         32      32.0   malloc in invocation function for block in LaunchServices::PrefsCapabilityInfo::Enumerate(void (LaunchServices::PrefsCapabilityInfo const&, bool*) block_pointer)  C++     LaunchServices
+       1         32      32.0   malloc in invocation function for block in getPropertyTable()  C       LaunchServices
+       1         32      32.0   malloc in scInternString                          C       CarbonCore
+       1         32      32.0   malloc in swift_getExistentialTypeMetadata        C       libswiftCore.dylib
+       1         32      32.0   malloc in swift_getForeignTypeMetadata            C       libswiftCore.dylib
+       1         32      32.0   malloc in swift_getObjCClassMetadata              C       libswiftCore.dylib
+       1         32      32.0   malloc in uprv_getDefaultLocaleID                 C       libicucore.A.dylib
+       1         32      32.0   xpc_pointer_t                                     ObjC    libxpc.dylib
+       1         16      16.0   AscAlgFactory                                     C++     Security
+       1         16      16.0   CryptKitFactory                                   C++     Security
+       1         16      16.0   DH_Factory                                        C++     Security
+       1         16      16.0   DefaultAllocator                                  C++     Security
+       1         16      16.0   LACFlags                                          ObjC    LocalAuthenticationCore
+       1         16      16.0   MiscAlgFactory                                    C++     Security
+       1         16      16.0   NSArray.cow (struct __cow_state_t)                C       CoreFoundation
+       1         16      16.0   NSWorkspace                                       ObjC    AppKit
+       1         16      16.0   RSA_DSA_Factory                                   C++     Security
+       1         16      16.0   _NSFileManagerBridge                              Swift   Foundation
+       1         16      16.0   __NWInterface.lock (malloc)                               Network
+       1         16      16.0   calloc in __si_module_static_ds_block_invoke      C       libsystem_info.dylib
+       1         16      16.0   calloc in _cfmp_record_intent_to_invalidate       C       CoreFoundation
+       1         16      16.0   calloc in dyld::ThreadLocalVariables::instantiateVariable(dyld::ThreadLocalVariables::Thunk const&)  C++     libdyld.dylib
+       1         16      16.0   malloc in CGPropertiesCreate                      C       CoreGraphics
+       1         16      16.0   malloc in SCSession::findOrCreateService(char const*, unsigned int)  C++     CarbonCore
+       1         16      16.0   malloc in Security::ModuleNexus<RSAKeySizes>::make()  C++     Security
+       1         16      16.0   malloc in Security::ThreadNexus<Security::SecurityServer::ClientSession::Thread>::operator()()  C++     Security
+       1         16      16.0   malloc in _RNvCsbuoViT106jf_19codex_mcp_extension7install  C       codex-profile
+       1         16      16.0   malloc in _RNvMCsdDBoAk7uEsE_23codex_app_server_clientNtB2_24InProcessClientStartArgs17initialize_params  C       codex-profile
+       1         16      16.0   malloc in _RNvMCsdDBoAk7uEsE_23codex_app_server_clientNtB2_24InProcessClientStartArgs23into_runtime_start_args  C       codex-profile
+       1         16      16.0   malloc in _RNvMNtCslOca9kntpgg_14codex_protocol12capabilitiesNtB2_26EnvironmentCapabilityRoots15for_environment  C       codex-profile
+       1         16      16.0   malloc in _RNvMNtNtCs9C1dX2mkEsH_17codex_guardian_v212async_scorer6configNtB2_16GuardianV2Config7resolve  C       codex-profile
+       1         16      16.0   malloc in _RNvMNtNtCsjIXqfcz7nOe_9codex_tui18app_server_session16launch_overridesNtB2_15LaunchOverrides11for_session  C       codex-profile
+       1         16      16.0   malloc in _RNvMNtNtCsjIXqfcz7nOe_9codex_tui3app14thread_routingNtB4_3App24sync_session_permissions  C       codex-profile
+       1         16      16.0   malloc in _RNvMs0_NtCs5EsvWa3HO1p_22codex_skills_extension7sourcesNtB5_14SkillProviders18with_host_provider  C       codex-profile
+       1         16      16.0   malloc in _RNvMs0_NtCs5EsvWa3HO1p_22codex_skills_extension7sourcesNtB5_14SkillProviders22with_executor_provider  C       codex-profile
+       1         16      16.0   malloc in _RNvMs1_NtCsjOoDLcMYWWl_11tracing_log10log_tracerNtB5_7Builder4init  C       codex-profile
+       1         16      16.0   malloc in _RNvMs2_NtCs5h8zR7m1LQK_12codex_config5stateNtB5_16ConfigLayerStack21apply_guardian_policy  C       codex-profile
+       1         16      16.0   malloc in _RNvMs2_NtCslOca9kntpgg_14codex_protocol27permission_profile_snapshotNtB5_25PermissionProfileSnapshot25active_permission_profile  C       codex-profile
+       1         16      16.0   malloc in _RNvMs_NtCs3NnTXbzFnxV_17codex_exec_server20environment_providerNtB4_26DefaultEnvironmentProvider14snapshot_inner  C       codex-profile
+       1         16      16.0   malloc in _RNvMs_NtCs3rYfUhSTIrP_9codex_mcp6serverNtB4_27McpServerConnectionIdentity3new  C       codex-profile
+       1         16      16.0   malloc in _RNvMs_NtNtCsbrakZLkqUn_4http6header4nameNtB4_10HeaderName10from_bytes  C       codex-profile
+       1         16      16.0   malloc in _RNvMs_NtNtCsjIXqfcz7nOe_9codex_tui3app16backend_sessionsNtB4_15BackendSessions18set_preference_key  C       codex-profile
+       1         16      16.0   malloc in _RNvNtCsj8ymgCZLTY2_10codex_core12current_time21resolve_time_provider  C       codex-profile
+       1         16      16.0   malloc in _RNvNtNtCs5vqSXR1LUkM_4rmcp9transport22streamable_http_client25negotiate_version_headers  C       codex-profile
+       1         16      16.0   malloc in _RNvXCsjMY8UrC58iK_25codex_utils_git_discoveryNtB2_16GitRootDiscoveryNtNtCs3bJEMBXHbwl_4core7default7Default7default  C       codex-profile
+       1         16      16.0   malloc in _RNvXNtCsdnYrmVL9UaN_26codex_web_search_extension9extensionNtB2_24WebSearchExtensionConfigINtNtCs3bJEMBXHbwl_4core7convert4FromRNtNtCsj8ymgCZLTY2_10codex_core6config6ConfigE4from  C       codex-profile
+       1         16      16.0   malloc in _RNvXNtNtNtCs4JFzNeTIZ9H_25codex_app_server_protocol8protocol2v211environmentNtB2_17ThreadEnvironmentINtNtCs3bJEMBXHbwl_4core7convert4FromRNtNtCslOca9kntpgg_14codex_protocol11environment24TurnEnvironmentSelectionE4from  C       codex-profile
+       1         16      16.0   malloc in _RNvXs_NtNtCslIZCYm68U0X_10serde_json5value5indexeNtB4_5Index15index_or_insert  C       codex-profile
+       1         16      16.0   malloc in __GetFakelinkSystemVolumeMountPoint_block_invoke  C       CarbonCore
+       1         16      16.0   malloc in __si_module_cache_byname_block_invoke   C       libsystem_info.dylib
+       1         16      16.0   malloc in __si_module_static_ds_block_invoke      C       libsystem_info.dylib
+       1         16      16.0   malloc in __si_module_static_file_block_invoke    C       libsystem_info.dylib
+       1         16      16.0   malloc in __si_module_static_mdns_block_invoke    C       libsystem_info.dylib
+       1         16      16.0   malloc in __si_module_static_search_block_invoke  C       libsystem_info.dylib
+       1         16      16.0   malloc in getCache(swift::TargetTypeContextDescriptor<swift::InProcess> const&)  C++     libswiftCore.dylib
+       1         16      16.0   malloc in u_setDataDirectory                      C       libicucore.A.dylib
+       1         16      16.0   malloc in useTemplatePatternGenerator             C       CoreFoundation
+       1         16      16.0   non-object from Network                           C       Network
+

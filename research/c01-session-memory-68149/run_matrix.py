@@ -97,7 +97,7 @@ def drain(fd, seconds, marker=None):
     return ready
 
 
-def run(binary, out, n, size, mode):
+def run(binary, out, n, size, mode, profile=False):
     with tempfile.TemporaryDirectory(prefix="c01-") as tmp:
         root = Path(tmp).resolve()
         home, sid = fixture(root, n, size, mode)
@@ -105,6 +105,8 @@ def run(binary, out, n, size, mode):
                    XDG_CONFIG_HOME=str(root / "config"), XDG_CACHE_HOME=str(root / "cache"),
                    TERM="xterm-256color", PATH="/usr/bin:/bin:/usr/sbin",
                    SHELL="/bin/zsh", LANG="en_US.UTF-8")
+        if profile:
+            env["MallocStackLoggingNoCompact"] = "1"
         start = time.monotonic()
         pid, fd = pty.fork()
         if pid == 0:
@@ -122,6 +124,17 @@ def run(binary, out, n, size, mode):
                 return row
             # Allow the idle UI to settle before the first sample.
             drain(fd, 2)
+            if profile:
+                # Stack logging is intrusive. Keep these samples out of the matrix.
+                for label, args in (
+                    ("live-stacks", ["-allBySize"]),
+                    ("peak-stacks", ["-allBySize", "-highWaterMark"]),
+                ):
+                    p = subprocess.run(["/usr/bin/malloc_history", str(pid), *args],
+                                       capture_output=True, text=True, timeout=90)
+                    (out / f"{label}.txt").write_text(p.stdout)
+                    (out / f"{label}.stderr.txt").write_text(p.stderr)
+                    row[f"{label}_exit"] = p.returncode
             for sample in range(2):
                 p = subprocess.run(["/usr/bin/heap", "--noContent", "--showSizes", str(pid)],
                                    capture_output=True, text=True, timeout=30)
@@ -164,6 +177,9 @@ def main():
     parser.add_argument("--binary", required=True, type=Path)
     parser.add_argument("--output", required=True, type=Path)
     parser.add_argument("--repeats", type=int, default=3)
+    parser.add_argument("--profile-stacks", action="store_true",
+                        help="collect intrusive allocation stacks separately from benchmarks")
+    parser.add_argument("--case", type=int, choices=range(len(CASES)))
     args = parser.parse_args()
     if sys.platform != "darwin" or args.repeats < 1:
         parser.error("macOS and a positive repeat count are required")
@@ -178,13 +194,15 @@ def main():
         version = subprocess.check_output([str(binary), "--version"], env=env, text=True).strip()
     (out / "metadata.json").write_text(json.dumps(dict(binary=str(binary),
         sha256=digest(binary), version=version, python=sys.version, cases=CASES,
-        repeats=args.repeats), indent=2) + "\n")
+        repeats=args.repeats, profile_stacks=args.profile_stacks), indent=2) + "\n")
     rows = []
     for repeat in range(args.repeats):
-        for n, size, mode in CASES[repeat % len(CASES):] + CASES[:repeat % len(CASES)]:
+        cases = (CASES[args.case],) if args.case is not None else (
+            CASES[repeat % len(CASES):] + CASES[:repeat % len(CASES)])
+        for n, size, mode in cases:
             case = out / f"r{repeat+1}-n{n}-s{size}-{mode}"
             case.mkdir()
-            row = dict(repeat=repeat+1, **run(binary, case, n, size, mode))
+            row = dict(repeat=repeat+1, **run(binary, case, n, size, mode, args.profile_stacks))
             rows.append(row)
             (out / "results.json").write_text(json.dumps(rows, indent=2) + "\n")
             print(json.dumps(row), flush=True)

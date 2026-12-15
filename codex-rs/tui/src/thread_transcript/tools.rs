@@ -131,7 +131,8 @@ pub(crate) fn historical_tool_fallback(
 // The protocol joins argv with shlex. Keep noncanonical legacy commands verbatim.
 fn replay_command_args(command: &str) -> Option<Vec<String>> {
     let args = shlex::split(command)?;
-    (shlex::try_join(args.iter().map(String::as_str)).as_deref() == Ok(command)).then_some(args)
+    (shlex::try_join(args.iter().map(String::as_str)).as_deref() == Ok(command))
+        .then(|| crate::exec_command::compact_command_args(args))
 }
 
 pub(crate) struct CommandHistory {

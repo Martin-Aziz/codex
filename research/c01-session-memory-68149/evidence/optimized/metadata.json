@@ -1,0 +1,35 @@
+{
+  "binary": "/private<optimized-binary>",
+  "sha256": "73bd5fb11d5439af50fc1be9fc1f168006152713b4ea3c981550ad6b78d4a9f7",
+  "version": "codex-cli 0.0.0",
+  "python": "3.14.4 (main, Apr  7 2026, 13:13:20) [Clang 21.0.0 (clang-2100.0.123.102)]",
+  "cases": [
+    [
+      40,
+      10,
+      "both"
+    ],
+    [
+      20,
+      90000,
+      "both"
+    ],
+    [
+      40,
+      90000,
+      "both"
+    ],
+    [
+      80,
+      90000,
+      "both"
+    ],
+    [
+      40,
+      90000,
+      "short"
+    ]
+  ],
+  "repeats": 3,
+  "profile_stacks": false
+}

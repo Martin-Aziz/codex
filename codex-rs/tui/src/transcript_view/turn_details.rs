@@ -10,6 +10,7 @@ use crate::history_cell::ReasoningSummaryCell;
 use crate::history_cell::UserHistoryCell;
 use crate::history_cell::WebSearchCell;
 use codex_protocol::models::MessagePhase;
+use std::borrow::Cow;
 
 #[derive(Clone)]
 pub(crate) enum TurnRow {
@@ -39,7 +40,7 @@ impl TurnRow {
         let mut lines = Vec::new();
         if expanded {
             for call in &group.calls {
-                let call = call.replace(char::is_control, " ");
+                let call = call.text().replace(char::is_control, " ");
                 let line = Line::from(format!("      {call}")).dim();
                 lines.push(crate::history_cell::activity_preview::clipped_line(
                     line, width,
@@ -50,11 +51,7 @@ impl TurnRow {
         let label = group.label();
         let arrow = if expanded {
             "▾"
-        } else if group
-            .calls
-            .last()
-            .is_some_and(|call| call.starts_with("Search"))
-        {
+        } else if group.calls.last().is_some_and(ToolCallLabel::is_search) {
             "⌕"
         } else {
             "▸"
@@ -87,9 +84,41 @@ struct Entry {
 pub(crate) struct ToolGroup {
     anchor: Option<usize>,
     ids: Vec<String>,
-    calls: Vec<String>,
+    calls: Vec<ToolCallLabel>,
     explored: usize,
     ran: usize,
+}
+
+#[derive(Clone)]
+enum ToolCallLabel {
+    Text(String),
+    // The transcript already owns this cell. Materialize its label when displayed,
+    // rather than retaining another copy of a potentially large command.
+    Exec {
+        cell: Arc<dyn HistoryCell>,
+        is_search: bool,
+    },
+}
+
+impl ToolCallLabel {
+    fn text(&self) -> Cow<'_, str> {
+        match self {
+            Self::Text(text) => Cow::Borrowed(text),
+            Self::Exec { cell, .. } => Cow::Owned(
+                cell.tool_call_labels()
+                    .into_iter()
+                    .next()
+                    .unwrap_or_default(),
+            ),
+        }
+    }
+
+    fn is_search(&self) -> bool {
+        match self {
+            Self::Text(text) => text.starts_with("Search"),
+            Self::Exec { is_search, .. } => *is_search,
+        }
+    }
 }
 
 fn summary_ids(cell: &dyn HistoryCell) -> Vec<String> {
@@ -102,7 +131,14 @@ fn summary_ids(cell: &dyn HistoryCell) -> Vec<String> {
 
 impl ToolGroup {
     // Walk backwards so completion and phase information are known before folding a row.
-    fn push(&mut self, rows: &mut [Entry], index: usize, ids: Vec<String>, calls: Vec<String>) {
+    fn push(
+        &mut self,
+        rows: &mut [Entry],
+        index: usize,
+        ids: Vec<String>,
+        calls: Vec<String>,
+        cell: Option<&Arc<dyn HistoryCell>>,
+    ) {
         self.anchor = Some(index);
         let key = rows[index].key;
         rows[index].row = Some(TurnRow::Hidden);
@@ -111,7 +147,18 @@ impl ToolGroup {
         if key != EntryKey::Live {
             self.ids.push(format!("work:{key:?}"));
         }
-        self.calls.extend(calls.into_iter().rev());
+        if let Some(cell) = cell
+            && calls.len() == 1
+            && cell.as_any().is::<crate::exec_cell::ExecCell>()
+        {
+            self.calls.push(ToolCallLabel::Exec {
+                cell: Arc::clone(cell),
+                is_search: calls[0].starts_with("Search"),
+            });
+        } else {
+            self.calls
+                .extend(calls.into_iter().rev().map(ToolCallLabel::Text));
+        }
     }
 
     fn finish(&mut self, rows: &mut [Entry], cells: &[Arc<dyn HistoryCell>]) {
@@ -145,7 +192,8 @@ impl ToolGroup {
                 _ => format!("Explored files · ran {ran} {noun}"),
             };
         }
-        let mut lines = calls.last().into_iter().flat_map(|last| last.lines());
+        let last = calls.last().map(ToolCallLabel::text);
+        let mut lines = last.as_deref().into_iter().flat_map(str::lines);
         let mut label = lines
             .next()
             .unwrap_or_default()
@@ -191,7 +239,13 @@ impl TurnDetails {
         let rows = &mut rows[start..];
         let mut group = ToolGroup::default();
         if latest && !self.live.0.is_empty() {
-            group.push(rows, cells.len(), self.live.1.clone(), self.live.0.clone());
+            group.push(
+                rows,
+                cells.len(),
+                self.live.1.clone(),
+                self.live.0.clone(),
+                /*cell*/ None,
+            );
         }
         let mut completion = None;
         let mut separator = None;
@@ -276,7 +330,7 @@ impl TurnDetails {
                         group.ran += calls.len();
                     }
                 }
-                group.push(rows, index, summary_ids(cell.as_ref()), calls);
+                group.push(rows, index, summary_ids(cell.as_ref()), calls, Some(cell));
             }
         }
         group.finish(rows, cells);
@@ -439,5 +493,35 @@ impl TranscriptView {
             return Some(TurnRow::Hidden);
         }
         entry.row.clone()
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use codex_app_server_protocol::CommandExecutionSource;
+    use codex_protocol::parse_command::ParsedCommand;
+
+    #[test]
+    fn exec_label_uses_transcript_cell_and_preserves_full_text() {
+        let command = format!("echo '{}\nsecond line'", "é".repeat(50_000));
+        let cell: Arc<dyn HistoryCell> = Arc::new(crate::exec_cell::new_active_exec_command(
+            "call".into(),
+            vec!["/bin/zsh".into(), "-lc".into(), command.clone()],
+            vec![ParsedCommand::Unknown { cmd: command }],
+            CommandExecutionSource::Agent,
+            None,
+            false,
+        ));
+        let expected = cell.tool_call_labels().remove(0);
+        let weak = Arc::downgrade(&cell);
+        let label = ToolCallLabel::Exec {
+            cell,
+            is_search: false,
+        };
+        assert_eq!(label.text(), expected);
+        assert!(weak.upgrade().is_some());
+        drop(label);
+        assert!(weak.upgrade().is_none());
     }
 }

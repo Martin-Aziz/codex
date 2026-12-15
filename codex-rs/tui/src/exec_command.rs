@@ -16,6 +16,16 @@ pub(crate) fn strip_bash_lc_and_escape(command: &[String]) -> String {
     escape_command(command)
 }
 
+/// Avoid retaining the spare capacity of the shell lexer for large transcript arguments.
+pub(crate) fn compact_command_args(mut args: Vec<String>) -> Vec<String> {
+    for arg in &mut args {
+        if arg.len() >= 64 * 1024 && arg.capacity() > arg.len() {
+            arg.shrink_to_fit();
+        }
+    }
+    args
+}
+
 pub(crate) fn split_command_string(command: &str) -> Vec<String> {
     let Some(parts) = shlex::split(command) else {
         return vec![command.to_string()];
@@ -26,7 +36,7 @@ pub(crate) fn split_command_string(command: &str) -> Vec<String> {
                 || (!command.contains(":\\")
                     && shlex::split(&round_trip).as_ref() == Some(&parts)) =>
         {
-            parts
+            compact_command_args(parts)
         }
         _ => vec![command.to_string()],
     }
@@ -53,6 +63,17 @@ where
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn compact_large_arguments_preserves_text() {
+        let text = "é\n'quoted' ".repeat(10_000);
+        let mut oversized = String::with_capacity(text.len() * 2);
+        oversized.push_str(&text);
+        let before = oversized.capacity();
+        let args = compact_command_args(vec!["short".into(), oversized]);
+        assert_eq!(args, ["short".to_string(), text]);
+        assert!(args[1].capacity() < before);
+    }
 
     #[test]
     fn test_escape_command() {

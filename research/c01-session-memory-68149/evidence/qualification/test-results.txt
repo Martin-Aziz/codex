@@ -1,0 +1,13 @@
+TUI shared process: 7060 passed; 8 failed; 6 ignored; 0 measured; 0 filtered out.
+Failures: Insta inline snapshot duplicate assertion guard.
+TUI exact-name isolated reruns:
+app::tests::safety_buffering::agents_overview_acknowledges_inactive_steer_before_interrupt: exit 0; 1 passed
+app::tests::saved_chat_loading::fork_releases_a_provisional_saved_chat_on_its_original_connection: exit 0; 1 passed
+app::tests::saved_chat_loading::saved_chat_replays_approval_after_a_stale_runtime_close: exit 0; 1 passed
+app::tests::saved_chat_loading::sidebar_reopens_saved_side_chat_after_restart: exit 0; 1 passed
+app::tests::session_lifecycle_requests::cloud_rows::held_visible_cloud_row_opens_a_real_editor_and_reuses_its_history: exit 0; 1 passed
+app::tests::session_lifecycle_requests::fullscreen_archive_progress_handles_terminal_shrink: exit 0; 1 passed
+app::tests::session_lifecycle_requests::new_session_tests::resumed_backend_handoff_keeps_a_running_source_subscribed: exit 0; 1 passed
+chatwidget::tests::slash_commands::slash_daybreak_offers_an_application_when_unavailable: exit 0; 1 passed
+Protocol: 377 passed; 0 failed; 1 ignored.
+Secrets: 12 passed; 0 failed; 0 ignored.

@@ -1,0 +1,16 @@
+commands,footprint_0,footprint_1,heap_0,heap_1,heap_exit_0,heap_exit_1,loaded,mode,padding,peak_rss_bytes,repeat,resume_seconds
+40,Physical footprint:         39.6M,Physical footprint:         39.6M,20379808,20368912,0,0,True,both,10,150601728,1,0.4375176670146175
+20,Physical footprint:         49.8M,Physical footprint:         49.8M,30596464,30596464,0,0,True,both,90000,161234944,1,0.4035517080046702
+40,Physical footprint:         69.6M,Physical footprint:         69.6M,38475648,38475648,0,0,True,both,90000,182026240,1,0.4083482499991078
+80,Physical footprint:         100.8M,Physical footprint:         100.8M,54269952,54269952,0,0,True,both,90000,214745088,1,0.46822249999968335
+40,Physical footprint:         55.5M,Physical footprint:         55.5M,30659344,30659344,0,0,True,short,90000,167215104,1,0.39362104202155024
+20,Physical footprint:         51.2M,Physical footprint:         51.2M,30623920,30623920,0,0,True,both,90000,162709504,2,0.3980216250056401
+40,Physical footprint:         69.2M,Physical footprint:         69.2M,38479936,38479936,0,0,True,both,90000,181600256,2,0.42645670898491517
+80,Physical footprint:         83.5M,Physical footprint:         83.5M,54299744,54299744,0,0,True,both,90000,196640768,2,0.44947812499594875
+40,Physical footprint:         50.2M,Physical footprint:         50.2M,30652960,30652960,0,0,True,short,90000,161628160,2,0.40447591597330756
+40,Physical footprint:         38.0M,Physical footprint:         38.0M,20372448,20372448,0,0,True,both,10,148815872,2,0.3880641249998007
+40,Physical footprint:         61.5M,Physical footprint:         61.5M,38497392,38497392,0,0,True,both,90000,173539328,3,0.424942582991207
+80,Physical footprint:         88.2M,Physical footprint:         88.2M,54290416,54290416,0,0,True,both,90000,201490432,3,0.44193666701903567
+40,Physical footprint:         50.5M,Physical footprint:         50.5M,30665392,30665392,0,0,True,short,90000,162021376,3,0.4061640829895623
+40,Physical footprint:         39.0M,Physical footprint:         39.0M,20666240,20666240,0,0,True,both,10,149979136,3,0.3724285839998629
+20,Physical footprint:         49.6M,Physical footprint:         49.6M,30672432,30672432,0,0,True,both,90000,161054720,3,0.39729424999677576

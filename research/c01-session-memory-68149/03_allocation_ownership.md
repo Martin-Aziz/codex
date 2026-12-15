@@ -44,3 +44,23 @@ The protocol retains independent values where required by the wire format.
 The experimental change keeps an Arc to an existing immutable exec cell for
 single label summaries, and compacts oversized split argument buffers.
 It does not change protocol fields or redact differently.
+
+## Native baseline stacks
+
+The same intrusive profile on the native baseline is in
+`evidence/native-profile/`. Its live and malloc high water groups show:
+
+| Stack | Calls | Bytes |
+|---|---:|---:|
+| `split_command_string` via shlex | 43 | 5,243,056 |
+| `ThreadItem::clone` during primary session attachment | 40 | 3,602,080 |
+| `ExecCell::tool_call_labels` | 40 | 3,601,640 |
+| `ThreadItem::clone` in a cloned vector | 40 | 3,601,480 |
+| `serde::private::de::content_clone` during typed response decoding | 40 | 3,601,480 |
+
+The last two rows are distinct stacks of the same size, not evidence that
+one is the owner of the other. The session attachment code clones `turns`
+for `set_session` while retaining the original for replay. The response
+decoding stack goes through `decode_typed_response` and Serde's tagged
+item visitor; its final container has not been traced. Stack logging was
+intrusive and active for only part of process lifetime.

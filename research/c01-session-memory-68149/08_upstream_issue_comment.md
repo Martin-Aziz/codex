@@ -8,7 +8,7 @@ Using three fresh processes per case, the median second `heap` sample was:
 | Commands | Padding | Parsed | Live heap MiB |
 |---:|---:|---|---:|
 | 40 | 10 | same | 19.590 |
-| 20 | 90,000 | same | 32.075 |
+| 20 | 90,000 | same | 32.081 |
 | 40 | 90,000 | same | 42.943 |
 | 80 | 90,000 | same | 62.352 |
 | 40 | 90,000 | short | 34.744 |

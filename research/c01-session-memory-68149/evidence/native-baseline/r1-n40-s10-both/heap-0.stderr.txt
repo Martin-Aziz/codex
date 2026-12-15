@@ -1,0 +1,1 @@
+heap(49108) MallocStackLogging: process 30732 no longer exists, stack logs deleted from /tmp/stack-logs.30732.111d10000.s0GpC4.index

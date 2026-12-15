@@ -19,6 +19,11 @@
   and temporarily supplied as a path dependency. Only the v8 source entry
   changed in the temporary lockfile. Neither change is part of the patch.
   Build profile overrides: release LTO off, 16 codegen units, four jobs.
+- The native baseline reports `codex-cli 0.0.0`; SHA-256
+  `2ceb3d2a693585c282a8594f11ce021444ef5e2cf7e9c4b72d6c4c339f34fa99`.
+  The binary was built at the pinned source commit with the temporary
+  dependency substitution above. The experimental build uses the same
+  checkout path, dependency substitution and profile settings.
 - The release tag resolves to `50c90d2e9294930c2a5ee77eb106498f1e2a096e`.
   The trees differ widely. Among the seven requested files, command lifecycle,
   transcript tools, exec model and render are unchanged; item builders add

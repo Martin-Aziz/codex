@@ -1,7 +1,7 @@
 # Root cause analysis
 
 The independent release matrix reproduces process wide amplification on
-resume. At 90,000 padding bytes, median live heap grows from 32.075 MiB
+resume. At 90,000 padding bytes, median live heap grows from 32.081 MiB
 at 20 commands to 62.352 MiB at 80 commands. The slope is approximately
 0.505 MiB (517 KiB) per command. The 40-command short parsed control uses
 34.744 MiB versus 42.943 MiB for both long fields. The control changes

@@ -32,6 +32,22 @@ These observations support amplification during resume. They do not establish
 an unreachable allocation leak. The short parsed control changes input data,
 so its delta is not a measured saving from a production fix.
 
+I also built the pinned source at `74d685f` locally and compared an
+experiment that retains a reference to the existing exec cell for single
+summary labels and compacts large split arguments. The baseline and
+experimental builds used the same release profile settings. Across three
+runs per case, the median second-sample 20 to 80 command heap slope fell
+from 513.11 to 385.20 KiB per command (24.93%). At 40 commands the median
+heap was 41.724 versus 36.697 MiB; at 80 it was 61.758 versus 51.775 MiB.
+The intrusive native profile showed the 40-label group absent and the split
+buffer group reduced from about 5.24 to 3.60 MB. The changes were measured
+together; individual contributions were not isolated. Physical footprint did
+not consistently improve: median second-sample footprint was 63.3 versus
+69.2 MiB at 40 commands and 82.9 versus 88.2 MiB at 80. The sample is
+small and these numbers do not establish a physical memory improvement. The native build used
+a local export of the pinned V8 crate to avoid fetching its Chromium
+submodules.
+
 To repeat with the synthetic harness in my fork, from its repository root:
 
 ```sh

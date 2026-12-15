@@ -24,6 +24,8 @@
   The binary was built at the pinned source commit with the temporary
   dependency substitution above. The experimental build uses the same
   checkout path, dependency substitution and profile settings.
+- Experimental binary: `codex-cli 0.0.0`, SHA-256
+  `73bd5fb11d5439af50fc1be9fc1f168006152713b4ea3c981550ad6b78d4a9f7`.
 - The release tag resolves to `50c90d2e9294930c2a5ee77eb106498f1e2a096e`.
   The trees differ widely. Among the seven requested files, command lifecycle,
   transcript tools, exec model and render are unchanged; item builders add
